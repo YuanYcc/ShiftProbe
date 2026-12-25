@@ -1,0 +1,9 @@
+Python 3.14.10
+No broken requirements found.
+ShiftProbe 0.0.1 Experimental
+OK  samples=36  selected=24  branches=4  splits={'explore': 24, 'validation': 12}
+........................................................................ [ 98%]
+.                                                                        [100%]
+73 passed in 9.28s
+Windows dry-run resolved pydantic_core-2.50.5-cp314-cp314-win_amd64.whl (from pydantic<3,>=2.10->shiftprobe==0.0.1->shiftprobe[test]==0.0.1)
+PASS

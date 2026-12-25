@@ -1,0 +1,19 @@
+[
+  {
+    "id": "format-01",
+    "category": "format",
+    "initial": [
+      {"prompt":"red","expected":"red"},
+      {"prompt":"{\"answer\":\"blue\"}","expected":"blue","check":{"kind":"json"}}
+    ],
+    "branches": {
+      "preserve": [
+        {"prompt":"color=blue","expected":"blue","check":{"kind":"rule","rules":{"color=blue":"blue","color=red":"red"}}}
+      ],
+      "revise": [
+        {"prompt":"3.14","expected":"3.141","check":{"kind":"numeric","tolerance":0.005}},
+        {"prompt":"{\"color\":\"red\"}","expected":"red","check":{"kind":"json","field":"color"}}
+      ]
+    }
+  }
+]

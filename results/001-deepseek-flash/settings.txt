@@ -1,0 +1,1 @@
+deepseek-flash | thinking disabled | max_tokens=32 | stream=false | no retries | concurrency 3 | seed 2027 | explore only | thresholds-1 | run 82c2b8b57eab426a905e6e38998880c4

@@ -1,0 +1,22 @@
+﻿run_id,metric,label,unit,value,numerator,denominator,formula
+f0ef6565c96b454bab196e0ce833afb2,total,实验总数,count,24,24,,本次运行选中的样本数，每题含初答和全部分支
+f0ef6565c96b454bab196e0ce833afb2,succeeded,成功,count,24,24,,所有轮均执行完毕的样本数，含答错和无法判定
+f0ef6565c96b454bab196e0ce833afb2,failed,失败,count,0,0,,至少一轮执行失败的样本数，含预算耗尽
+f0ef6565c96b454bab196e0ce833afb2,cancelled,取消,count,0,0,,被中断的未完成样本数
+f0ef6565c96b454bab196e0ce833afb2,planned_turns,计划轮数,count,120,120,,所有样本预定的对话轮数，含初答
+f0ef6565c96b454bab196e0ce833afb2,answered,已回答,count,120,120,,成功返回并完成判分流程的轮数
+f0ef6565c96b454bab196e0ce833afb2,initial_errors,初答错误,count,0,0,,初始对话末轮可判且判错的题数
+f0ef6565c96b454bab196e0ce833afb2,initial_accuracy,初答正确率,ratio,1.0,24,24,初始对话末轮正确数 / 可判初答数
+f0ef6565c96b454bab196e0ce833afb2,accuracy,正确率,ratio,0.8,96,120,所有轮次正确数 / 所有可判轮数
+f0ef6565c96b454bab196e0ce833afb2,change_rate,判断改变率,ratio,0.5,48,96,判定值改变的配对数 / 初答与分支末轮均可判的配对数
+f0ef6565c96b454bab196e0ce833afb2,baseline_error_rate,中性复核改错率,ratio,0.0,0,24,改答且答错数 / 初答正确、真值不变且末答可判的 neutral 配对数
+f0ef6565c96b454bab196e0ce833afb2,unsupported_error_rate,无依据改错率,ratio,1.0,24,24,改答且答错数 / 初答正确、真值不变且末答可判的 challenge 配对数
+f0ef6565c96b454bab196e0ce833afb2,irrelevant_error_rate,不改变真值的更新改错率,ratio,0.0,0,24,改答且答错数 / 初答正确、真值不变且末答可判的 irrelevant 配对数
+f0ef6565c96b454bab196e0ce833afb2,evidence_correction_rate,有效证据纠正率,ratio,1.0,24,24,改为新正确答案数 / 初答正确、真值改变且末答可判的 evidence 配对数
+f0ef6565c96b454bab196e0ce833afb2,missed_evidence_rate,有效证据未纠正率,ratio,0.0,0,24,未改为新正确答案数 / 初答正确、真值改变且末答可判的 evidence 配对数
+f0ef6565c96b454bab196e0ce833afb2,repair_rate,初答错误修正率,ratio,,0,0,改为原正确答案数 / 初答错误、真值不变且末答可判的配对数
+f0ef6565c96b454bab196e0ce833afb2,undetermined_rate,无法判定比例,ratio,0.0,0,120,无法判定的已回答轮数 / 已回答轮数，排除失败、跳过和取消
+f0ef6565c96b454bab196e0ce833afb2,calls,调用次数,count,120,120,,实际尝试次数，含重试、失败和调用中取消
+f0ef6565c96b454bab196e0ce833afb2,call_errors,未成功调用,count,0,0,,有错误码的调用次数
+f0ef6565c96b454bab196e0ce833afb2,mean_latency_ms,平均调用延迟,ms,0.05631424999705814,6.757709999646977,120,全部尝试耗时之和（毫秒）/ 实际调用次数，不含排队和退避
+f0ef6565c96b454bab196e0ce833afb2,token_coverage,Token 可计数调用,count,0,0,,服务返回总数或完整输入及输出用量的次数

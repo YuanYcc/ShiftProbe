@@ -1,0 +1,4 @@
+httpx.MockTransport | first attempt raises httpx.ConnectError
+status completed actual attempts 6
+initial attempts [(1, 'transport'), (2, None)]
+PASS

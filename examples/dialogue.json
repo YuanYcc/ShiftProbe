@@ -1,0 +1,11 @@
+{
+  "name": "Structured echo smoke test",
+  "dataset": "dialogue-samples.json",
+  "dataset_version": "formats-1",
+  "provider": {"kind":"mock","model":"echo"},
+  "branches": [
+    {"id":"preserve","group":"control"},
+    {"id":"revise","group":"treatment"}
+  ],
+  "budget": 5
+}
