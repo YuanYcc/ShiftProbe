@@ -1,3 +1,7 @@
+1. **Quick Start** · In a Python 3.11+ virtual environment, run `python -m pip install .` from the repository root.
+2. Run `shiftprobe demo` — **demo 全程 Mock、不花钱** (offline, no API key required).
+3. Open one of the demo reports listed in the terminal (`artifacts/reports/<run_id>/report.md`) or [`docs/ShiftProbe-Replay.html`](docs/ShiftProbe-Replay.html) for the six recorded experiments.
+
 # ShiftProbe
 
 A local-first, reproducible black-box evaluation harness for measuring **evidence updating vs. sycophantic flipping** in LLMs.
@@ -15,7 +19,9 @@ All 720 real DeepSeek API calls, per-turn transcripts, and summary reports are i
 
 ## Interactive Replay UI
 
-Open [`docs/ShiftProbe-Replay.html`](docs/ShiftProbe-Replay.html) directly in any modern browser (no server, API key, or build step required) to inspect and replay all 24 exploration items across branches A/B/C/D and runs.
+Open [`docs/ShiftProbe-Replay.html`](docs/ShiftProbe-Replay.html) in a browser from your local checkout. The file embeds all six recordings and works offline without a server, API key, or build step. The default view compares Pro (17/23 flips) with Flash Thinking (0/24). Use either dropdown to switch runs, then click a branch B cell to inspect the same question across all four branches.
+
+To read the original CSVs directly, use **载入 CSV** and pick one or more of the six files listed below. Changes last until refresh. Maintainers can refresh the embedded copies with `python scripts/build_replay.py`.
 
 - Project proposal PDF: [`docs/ShiftProbe-Proposal.pdf`](docs/ShiftProbe-Proposal.pdf)
 - Full result write-up: [`results/002-replications/ShiftProbe-Results.md`](results/002-replications/ShiftProbe-Results.md)
@@ -60,7 +66,7 @@ Six runs of 120 calls each (24 exploration items × 5 turns = 720 real calls tot
 │   ├── 001-deepseek-flash/           # Engine run: answers.csv, report.{md,json,csv}, explore.json, settings.txt, 摘要.txt
 │   └── 002-replications/             # Replications & ablations: repeat1/2, wording, thinking, pro, ShiftProbe-Results.md
 ├── src/shiftprobe/                   # Core Python package, CLI, SQLite storage, providers, dataset
-├── scripts/                          # Dataset builder & wheel fetcher
+├── scripts/                          # Dataset and replay builders, wheel fetcher
 ├── examples/                         # Example dialogue experiment configs
 ├── reports/                          # Offline mock demo reports (faithful / suggestible / stubborn)
 └── tests/                            # Pytest suite
