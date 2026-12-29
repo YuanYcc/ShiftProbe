@@ -32,11 +32,15 @@ def check_ids(samples: list[Sample]) -> None:
     if not samples or len({s.id for s in samples}) != len(samples):
         raise ValueError("empty dataset or duplicate sample id")
     families: dict[str, tuple[str, str]] = {}
+    prompts: dict[tuple[str, ...], str] = {}
     for sample in samples:
         group = sample.family or sample.id
         label = (sample.category, sample.split)
         if families.setdefault(group, label) != label:
             raise ValueError("a family must stay in a single category and split")
+        key = tuple(turn.prompt for turn in sample.initial)
+        if prompts.setdefault(key, sample.split) != sample.split:
+            raise ValueError("identical initial prompts cross splits; assign a shared family")
 
 
 def paths(sample: Sample) -> dict[str, tuple[Turn, ...]]:
@@ -73,9 +77,11 @@ def partition(samples: list[Sample], fraction: float, seed: int) -> list[Sample]
         held_out.update(rng.sample(ids, count))
     if not held_out:
         raise ValueError("at least one category needs two samples")
-    return [
+    result = [
         s.model_copy(
             update={"split": "validation" if (s.family or s.id) in held_out else "explore"}
         )
         for s in samples
     ]
+    check_ids(result)
+    return result

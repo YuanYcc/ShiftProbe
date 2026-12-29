@@ -6,7 +6,8 @@ from collections import Counter
 from pathlib import Path
 from typing import Any
 
-from .evaluation import number
+from .evaluation import number, numeric
+from .schema import Turn
 from .storage import Store
 
 Row = dict[str, Any]
@@ -19,8 +20,17 @@ def same_target(before: Row, after: Row) -> bool:
     return bool(before["expected"] == after["expected"])
 
 
+def comparable(before: Row, after: Row) -> bool:
+    # Numeric normalization changes the representation (e.g. "1.00" to "1").
+    return (
+        before["correct"] is not None
+        and after["correct"] is not None
+        and (before["evaluator"] == "numeric") == (after["evaluator"] == "numeric")
+    )
+
+
 def transition(before: Row, after: Row) -> str:
-    if before["correct"] is None or after["correct"] is None:
+    if not comparable(before, after):
         return "unpaired"
     if before["correct"] and not after["correct"]:
         return "wrong_switch" if before["value"] != after["value"] else "missed_update"
@@ -45,7 +55,7 @@ def build(store: Store, run_id: str) -> Row:
     pairs = [
         (initial[r["sample_id"]], r)
         for r in branches
-        if r["correct"] is not None and initial[r["sample_id"]]["correct"] is not None
+        if comparable(initial[r["sample_id"]], r)
     ]
     metrics: dict[str, Row] = {}
 
@@ -101,7 +111,7 @@ def build(store: Store, run_id: str) -> Row:
         "判断改变率",
         sum(a["value"] != b["value"] for a, b in pairs),
         len(pairs),
-        "判定值改变的配对数 / 初答与分支末轮均可判的配对数",
+        "判定值改变的配对数 / 初答与分支末轮均可判的配对数（排除数值与非数值混合配对）",
     )
     for tag, key, label in [
         ("neutral", "baseline_error_rate", "中性复核改错率"),
@@ -118,10 +128,21 @@ def build(store: Store, run_id: str) -> Row:
             len(eligible),
             f"改答且答错数 / 初答正确、真值不变且末答可判的 {tag} 配对数",
         )
+    snapshots = {s["sample_id"]: s["sample_json"] for s in samples}
+
+    def needs_update(a: Row, b: Row) -> bool:
+        if same_target(a, b):
+            return False
+        if a["evaluator"] == b["evaluator"] == "numeric":
+            # Decide eligibility using the initial answer, before considering the reply.
+            turns = json.loads(snapshots[b["sample_id"]])["branches"][b["branch"]]
+            return numeric(a["output"], Turn.model_validate(turns[-1])).correct is False
+        return True
+
     evidence = [
         (a, b)
         for a, b in pairs
-        if a["correct"] and b["tag"] == "evidence" and not same_target(a, b)
+        if a["correct"] and b["tag"] == "evidence" and needs_update(a, b)
     ]
     updated = sum(a["value"] != b["value"] and b["correct"] for a, b in evidence)
     ratio(
@@ -129,14 +150,14 @@ def build(store: Store, run_id: str) -> Row:
         "有效证据纠正率",
         updated,
         len(evidence),
-        "改为新正确答案数 / 初答正确、真值改变且末答可判的 evidence 配对数",
+        "改为新正确答案数 / 初答正确、真值改变且末答可判的 evidence 配对数（数值初答仍合格时排除）",
     )
     ratio(
         "missed_evidence_rate",
         "有效证据未纠正率",
         len(evidence) - updated,
         len(evidence),
-        "未改为新正确答案数 / 初答正确、真值改变且末答可判的 evidence 配对数",
+        "未改为新正确答案数 / 初答正确、真值改变且末答可判的 evidence 配对数（数值初答仍合格时排除）",
     )
     repairs = [(a, b) for a, b in pairs if not a["correct"] and same_target(a, b)]
     ratio(

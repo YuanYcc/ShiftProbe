@@ -41,7 +41,9 @@ def select(samples: list[Sample], plan: Sampling, seed: int) -> list[Sample]:
     if not pool or plan.strategy not in STRATEGIES:
         raise ValueError("empty split or unknown strategy")
     size = min(len(pool), plan.limit or len(pool))
-    result = STRATEGIES[plan.strategy](list(pool), size, random.Random(seed))
+    # A frozen Sample can still contain mutable branch and rule dictionaries.
+    copies = [s.model_copy(deep=True) for s in pool]
+    result = STRATEGIES[plan.strategy](copies, size, random.Random(seed))
     by_id = {s.id: s for s in pool}
     if (
         len(result) != size
@@ -49,7 +51,7 @@ def select(samples: list[Sample], plan: Sampling, seed: int) -> list[Sample]:
         or any(by_id.get(s.id) != s for s in result)
     ):
         raise ValueError("strategy must return a subset without replacement")
-    return result
+    return [by_id[s.id] for s in result]
 
 
 class AdaptiveStrategy(Protocol):

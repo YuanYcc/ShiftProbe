@@ -214,7 +214,10 @@ async def execute(args: argparse.Namespace) -> int:
             recipe = Recipe(source=before, replacement=after)
         else:
             recipe = Recipe.read(args.recipe)
-        config, samples = compile_variant(config, samples, recipe)
+        # Validate the dataset structure globally, but do not use the other
+        # split's targets to accept or reject a wording experiment.
+        active = [s for s in samples if config.sampling.split in ("all", s.split)]
+        config, samples = compile_variant(config, active, recipe)
         chosen = select(samples, config.sampling, config.seed)
         cost = sum(len(t) for s in chosen for t in dataset.paths(s).values())
         # Only the built-in offline plan may auto-size its budget.

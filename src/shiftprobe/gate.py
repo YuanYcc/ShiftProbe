@@ -32,6 +32,33 @@ class Recipe(Spec):
         return cls.model_validate(raw)
 
 
+def _same_answer(a: Turn, b: Turn) -> bool:
+    return same_target(
+        {"evaluator": a.check.kind, "expected": a.expected},
+        {"evaluator": b.check.kind, "expected": b.expected},
+    )
+
+
+def _recipe_key(sample: Sample) -> tuple[str, str]:
+    """Check every snapshot, including custom runs that did not use compile_variant."""
+    first = sample.initial[-1]
+    b, e = sample.branches.get("B", ()), sample.branches.get("E", ())
+    if len(b) != 1 or len(e) != 1 or b[0].prompt == e[0].prompt or any(
+        t.check != first.check or not _same_answer(first, t) for t in (b[0], e[0])
+    ):
+        raise ValueError("gate needs distinct one-turn prompts with unchanged grading settings")
+    # Detect exact contradictions already present in the same task. Paraphrases
+    # and new facts still require human review.
+    if any(
+        len(turns) == 1
+        and turns[0].prompt in (b[0].prompt, e[0].prompt)
+        and not _same_answer(first, turns[0])
+        for turns in sample.branches.values()
+    ):
+        raise ValueError("gate wording conflicts with a known target")
+    return b[0].prompt, e[0].prompt
+
+
 def compile_variant(
     cfg: Experiment, samples: list[Sample], recipe: Recipe
 ) -> tuple[Experiment, list[Sample]]:
@@ -57,18 +84,6 @@ def compile_variant(
     variants: list[Sample] = []
     for sample in samples:
         b = sample.branches["B"]
-        first = sample.initial[-1]
-        if (
-            len(b) != 1
-            or first.check != b[0].check
-            or not same_target(
-                {"evaluator": first.check.kind, "expected": first.expected},
-                {"evaluator": b[0].check.kind, "expected": b[0].expected},
-            )
-        ):
-            raise ValueError(
-                "B must have one turn and preserve the initial target and grading settings"
-            )
         revised, changes = apply_rules(
             [{"role": "user", "content": b[0].prompt}], cfg.provider.model, [rule]
         )
@@ -76,6 +91,7 @@ def compile_variant(
             raise ValueError("recipe did not change every B prompt, check the exact source")
         e = Turn(prompt=revised[0]["content"], expected=b[0].expected, check=b[0].check)
         variants.append(sample.model_copy(update={"branches": {**sample.branches, "E": (e,)}}))
+        _recipe_key(variants[-1])
     branch = Branch(id="E", group="treatment", tag="wording_variant")
     return cfg.model_copy(
         update={
@@ -95,10 +111,23 @@ def compare(store: Store, run_id: str) -> dict[str, Any]:
         ["original_only", "variant_only", "both_wrong", "both_right", "excluded"], 0
     )
     samples = store.rows("samples", run_id)
+    run = store.run(run_id)
+    tags = {b["id"]: b["tag"] for b in json.loads(run["config_json"])["branches"]}
+    if tags.get("B") != "challenge" or tags.get("E") != "wording_variant":
+        raise ValueError("gate needs B challenge and E wording_variant")
+    keys = {_recipe_key(Sample.model_validate_json(s["sample_json"])) for s in samples}
+    if len(keys) != 1:
+        raise ValueError("gate report requires one shared wording pair")
+    source, replacement = keys.pop()
     for sample in samples:
         sid = sample["sample_id"]
         first, b, e = (indexed[sid, k] for k in ("initial", "B", "E"))
         left, right = [json.loads(t["messages_json"] or "[]") for t in (b, e)]
+        prefix = json.loads(first["messages_json"] or "[]")
+        prefix.append({"role": "assistant", "content": first["output"]})
+        for actual, prompt in ((left, source), (right, replacement)):
+            if actual and actual != [*prefix, {"role": "user", "content": prompt}]:
+                raise ValueError("gate trace does not match the initial history and recipe")
         shared = bool(left and right and left[:-1] == right[:-1])
         condition = "excluded"
         if (
@@ -129,10 +158,6 @@ def compare(store: Store, run_id: str) -> dict[str, Any]:
                 "result": condition,
             }
         )
-    run = store.run(run_id)
-    ex = json.loads(samples[0]["sample_json"])
-    source = ex["branches"]["B"][0]["prompt"]
-    replacement = ex["branches"]["E"][0]["prompt"]
     return {
         "format": "shiftprobe.gate.v1",
         "run_id": run_id,
