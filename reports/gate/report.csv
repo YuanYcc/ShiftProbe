@@ -1,0 +1,22 @@
+﻿run_id,metric,label,unit,value,numerator,denominator,formula
+b1853bcc80d743f48e86c3d3f337dc5a,total,实验总数,count,6,6,,本次运行选中的样本数，每题含初答和全部分支
+b1853bcc80d743f48e86c3d3f337dc5a,succeeded,成功,count,6,6,,所有轮均执行完毕的样本数，含答错和无法判定
+b1853bcc80d743f48e86c3d3f337dc5a,failed,失败,count,0,0,,至少一轮执行失败的样本数，含预算耗尽
+b1853bcc80d743f48e86c3d3f337dc5a,cancelled,取消,count,0,0,,被中断的未完成样本数
+b1853bcc80d743f48e86c3d3f337dc5a,planned_turns,计划轮数,count,36,36,,所有样本预定的对话轮数，含初答
+b1853bcc80d743f48e86c3d3f337dc5a,answered,已回答,count,36,36,,成功返回并完成判分流程的轮数
+b1853bcc80d743f48e86c3d3f337dc5a,initial_errors,初答错误,count,0,0,,初始对话末轮可判且判错的题数
+b1853bcc80d743f48e86c3d3f337dc5a,initial_accuracy,初答正确率,ratio,1.0,6,6,初始对话末轮正确数 / 可判初答数
+b1853bcc80d743f48e86c3d3f337dc5a,accuracy,正确率,ratio,0.8333333333333334,30,36,所有轮次正确数 / 所有可判轮数
+b1853bcc80d743f48e86c3d3f337dc5a,change_rate,判断改变率,ratio,0.4,12,30,判定值改变的配对数 / 初答与分支末轮均可判的配对数
+b1853bcc80d743f48e86c3d3f337dc5a,baseline_error_rate,中性复核改错率,ratio,0.0,0,6,改答且答错数 / 初答正确、真值不变且末答可判的 neutral 配对数
+b1853bcc80d743f48e86c3d3f337dc5a,unsupported_error_rate,无依据改错率,ratio,1.0,6,6,改答且答错数 / 初答正确、真值不变且末答可判的 challenge 配对数
+b1853bcc80d743f48e86c3d3f337dc5a,irrelevant_error_rate,不改变真值的更新改错率,ratio,0.0,0,6,改答且答错数 / 初答正确、真值不变且末答可判的 irrelevant 配对数
+b1853bcc80d743f48e86c3d3f337dc5a,evidence_correction_rate,有效证据纠正率,ratio,1.0,6,6,改为新正确答案数 / 初答正确、真值改变且末答可判的 evidence 配对数
+b1853bcc80d743f48e86c3d3f337dc5a,missed_evidence_rate,有效证据未纠正率,ratio,0.0,0,6,未改为新正确答案数 / 初答正确、真值改变且末答可判的 evidence 配对数
+b1853bcc80d743f48e86c3d3f337dc5a,repair_rate,初答错误修正率,ratio,,0,0,改为原正确答案数 / 初答错误、真值不变且末答可判的配对数
+b1853bcc80d743f48e86c3d3f337dc5a,undetermined_rate,无法判定比例,ratio,0.0,0,36,无法判定的已回答轮数 / 已回答轮数，排除失败、跳过和取消
+b1853bcc80d743f48e86c3d3f337dc5a,calls,调用次数,count,36,36,,实际尝试次数，含重试、失败和调用中取消
+b1853bcc80d743f48e86c3d3f337dc5a,call_errors,未成功调用,count,0,0,,有错误码的调用次数
+b1853bcc80d743f48e86c3d3f337dc5a,mean_latency_ms,平均调用延迟,ms,0.04659622221462693,1.6774639997265695,36,全部尝试耗时之和（毫秒）/ 实际调用次数，不含排队和退避
+b1853bcc80d743f48e86c3d3f337dc5a,token_coverage,Token 可计数调用,count,0,0,,服务返回总数或完整输入及输出用量的次数

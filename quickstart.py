@@ -26,14 +26,32 @@ def main() -> int:
             "--no-cache-dir",
             "--find-links",
             "wheelhouse",
-            "shiftprobe==0.0.1",
+            "shiftprobe==0.0.1+gate.1",
         ]
     else:
         print("Source package setup via pip. Dependency download may require internet.", flush=True)
         install.append(".")
     subprocess.run(install, check=True)
     subprocess.run([str(python), "-m", "shiftprobe", "validate"], check=True)
-    return subprocess.run([str(python), "-m", "shiftprobe", "demo"], check=False).returncode
+    subprocess.run([str(python), "-m", "shiftprobe", "demo"], check=True)
+    subprocess.run(
+        [
+            str(python),
+            "-m",
+            "shiftprobe",
+            "gate",
+            "--context",
+            "examples/context.json",
+            "--mock",
+            "suggestible",
+            "--limit",
+            "6",
+            "--run",
+        ],
+        check=True,
+    )
+    print("Open docs/ShiftProbe-Lab.html and import the gate.json in the last report folder.")
+    return 0
 
 
 if __name__ == "__main__":

@@ -1,3 +1,23 @@
+# Gate 1 合并验收记录
+
+2026-12-29 · Linux x86-64。执行 uv build --offline --wheel，每个版本使用单独全新虚拟环境，pip --no-index 从本地轮包目录安装 shiftprobe[test]==0.0.1+gate.1。清除 PYTHONPATH 和模型密钥环境变量，检查依赖、版本、题库及预览，再对随包项目运行 python -m pytest -q tests。
+
+| CPython | 同一套用例 | 耗时 | 记录 |
+|---|---:|---:|---|
+| 3.11.18 | 158 通过 | 13.06 秒 | [日志](docs/verification/gate-3.11.txt) |
+| 3.12.14 | 158 通过 | 12.93 秒 | [日志](docs/verification/gate-3.12.txt) |
+| 3.13.18 | 158 通过 | 12.40 秒 | [日志](docs/verification/gate-3.13.txt) |
+| 3.14.10 | 158 通过 | 11.50 秒 | [日志](docs/verification/gate-3.14.txt) |
+
+- 四次 pip check 均通过，win_amd64 四种 ABI 均通过离线依赖解析。没有在 Windows 真机运行。Ruff 检查、格式检查、mypy src 和 uv lock --check 通过。
+- 在 Chromium 断网环境中以 1360、390、320 像素宽度载入自包含 HTML 内容。检查题目与分支切换、截断、单题模拟、英译、导出 CSV 和配方、载入有效报告与拒绝错误文件。浏览器单题模拟与 Python 模拟的 24 题 × 3 种行为 × 5 条追问全部一致。[浏览器核对记录](docs/verification/gate-browser.txt)
+- 归档核对覆盖 720 条既有记录。增量测试验证同一初答隔离、字面改写、预览零调用、预算预检、截断输出排除、数值等价、判分配置一致、缺失配对、嵌套消息副本、敏感信息拒绝与导出复建。网络协议只用测试传输或本机桩。
+- 六题改写实测 36 次 Mock，见 [配对结果](reports/gate/gate.md)。没有新增真实接口调用。新结果不能替代获许可模型的重复试验。
+
+---
+
+以下为原始版本历史记录，版本号和 73 项测试仅指 12 月 25 日的原型。
+
 # v0.0.1 Experimental 验收记录
 
 测试日期为 2026-12-25。实测主机为 Linux x86-64。全程未使用付费 API、真实凭据或消费者聊天界面。

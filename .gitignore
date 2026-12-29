@@ -18,3 +18,5 @@ htmlcov/
 .DS_Store
 .vscode/
 .idea/
+!reports/demo.sqlite3
+!reports/gate/demo.sqlite3

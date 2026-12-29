@@ -18,7 +18,7 @@ def test_module_install_and_version(tmp_path):
         capture_output=True,
         text=True,
     )
-    assert "0.0.1 Experimental" in result.stdout
+    assert "0.0.1+gate.1 Experimental" in result.stdout
 
 
 def test_demo_offline_then_rebuild(tmp_path, monkeypatch, capsys):

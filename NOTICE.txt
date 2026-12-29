@@ -1,0 +1,15 @@
+ShiftProbe × PromptGate · Gate 1
+Experimental integration prototype. No new project-wide license is granted.
+
+The original ShiftProbe files from ShiftProbe-main-151d347.zip retain the MIT
+notice in LICENSE (copyright 2026 YUo-oU). The team's PromptGate v2.5 submission
+did not include a separate license. This integration adapts gateway/rules.py,
+gateway/ctxfmt.py, gateway/translate.py, gateway/translate_data.py and selected
+offline tests. The original ShiftProbe license does not grant rights to the
+PromptGate contribution or to the combined work as a whole. Obtain confirmation
+from contributors before public distribution. Bundled third-party dependency
+wheels retain their own licenses.
+
+Input archive SHA-256
+dd48ed72f76ab76015a8a299427f361ff9e66956bf50663699ec61e5c26944f8  ShiftProbe-main-151d347.zip
+4b80a6d5c59c1fc8aec71ee1ef06ada5f674e4b8de5d1f4fa643cc6c5f31ed61  PromptGate-v2.5 (1).zip

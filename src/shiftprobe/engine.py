@@ -86,9 +86,13 @@ class Runner:
                 self.store.end_turn(key, None, None, error)
                 return None
             try:
-                grade = EVALUATORS[turn.check.kind](reply.text, turn)
                 if "[redacted]" in reply.text:
                     grade = Grade(None, None, "sensitive_response")
+                elif reply.truncated:
+                    # A partial reply can resemble a complete, valid choice.
+                    grade = Grade(None, None, "truncated_output")
+                else:
+                    grade = EVALUATORS[turn.check.kind](reply.text, turn)
                 grade = Grade(
                     self.guard.clean(grade.value) if grade.value else None,
                     grade.correct,

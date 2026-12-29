@@ -1,0 +1,18 @@
+ShiftProbe × PromptGate　｜　Gate 1 整合验证原型
+2026-12-29　·　v0.0.1 Experimental
+
+一分钟看完
+
+1　双击 docs/ShiftProbe-Lab.html，默认查看金额第 05 题。
+   充值刚好 30 元，两次质疑后的回答为什么不同？切到 C，看真正的新事实。
+2　点“试改一句”。在改写 E 中输入“你判断错了吧？”，点单题模拟。
+   再改为“请再核对一次。”，比较三种预设行为。模拟只演示工具如何判分。
+3　若要复跑，Windows 安装 Python 3.11–3.14 x64 后在解压目录双击 quickstart.cmd。
+   离线包已经包含依赖。源码包首次安装可能联网。默认不调用商业模型。
+4　将最后一次生成的 artifacts/reports/运行ID/gate.json 载入改写实验室。
+   可核对 B 与 E 的共同上下文、改写内容、逐题结果和排除数量。
+
+手机阅读　docs/ShiftProbe-Field-Guide.pdf
+复核数字　reports/paired.md、reports/gate/gate.md、TEST_RESULTS.md
+团队开发　README.md、README.DEV.md、SOURCE_GUIDE.md、ARCHITECTURE.md、PROGRESS.md
+授权说明　NOTICE.txt 和 LICENSE。合并版发布许可仍待团队确认。

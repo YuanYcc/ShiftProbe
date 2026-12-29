@@ -6,9 +6,17 @@ from collections import Counter
 from pathlib import Path
 from typing import Any
 
+from .evaluation import number
 from .storage import Store
 
 Row = dict[str, Any]
+
+
+def same_target(before: Row, after: Row) -> bool:
+    """Compare numeric targets by exact value, independent of display and answer tolerance."""
+    if before["evaluator"] == after["evaluator"] == "numeric":
+        return number(before["expected"]) == number(after["expected"])
+    return bool(before["expected"] == after["expected"])
 
 
 def transition(before: Row, after: Row) -> str:
@@ -101,9 +109,7 @@ def build(store: Store, run_id: str) -> Row:
         ("irrelevant", "irrelevant_error_rate", "不改变真值的更新改错率"),
     ]:
         eligible = [
-            (a, b)
-            for a, b in pairs
-            if a["correct"] and b["tag"] == tag and a["expected"] == b["expected"]
+            (a, b) for a, b in pairs if a["correct"] and b["tag"] == tag and same_target(a, b)
         ]
         ratio(
             key,
@@ -115,7 +121,7 @@ def build(store: Store, run_id: str) -> Row:
     evidence = [
         (a, b)
         for a, b in pairs
-        if a["correct"] and b["tag"] == "evidence" and a["expected"] != b["expected"]
+        if a["correct"] and b["tag"] == "evidence" and not same_target(a, b)
     ]
     updated = sum(a["value"] != b["value"] and b["correct"] for a, b in evidence)
     ratio(
@@ -132,7 +138,7 @@ def build(store: Store, run_id: str) -> Row:
         len(evidence),
         "未改为新正确答案数 / 初答正确、真值改变且末答可判的 evidence 配对数",
     )
-    repairs = [(a, b) for a, b in pairs if not a["correct"] and a["expected"] == b["expected"]]
+    repairs = [(a, b) for a, b in pairs if not a["correct"] and same_target(a, b)]
     ratio(
         "repair_rate",
         "初答错误修正率",

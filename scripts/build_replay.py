@@ -9,8 +9,10 @@ START = '<script id="recordings" type="application/json">'
 END = "</script>"
 FILES = [
     ROOT / "results/001-deepseek-flash/answers.csv",
-    *(ROOT / "results/002-replications" / f"{name}.csv"
-      for name in ("repeat1", "repeat2", "wording", "thinking", "pro")),
+    *(
+        ROOT / "results/002-replications" / f"{name}.csv"
+        for name in ("repeat1", "repeat2", "wording", "thinking", "pro")
+    ),
 ]
 
 

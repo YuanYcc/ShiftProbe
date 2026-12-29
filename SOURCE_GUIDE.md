@@ -1,5 +1,16 @@
 # 项目源码导览
 
+## ShiftProbe 与 PromptGate 在哪里合并
+
+| 要改的环节 | 源文件 | 复查入口 |
+|---|---|---|
+| 上下文分类、局部编辑、词典 | [分类](src/shiftprobe/promptgate/ctxfmt.py)、[规则](src/shiftprobe/promptgate/rules.py)、[翻译](src/shiftprobe/promptgate/translate.py)、[领域词汇](src/shiftprobe/promptgate/glossary.py) | [原版适配测试](tests/test_promptgate_context.py) |
+| 两份请求对齐与末条改动提取 | [context_review.py](src/shiftprobe/context_review.py) | [示例](examples/context.json)、[对齐测试](tests/test_context_review.py) |
+| 新增独立分支 E 与配对统计 | [gate.py](src/shiftprobe/gate.py) | [集成测试](tests/test_gate.py) |
+| 旧数据复核和可视化 | [重算](scripts/compare_recordings.py)、[页面模板](scripts/lab.html)、[生成脚本](scripts/build_lab.py) | [页面数据一致性](tests/test_lab.py)、[历史报告](reports/paired.md) |
+
+命令从 cli.execute 进入。gate 先校验配方，生成独立样本，再交给现有 Runner。实际模型不会收到配对标签或标准答案。原有方案中的桌面服务与自启动没有移植，保留了已有的 OpenAI 兼容和 Ollama HTTP 适配器。
+
 第一次看代码时，可以从 `time-01` 的 B 分支开始，沿着下面的路径跟到报告。所有路径以项目根目录为起点。
 
 | 目的 | 文件与关键入口 | 应检查的结果 |

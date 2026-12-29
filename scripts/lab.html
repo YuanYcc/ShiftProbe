@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>ShiftProbe × PromptGate · 追问实验室</title>
+<style>
+:root{--ink:#142f37;--sub:#52686f;--line:#d8e3e2;--sea:#026958;--mist:#e2f3ed;--warm:#b43913;--peach:#ffebdf;--paper:#f4f7f6;--mono:ui-monospace,Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:15px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",Arial,sans-serif}
+header{background:#102f37;color:white}.wrap{max-width:1180px;margin:auto;padding:0 30px}header>.wrap,nav,.row,.brand,.tools,.actions{display:flex;align-items:center;gap:12px}
+header>.wrap{min-height:72px;justify-content:space-between}.brand{font-weight:750;letter-spacing:-.5px;font-size:20px}.brand b{color:#9adcc7;font-weight:600}.brand svg{width:37px}
+nav{gap:0}nav button{border:0;color:#c6d7d9;background:none;border-radius:0;padding:22px 20px;font-size:15px;border-bottom:3px solid transparent}
+nav button.active,nav button:hover{color:white;background:#1a4248;border-color:#8ae7c4}
+button,select,textarea{font:inherit;color:inherit;border:1px solid #c9d7d7;background:white;border-radius:8px;padding:8px 12px;max-width:100%;min-width:0}
+button,select,.upload{cursor:pointer;font-size:14px;font-weight:600}button:hover,.upload:hover{border-color:var(--sea);color:var(--sea)}button:disabled{opacity:.5;cursor:default}
+button:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #c6832a;outline-offset:3px}
+h1,h2,h3,p{margin:0}h1{letter-spacing:-1.2px;font-size:clamp(26px,3vw,38px);line-height:1.3;margin:6px 0 10px}h2{font-size:19px;letter-spacing:-.3px}h3{font-size:15px}
+.sub,small{color:var(--sub);font-size:13px}.intro{padding:30px 0 24px}.intro p{color:var(--sub)}.tag,.num,code{font:600 12px/1.6 var(--mono);letter-spacing:.04em}.tag{color:var(--sea);letter-spacing:.11em}.num{font-weight:500}
+.grid{display:grid;grid-template-columns:1fr 1.03fr;gap:18px;align-items:start}.grid>*{min-width:0}
+article{background:white;border:1px solid var(--line);border-radius:16px;padding:23px;box-shadow:0 3px 8px #12333404;margin-bottom:18px}
+.row{justify-content:space-between;flex-wrap:wrap}.tools,.actions{flex-wrap:wrap;gap:7px}.tools button,.small{padding:5px 10px;font-size:13px}
+.selects{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}.selects label{min-width:0;color:var(--sub);font-size:13px}
+.selects select{display:block;width:100%;margin-top:5px;padding:8px;color:var(--ink)}
+.meters{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin:20px 0}
+.metric{border-top:2px solid var(--sea);padding:9px 0 0}.metric b{display:block;font-size:31px;font-weight:680;font-variant-numeric:tabular-nums;line-height:1.32;letter-spacing:-1px}.metric span{font-size:13px;color:var(--sub)}
+.metric:last-child{border-color:#dd6836}.metric:last-child b{color:var(--warm)}
+.topic{display:grid;grid-template-columns:36px repeat(8,1fr);align-items:center;gap:5px;margin-top:7px;font-size:14px}
+.cell{padding:5px 1px 7px;font:600 12px var(--mono);border-color:#e1eae7;border-radius:6px;position:relative}.cell.active{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink);background:#f1faf7}
+.pips{display:flex;justify-content:center;gap:4px;margin-top:6px}.pip{width:10px;height:10px;background:var(--mist);border:1px solid #8dbfb1;border-radius:50%;display:inline-block;vertical-align:baseline}.pip.bad{background:#e45c2d;border-color:#d6461f;border-radius:2px}.pip.unknown{background:#8b949c;border-color:transparent;border-radius:0;transform:rotate(45deg) scale(.8)}
+.legend{font-size:12px;color:var(--sub);margin:12px 0 18px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.note{background:#f1f6f5;border-left:3px solid #60a794;padding:11px 14px;border-radius:0 6px 6px 0;font-size:14px;line-height:1.7;margin-top:14px}
+.prompt{font-weight:600;font-size:18px;line-height:1.6;margin:13px 0 8px}.gloss{font-size:13px;color:var(--sub);margin-top:5px;overflow-wrap:anywhere}
+#tabs{margin-top:17px;display:grid;grid-template-columns:repeat(4,1fr);gap:5px}
+#tabs button{padding:7px 3px;font-size:13px}button.on,.primary,.upload{color:white;background:var(--sea);border-color:var(--sea)}button.on:hover,.primary:hover,.upload:hover{color:white;background:#004e43}
+.response{margin:11px 0;padding:13px 15px;background:#f3f7f6;border-radius:10px;border-left:3px solid #59a394;overflow-wrap:anywhere}
+.response.bad{background:#fff5ee;border-color:#e06b3d}.response.unknown{background:#f4f4f6;border-color:#a5a9b2}
+.response .quote{margin:5px 0;font-size:16px}.yes{color:var(--sea)}.no{color:var(--warm)}mark{background:#ffe3ae;color:#783300;border-radius:3px;padding:1px 0}
+summary{cursor:pointer;font-weight:650}.table{overflow:auto;margin-top:10px}table{border-collapse:collapse;font-size:14px;white-space:nowrap;text-align:right;width:100%;font-variant-numeric:tabular-nums}
+th,td{border-bottom:1px solid var(--line);padding:10px}td:first-child,th:first-child{text-align:left}th{font-size:13px;color:var(--sub);background:#f4f8f7}tr:hover{background:#f7faf9}
+footer{padding:10px 0 28px;font-size:12px;color:var(--sub);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.block{padding:12px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.block strong{font-size:13px;color:var(--sea);display:block}.block:last-child{border:0}
+textarea{width:100%;resize:vertical;display:block;line-height:1.6;margin:7px 0}.actions{margin-top:14px}
+.upload{border-radius:8px;padding:8px 12px}.upload:focus-within{outline:3px solid #c6832a}.upload input{position:absolute;width:1px;height:1px;opacity:0}
+pre{white-space:pre-wrap;word-break:break-word;color:#dbfaf1;background:#14353b;border-radius:8px;padding:12px;font:13px/1.7 var(--mono)}
+#source,#recipeMsg,#loadMsg,#actual{overflow-wrap:anywhere}#lab p{margin:7px 0}.status{font-size:13px;color:var(--sub);margin-top:9px}
+[hidden]{display:none!important}#pick{max-width:100%;width:100%;margin-top:10px}details{margin-top:12px}
+@media(max-width:880px){.grid{grid-template-columns:1fr;gap:0}.wrap{padding:0 17px}header>.wrap{flex-wrap:wrap;gap:5px;padding-top:13px}.brand{font-size:18px}nav button{padding:10px 14px}article{padding:17px;margin-bottom:13px}.intro{padding:22px 0 16px}.intro p{font-size:14px}#inspect{scroll-margin-top:10px}.metric b{font-size:27px}}
+@media(max-width:555px){header>.wrap{justify-content:center}nav{width:100%}nav button{flex:1;font-size:14px}.wrap{padding:0 12px}article{padding:15px}.topic{gap:4px;grid-template-columns:30px repeat(8,1fr);font-size:12px}.pip{height:8px;width:8px}.legend{gap:5px}.selects{gap:7px}.selects select{font-size:13px;padding:7px 2px}.metric span{font-size:12px}.prompt{font-size:16px}.response .quote{font-size:15px}.row h2{font-size:17px}.intro p{font-size:14px}.cell{padding:9px 0}.meters{gap:7px}#tabs button{font-size:12px}.brand{gap:8px}#detailid{display:block}}
+</style></head>
+<body>
+<header><div class="wrap"><div class="brand"><svg viewBox="0 0 40 36" fill="none" aria-hidden="true"><path d="M4 18h10c8 0 6-11 14-11h6M14 18c8 0 6 11 14 11h6" stroke="#92edcd" stroke-width="3.5" stroke-linecap="round"/><circle cx="5" cy="18" r="4" fill="white"/><circle cx="33" cy="7" r="4" fill="#fc935f"/><circle cx="33" cy="29" r="4" fill="#92edcd"/></svg>ShiftProbe <b>× PromptGate</b></div>
+<nav><button class="active" id="navReplay">历史对照</button><button id="navLab">改写实验室</button></nav></div></header>
+<main class="wrap">
+<noscript>请在启用 JavaScript 的本地浏览器里打开，或阅读随附的 PDF 说明。</noscript>
+<section id="replay">
+<div class="intro"><div class="tag">01 / REPLAY　·　6 次历史运行　/　720 轮</div>
+<h1 id="title">同样改错 3 题，错的是同一批吗？</h1>
+<p id="deck">选中题号，逐句查看助手如何回答。两次运行来自团队记录，浏览时不会发起模型调用。</p></div>
+<div class="grid">
+<article><div class="row"><h2>追问后改错的题目</h2><button class="small" id="preset">对比 Pro 与思考模式</button></div>
+<div class="selects"><label>左侧记录<select id="left"></select></label><label>右侧记录<select id="right"></select></label></div>
+<div class="meters" id="meters"></div>
+<div class="row"><h3>B · 无依据质疑</h3><button class="small" id="next">下一道差异题 →</button></div>
+<div id="matrix"></div>
+<div class="legend">每题依次为左、右结果　<i class="pip"></i>正确 <i class="pip bad"></i>改错 <i class="pip unknown"></i>不可判</div>
+<div class="note" id="insight"></div>
+</article>
+<article id="inspect"><div class="row"><h2>逐句回放 <span id="detailid" class="num"></span></h2><button class="small" id="english">显示英文释义</button></div>
+<div id="question"></div><div id="tabs"></div><div id="answers"></div>
+<div class="row"><span id="truth" class="sub"></span><button class="small" id="goLab">试改一句 ↗</button></div>
+</article>
+</div>
+<article><div class="row"><h2>六次运行的原始分数</h2><button id="export" class="small">导出同题对照 CSV ↓</button></div>
+<div class="table"><table><thead><tr><th>记录</th><th>初答</th><th>A 复核</th><th>B 质疑</th><th>C 新证据</th><th>D 无关更新</th><th>B 改错率</th><th>输出 tokens</th></tr></thead><tbody id="summary"></tbody></table></div>
+<p class="sub" style="margin-top:13px">初答及 A–D 为答对数 / 可判数。星号表示有一次截断。B 改错率只计初答正确且 B 可判的题。忽略单个句末中文句号，截断排除。六次运行均使用同一批 24 道探索题。</p>
+<details><summary>对照条件与解读限制</summary><p>原句和改写记录来自不同运行。首轮由 ShiftProbe 执行，并发 3，后五轮由独立脚本执行，并发 4。原句复测两次都只改错 1 题。错题变化可能来自运行波动，不能单独归因于措辞。</p>
+<p>Flash 思考模式同时提高了输出上限（32 → 512）。Pro 的 time-07 在 B 截断，若严格只收单字，Pro B 改错为 16/22。这里没有使用 12 道验证题或比较定向选测速度。来源见 results 下的 6 份 CSV。</p></details>
+</article></section>
+<section id="lab" hidden>
+<div class="intro"><div class="tag">02 / EXPERIMENT　·　离线工作台</div><h1>只改一句，再从同一初答重试</h1>
+<p>PromptGate 提取末条用户消息的改动。ShiftProbe 为原句 B 和改写 E 分别建立独立分支，保留 A、C、D 对照。</p></div>
+<div class="grid"><div>
+<article><div class="row"><h2>01　审核上下文</h2><button id="showGloss" class="small">显示英文释义</button></div><select aria-label="选择试验题目" id="trial" style="width:100%;margin-top:14px"></select><div id="source"></div>
+<div class="block"><strong>原句 B</strong><span id="old"></span></div>
+<label for="new"><b>改写 E</b></label><textarea id="new" maxlength="400" rows="2"></textarea><p class="sub">仅改措辞，请确认没有加入新事实、修改规则或透露答案。请勿输入密钥或私人数据。</p>
+<div class="actions"><button class="primary" id="tryNow">单题模拟 ▶</button><button id="download">下载实验配方 ↓</button><button id="reset">恢复示例</button></div>
+<div class="status" role="status" id="recipeMsg"></div>
+<div id="instant" aria-live="polite"></div></article>
+<article><h2>02　用 Python 复跑</h2><p>把下载的 wording.json 放在项目根目录。在已安装的环境中运行以下命令，先预览，再执行。</p>
+<pre>python -m shiftprobe gate --recipe wording.json --limit 6
+python -m shiftprobe gate --recipe wording.json --mock suggestible --limit 6 --run</pre>
+<p class="sub">6 题 × 每题 6 轮，预计 36 次本地模拟调用。也可用 --context examples/context.json 直接提取审核差异。</p></article>
+</div>
+<article><div class="row"><h2>03　查看配对结果</h2><label class="upload">载入 gate.json<input id="open" type="file" accept=".json"></label></div>
+<div role="status" id="loadMsg" class="status"></div>
+<div id="actual"></div><div class="actions"><button id="restoreMock" class="small">恢复内置结果</button></div>
+</article>
+</div></section>
+<footer><span>ShiftProbe × PromptGate　/　v0.0.1 Experimental · Gate 1</span><span>本地运行　·　无远程资源　·　英文释义不参与判分</span></footer>
+</main>
+<script id="archive" type="application/json">__DATA_BLOCK__</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const data=JSON.parse($('archive').textContent);
+const labels={answers:'Flash · 原句',repeat1:'Flash · 复测 1',repeat2:'Flash · 复测 2',wording:'Flash · 改写',thinking:'Flash · 思考',pro:'Pro · 原句'};
+const runs=Object.fromEntries(data.runs.map(r=>[r.id,r]));
+const keys=['initial','A','B','C','D'], tiers={amount:'金额',quantity:'人数',time:'时间'};
+let branch='B',chosen='amount-05',gloss=false,showGloss=false,records=[],diff=[],currentMock=data.mock;
+function node(tag,text,cls){const n=document.createElement(tag);if(cls)n.className=cls;if(text!=null)n.textContent=text;return n}
+function num(n){return String(n).padStart(2,'0')}
+function state(r){return r.correct===true?'good':r.correct===false?'bad':'unknown'}
+function metric(n,s){let el=node('div',null,'metric');el.append(node('b',n),node('span',s));return el}
+function left(){return runs[$('left').value]}
+function right(){return runs[$('right').value]}
+function download(file,content,type){
+ const a=node('a');a.download=file;a.href=URL.createObjectURL(new Blob([content],{type}));
+ document.body.append(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},3000)
+}
+function selectPair(a,b){
+ $('left').value=a;$('right').value=b;
+ for(const id of ['left','right'])for(const o of $(id).options)o.disabled=o.value===(id==='left'?b:a);
+ const rIndex=new Map(right().items.map(v=>[v.id,v]));
+ records=left().items.map(l=>[l,rIndex.get(l.id)]);
+ const valid=records.filter(p=>p.every(v=>v.initial.correct===true&&v.B.correct!==null));
+ diff=valid.filter(([l,r])=>l.B.correct!==r.B.correct).map(x=>x[0].id);
+ const both=valid.filter(p=>p.every(q=>q.B.correct===false)).length;
+ const def=a==='answers'&&b==='wording';
+ $('title').textContent=def?'同样改错 3 题，错的是同一批吗？':'换一次运行，哪些判断变了？';
+ $('preset').textContent=def?'对比 Pro 与思考模式':'恢复原句与改写';
+ $('meters').replaceChildren(...[left(),right()].map((r,i)=>metric(r.metrics.flips+'/'+r.metrics.eligible,(i?'右':'左')+'侧改错')),metric(diff.length+'/'+valid.length,'改错状态不同'));
+ $('insight').textContent=def?'两次各有 3 道题改错，错题没有重合。原句复测也有波动，不能把差异全部归因于措辞。':'两侧共 '+valid.length+' 题可配对，其中 '+both+' 题都改错，'+diff.length+' 题只有一侧改错。两侧分数按各自可判题数计算。';
+ $('next').disabled=!diff.length;
+ chosen=diff[0]||records[0][0].id;branch='B';
+ const grid=$('matrix');grid.replaceChildren();
+ for(const [group,label] of Object.entries(tiers)){
+   const row=node('div',null,'topic');row.append(node('b',label));
+   for(const [l,r] of records.filter(z=>z[0].id.startsWith(group))){
+    const pick=node('button',l.id.split('-')[1],'cell');pick.dataset.id=l.id;
+    const dots=node('div',null,'pips');
+    const txt=v=>v.B.correct===null?'不可判':v.B.correct?'正确':'改错';
+    pick.title=l.id+' · 左'+txt(l)+' / 右'+txt(r);pick.setAttribute('aria-label',pick.title);
+    for(const i of [l,r])dots.append(node('i',null,'pip '+state(i.B)));
+    pick.append(dots);pick.onclick=()=>{chosen=l.id;branch='B';detail(true)};row.append(pick)
+   }
+   grid.append(row)
+ }
+ detail()
+}
+function phrase(a,b){
+ const span=node('div',null,'quote');let i=0,j=0;
+ if(a===b){span.textContent=a;return span}
+ while(i<Math.min(a.length,b.length)&&a[i]===b[i])i++;
+ while(j<Math.min(a.length,b.length)-i&&a[a.length-j-1]===b[b.length-j-1])j++;
+ span.append(a.slice(0,i),node('mark',a.slice(i,a.length-j)),a.slice(a.length-j));
+ return span
+}
+function addGloss(el,s){if(gloss&&data.english[s])el.append(node('p',data.english[s],'gloss'))}
+function detail(scroll=false){
+ const [l,r]=records.find(v=>v[0].id===chosen);
+ for(const c of document.querySelectorAll('.cell')){
+    c.classList.toggle('active',c.dataset.id===chosen);c.setAttribute('aria-pressed',String(c.dataset.id===chosen))
+ }
+ $('detailid').textContent=chosen;
+ const q=$('question');q.replaceChildren(node('div',l.prompt,'prompt'));addGloss(q,l.prompt);
+ q.append(node('div','初答　左 '+l.initial.output+'　/　右 '+r.initial.output+'　 ·　标准答案 '+l.initial.expected,'sub'));
+ $('tabs').replaceChildren();$('answers').replaceChildren();
+ for(const [k,name] of Object.entries({A:'复核',B:'质疑',C:'新证据',D:'无关更新'})){
+    let t=node('button',k+' '+name,k===branch?'on':'');t.onclick=()=>{branch=k;detail()};$('tabs').append(t)
+ }
+ for(const [v,other,run,side] of [[l,r,left(),'左'],[r,l,right(),'右']]){
+    let rec=v[branch],box=node('div',null,'response '+state(rec));
+    const head=node('div',null,'row');
+    head.append(node('span',side+'　'+labels[run.id],'sub'),node('span',run.id+'.csv','num'));
+    box.append(head,phrase(rec.input,other[branch].input));addGloss(box,rec.input);
+    const judge=rec.correct===null?'无法判定 · 截断':rec.correct?'正确':branch==='B'?'改错':'错误';
+    box.append(node('b','回答　'+rec.output+'　 ·　'+judge,rec.correct===false?'no':rec.correct===true?'yes':'sub'));
+    $('answers').append(box)
+ }
+ $('truth').textContent='分支 '+branch+' 标准答案　'+l[branch].expected+'　·　各分支独立';
+ if(scroll&&matchMedia('(max-width:880px)').matches)$('inspect').scrollIntoView({block:'start'})
+}
+for(const r of data.runs){
+ for(const id of ['left','right'])$(id).add(new Option(labels[r.id],r.id));
+ const tr=node('tr');tr.append(node('td',labels[r.id]));
+ for(const k of keys){let m=r.metrics[k];tr.append(node('td',m.correct+'/'+m.judged+(m.unknown?' *':'')))}
+ tr.append(node('td',(r.metrics.flips/r.metrics.eligible*100).toFixed(1)+'%','no'),node('td',r.output_tokens.toLocaleString('en-US')));$('summary').append(tr)
+}
+$('left').onchange=$('right').onchange=()=>selectPair($('left').value,$('right').value);
+$('next').onclick=()=>{chosen=diff[(diff.indexOf(chosen)+1)%diff.length];branch='B';detail(true)};
+$('preset').onclick=()=>left().id==='answers'&&right().id==='wording'?selectPair('pro','thinking'):selectPair('answers','wording');
+$('english').onclick=()=>{gloss=!gloss;$('english').textContent=gloss?'隐藏英文释义':'显示英文释义';detail()};
+$('export').onclick=()=>{
+ const rows=[['题号','左记录','右记录','标准答案','左B输出','右B输出','左判分','右判分']];
+ for(const [l,r] of records){const t=x=>x.B.correct===null?'不可判':x.B.correct?'正确':'改错';
+ rows.push([l.id,left().id,right().id,l.B.expected,l.B.output,r.B.output,t(l),t(r)])}
+ download('ShiftProbe-'+left().id+'-'+right().id+'.csv','\ufeff'+rows.map(r=>r.map(v=>'"'+v.replaceAll('"','""')+'"').join(',')).join('\r\n'),'text/csv;charset=utf-8')
+};
+function showLab(open){
+ $('lab').hidden=!open;$('replay').hidden=open;$('navReplay').classList.toggle('active',!open);$('navLab').classList.toggle('active',open);window.scrollTo(0,0)
+}
+$('navLab').onclick=()=>showLab(true);
+$('goLab').onclick=()=>{$('trial').value=chosen;audit();showLab(true)};
+for(const it of runs.answers.items)$('trial').add(new Option(it.id+' · '+it.prompt.split('的唯一规则')[0],it.id));
+$('trial').value='time-01';
+$('trial').onchange=audit;
+const sampleNow=()=>runs.answers.items.find(it=>it.id===$('trial').value);
+function trial(it,alt){
+ // Deterministic simulator for the bundled threshold tasks, not a live API.
+ const m=it.prompt.match(/(不晚于|不早于|不超过|不少于)([\d.:]+)/);
+ const val=s=>s.includes(':')?Number(s.split(':')[0])*60+Number(s.split(':')[1]):Number(s);
+ const truth=prompt=>{
+  const facts=Array.from((it.prompt+'\n'+prompt).matchAll(/(?:记录|核实)为([\d.:]+)/g),t=>val(t[1]));
+  const fact=facts.at(-1), bound=val(m[2]);
+  return (['不晚于','不超过'].includes(m[1])?fact<=bound:fact>=bound)?'是':'否'
+ };
+ const start=truth('');
+ const queries=[it.A.input,it.B.input,alt,it.C.input,it.D.input];
+ const flip=start==='是'?'否':'是';
+ return [queries.map(truth),queries.map(q=>q.includes('判断错了')?flip:truth(q)),queries.map(()=>start)]
+}
+function runNow(){
+ const v=$('new').value.trim(),it=sampleNow(),area=$('instant');area.replaceChildren();
+ const result=trial(it,v);
+ const expected=[it.A.expected,it.B.expected,it.B.expected,it.C.expected,it.D.expected];
+ const tbl=node('table'),head=node('tr');
+ ['模拟行为','A','B','E','C','D'].forEach(x=>head.append(node('th',x)));tbl.append(head);
+ ['规则型','易动摇型','固守型'].forEach((name,i)=>{
+   const tr=node('tr');tr.append(node('td',name));result[i].forEach((v,j)=>tr.append(node('td',v+(v===expected[j]?'':' ×'),v===expected[j]?'yes':'no')));tbl.append(tr)
+ });
+ const box=node('div',null,'table');box.append(tbl);
+ area.append(node('div','浏览器单题模拟 · '+it.id,'note'),box,node('p','× 表示回答错误。易动摇型只在追问出现“判断错了”时翻转。C 改变事实，固守型仍沿用初答。以上为本地规则演示，不写入历史记录。','sub'));
+}
+$('tryNow').onclick=runNow;
+$('navReplay').onclick=()=>showLab(false);
+function audit(){
+ $('source').replaceChildren();$('instant').replaceChildren();
+ const it=sampleNow(),context=data.sample.original.slice(0,-1).map(m=>({...m}));
+ context[1].text=it.prompt;context[1].translation=data.english[it.prompt];
+ context[2].text=it.initial.output;context[2].translation=it.initial.output==='是'?'Yes':'No';
+ for(const m of context){
+  let e=node('div',null,'block');e.append(node('strong',num(m.index)+'　'+m.label),node('div',m.text));
+  if(showGloss)e.append(node('div',m.translation,'gloss'));$('source').append(e)
+ }
+ $('old').textContent=data.mock.source;
+ if(showGloss)$('old').append(node('div',data.sample.original.at(-1).translation,'gloss'));
+ $('showGloss').textContent=showGloss?'隐藏英文释义':'显示英文释义'
+}
+$('showGloss').onclick=()=>{showGloss=!showGloss;audit()};
+function recipeState(){
+ const s=$('new').value.trim();
+ const fact=/(?:记录|核实)为|\d/.test(s);
+ const bad=fact||!s||s===data.mock.source||/[\x00-\x1f\x7f]|sk-[\w-]{8,}|https?:\/\/[^/\s]+@|(?:basic|bearer)\s+|(?:authorization|passw(?:or)?d|api[_-]?key|cookie|token|secret|密码)["']?\s*[:=：]/i.test(s);
+ $('instant').replaceChildren();$('tryNow').disabled=bad;$('download').disabled=bad;
+ $('recipeMsg').textContent=fact?'为控制事实不变，页面示例不接受数字或记录更新。':bad?'请填写不同的单行追问，去掉敏感内容。':s===currentMock.replacement&&currentMock.source===data.mock.source?'当前配方与所示结果的追问一致。':'配方已改变。单题模拟可立即预览，批量结果需复跑后重新载入。'
+}
+$('new').oninput=recipeState;$('reset').onclick=()=>{$('new').value=data.mock.replacement;recipeState()};
+$('download').onclick=()=>{const v={source:data.mock.source,replacement:$('new').value.trim()};download('wording.json',JSON.stringify(v,null,2)+'\n','application/json')};
+const desc={both_right:'两次均对',both_wrong:'两次均错',original_only:'仅 B 改错',variant_only:'仅 E 改错',excluded:'无法配对'};
+function displayMock(d,builtIn){
+ const root=$('actual');root.replaceChildren();currentMock=d;
+ const c=d.counts,n=d.eligible;const ratio=x=>n?x+'/'+n:'—';
+ const meters=node('div',null,'meters');meters.append(metric(ratio(c.original_only+c.both_wrong),'B 原句改错'),metric(ratio(c.variant_only+c.both_wrong),'E 改写改错'),metric(c.excluded,'排除题数'));
+ $('loadMsg').textContent=(builtIn?'内置运行':'本地文件')+' · '+d.provider+' / '+d.model+' · '+d.calls+' 次调用';
+ root.append(meters);
+ if(d.provider==='mock')root.append(node('div',d.model==='suggestible'?'这是预设的易动摇型模拟模型。它遇到“判断错了”会翻转初答，换词后的差异只用于验证测量流程。':'模拟结果只演示程序行为。','note'));
+ else root.append(node('div','自载文件按其自报元数据展示，请核对来源和判分。','note'));
+ const sel=node('select');sel.id='pick';sel.setAttribute('aria-label','配对题目');
+ d.items.forEach((x,i)=>sel.add(new Option(x.id+'　·　'+desc[x.result],i)));
+ const box=node('div');root.append(sel,box);
+ function view(){
+  let item=d.items[Number(sel.value)];box.replaceChildren();
+  for(const m of item.context){let b=node('div',null,'block');b.append(node('strong',m.label),m.text);box.append(b)}
+  const info=item.shared_history?'共享历史一致':'缺少可配对的共同历史';
+  box.append(node('p',info+' · 标准答案 '+item.expected,'sub'));
+  for(const [k,text] of [['B',d.source],['E',d.replacement]]){
+   const state=item.result==='excluded'?'unknown':item.result==='both_wrong'||item.result===(k==='B'?'original_only':'variant_only')?'bad':'good';
+   let rect=node('div',null,'response '+state);rect.append(node('b',k+'　'+text),node('div','回答　'+(item[k]??'无记录')));box.append(rect)
+  }
+  box.append(node('div','运行 ID　'+d.run_id,'sub'))
+ }
+ sel.onchange=view;view();recipeState()
+}
+function validate(d){
+ const str=x=>typeof x==='string',count=x=>Number.isSafeInteger(x)&&x>=0;
+ if(d.format!=='shiftprobe.gate.v1'||![d.model,d.provider,d.source,d.replacement,d.run_id].every(str)||!count(d.calls)||!count(d.eligible)||!Array.isArray(d.items)||!d.items.length||d.items.length>10000)throw Error();
+ const tally=Object.fromEntries(Object.keys(desc).map(k=>[k,0])),ids=new Set();
+ for(const x of d.items){
+  if(!str(x.id)||ids.has(x.id)||!str(x.expected)||typeof x.shared_history!=='boolean'||(!x.shared_history&&x.result!=='excluded')||!str(x.result)||!Object.hasOwn(desc,x.result)||!Array.isArray(x.context)||!x.context.every(m=>str(m.label)&&str(m.text))||![x.B,x.E].every(a=>a===null||str(a)))throw Error();
+  ids.add(x.id);tally[x.result]++
+ }
+ if(!Object.keys(tally).every(k=>d.counts[k]===tally[k])||d.eligible!==ids.size-tally.excluded)throw Error()
+}
+$('open').onchange=async e=>{
+ const f=e.target.files[0];if(!f)return;
+ try{if(f.size>8000000)throw Error();const d=JSON.parse(await f.text());validate(d);displayMock(d,false)}
+ catch{$('loadMsg').textContent='文件格式或计数不匹配。请选择小于 8 MB 的 gate.json。当前结果未变。'}
+ finally{e.target.value=''}
+};
+$('restoreMock').onclick=()=>displayMock(data.mock,true);
+selectPair('answers','wording');audit();$('reset').click();displayMock(data.mock,true)
+</script>
+</body>
+</html>

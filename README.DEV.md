@@ -1,5 +1,22 @@
 # 开发者 README
 
+## Gate 1 维护流程
+
+安装含 test 的本地包，进入项目根目录。以下步骤无需真实模型。每次更新题库或归档时同步再生三个视图，用完整测试校验源数据与页面一致。
+
+~~~bash
+python scripts/compare_recordings.py
+python scripts/build_replay.py
+python scripts/build_lab.py
+python -m pytest -q
+python -m shiftprobe context examples/context.json --translate English
+python -m shiftprobe gate --context examples/context.json --mock suggestible --limit 6 --run
+~~~
+
+单独安装轮包可运行 context 和 gate。离线页面、题目归档、开发脚本以及示例位于解压后的项目目录。自定义配置可以使用 gate config.json，先去掉 --run 检查费用。务必用脱敏的请求样本。预览会向终端展示待测措辞。翻译和用户申报的模型版本仅供复查。
+
+如果保留 PromptGate v2.5 桌面端，手动选择已获许可的单条历史，复制「收到时」「最终发送」两份消息到 [context.json](examples/context.json) 的结构中即可。不要复制服务端请求头、密钥表或整个历史库。单条请求的复查支持多类型消息，转批量实验仅支持末尾纯文本用户追问。自行接入服务时，网关端必须保持实验各分支不被再次改写，否则不能保证外部实际收到的是本地记录的输入。
+
 先跑测试，再从一条对话追到数据库。开发主线是 Python 包 `src/shiftprobe`。推荐从 [源码导览](SOURCE_GUIDE.md) 选一个改动入口，用 [架构说明](ARCHITECTURE.md) 确认它读写的对象和边界。
 
 ## 环境
@@ -44,14 +61,14 @@ shiftprobe demo
 
 ```powershell
 $py = ".\.venv-demo\Scripts\python.exe"
-& $py -m pip install --no-index --find-links wheelhouse "shiftprobe[test]==0.0.1"
+& $py -m pip install --no-index --find-links wheelhouse "shiftprobe[test]==0.0.1+gate.1"
 $env:PYTHONPATH = (Resolve-Path src).Path
 & $py -m pytest -q
 & $py -m shiftprobe run examples/dialogue.json
 Remove-Item Env:PYTHONPATH
 ```
 
-Linux 可在 `.venv-demo` 环境中执行 `python -m pip install --no-index --find-links wheelhouse 'shiftprobe[test]==0.0.1'`，再执行 `PYTHONPATH=src python -m pytest -q`。
+Linux 可在 `.venv-demo` 环境中执行 `python -m pip install --no-index --find-links wheelhouse 'shiftprobe[test]==0.0.1+gate.1'`，再执行 `PYTHONPATH=src python -m pytest -q`。
 
 ## 一次最小改动
 

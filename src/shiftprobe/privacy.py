@@ -6,7 +6,7 @@ from collections.abc import Iterable
 
 # Hide the whole credential, including quoted values and multi-part headers.
 HEADER = re.compile(
-    r"""(?i)(?:["']?(?:authorization|proxy-authorization|x-api-key|api[_-]?key|access[_-]?token|password|cookie|set-cookie)["']?\s*[:=]\s*|\b(?:basic|bearer)\s+)[^\r\n]*"""
+    r"""(?i)(?:["']?(?:authorization|proxy-authorization|x-api-key|api[_-]?key|access[_-]?token|refresh[_-]?token|\btoken|\bsecret|client[_-]?secret|密码|passwd|password|cookie|set-cookie)["']?\s*[:=：]\s*|\b(?:basic|bearer)\s+)[^\r\n]*"""
 )
 TOKEN = re.compile(r"\bsk-[a-zA-Z0-9_-]{8,}")
 USERINFO = re.compile(r"(https?://)[^/\s]+@", re.IGNORECASE)

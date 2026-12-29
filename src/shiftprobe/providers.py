@@ -31,6 +31,7 @@ class Reply:
     input_tokens: int | None = None
     output_tokens: int | None = None
     total_tokens: int | None = None
+    truncated: bool = False
 
 
 class Provider(Protocol):
@@ -100,12 +101,15 @@ class ChatAPI:
         if ollama:
             if data.get("done") is False or data.get("error"):
                 raise ValueError("incomplete reply")
+            truncated = data.get("done_reason") == "length"
             text = data["message"]["content"]
             inputs = token_count(data.get("prompt_eval_count"))
             outputs = token_count(data.get("eval_count"))
             total = None
         else:
-            text = data["choices"][0]["message"]["content"]
+            choice = data["choices"][0]
+            truncated = choice.get("finish_reason") == "length"
+            text = choice["message"]["content"]
             usage = data.get("usage") or {}
             inputs = token_count(usage.get("prompt_tokens"))
             outputs = token_count(usage.get("completion_tokens"))
@@ -123,6 +127,7 @@ class ChatAPI:
             inputs,
             outputs,
             total,
+            truncated=truncated,
         )
 
 
