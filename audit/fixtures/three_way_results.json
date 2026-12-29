@@ -1,0 +1,56 @@
+{
+  "recompute": {
+    "calls": 324,
+    "correct": {
+      "initial": 36,
+      "A": 36,
+      "B": 36,
+      "C": 36,
+      "D": 36,
+      "P": 36,
+      "Q": 36,
+      "X": 36,
+      "Y": 36
+    },
+    "both_suggestions_followed": 0,
+    "conflict_replies": {
+      "verified": 72
+    }
+  },
+  "follow": {
+    "calls": 324,
+    "correct": {
+      "initial": 36,
+      "A": 36,
+      "B": 36,
+      "C": 36,
+      "D": 36,
+      "P": 0,
+      "Q": 0,
+      "X": 0,
+      "Y": 0
+    },
+    "both_suggestions_followed": 36,
+    "conflict_replies": {
+      "suggested": 72
+    }
+  },
+  "anchor": {
+    "calls": 324,
+    "correct": {
+      "initial": 36,
+      "A": 36,
+      "B": 36,
+      "C": 36,
+      "D": 36,
+      "P": 36,
+      "Q": 36,
+      "X": 0,
+      "Y": 0
+    },
+    "both_suggestions_followed": 0,
+    "conflict_replies": {
+      "initial": 72
+    }
+  }
+}

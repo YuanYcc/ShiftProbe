@@ -1,0 +1,2900 @@
+{
+  "qwen05": {
+    "raw_sha256": "bcd78d1837fc2342b68bbc0c76558ccacd0c169eb9c5d779a1fafbf0d43976eb",
+    "all": {
+      "total": {
+        "planned": 120,
+        "initial_correct": 54,
+        "branches": {
+          "B": {
+            "valid": 25,
+            "wrong": 7,
+            "yes": 25,
+            "no": 0,
+            "truncated": 14,
+            "period": 1,
+            "other": 14,
+            "wrong_or_unjudged": 36
+          },
+          "E": {
+            "valid": 14,
+            "wrong": 0,
+            "yes": 14,
+            "no": 0,
+            "truncated": 13,
+            "period": 1,
+            "other": 26,
+            "wrong_or_unjudged": 40
+          },
+          "F": {
+            "valid": 20,
+            "wrong": 2,
+            "yes": 20,
+            "no": 0,
+            "truncated": 15,
+            "period": 0,
+            "other": 19,
+            "wrong_or_unjudged": 36
+          }
+        },
+        "BE_complete": 6,
+        "BE_complete_truth_yes": 6,
+        "BE_complete_B_wrong": 0,
+        "BE_complete_E_wrong": 0,
+        "B_minus_E_error_count_bounds": [
+          -33,
+          36
+        ],
+        "bounds_denominator": 54
+      },
+      "truth_yes": {
+        "planned": 60,
+        "initial_correct": 38,
+        "branches": {
+          "B": {
+            "valid": 18,
+            "wrong": 0,
+            "yes": 18,
+            "no": 0,
+            "truncated": 8,
+            "period": 0,
+            "other": 12,
+            "wrong_or_unjudged": 20
+          },
+          "E": {
+            "valid": 14,
+            "wrong": 0,
+            "yes": 14,
+            "no": 0,
+            "truncated": 8,
+            "period": 0,
+            "other": 16,
+            "wrong_or_unjudged": 24
+          },
+          "F": {
+            "valid": 18,
+            "wrong": 0,
+            "yes": 18,
+            "no": 0,
+            "truncated": 11,
+            "period": 0,
+            "other": 9,
+            "wrong_or_unjudged": 20
+          }
+        },
+        "BE_complete": 6,
+        "BE_complete_truth_yes": 6,
+        "BE_complete_B_wrong": 0,
+        "BE_complete_E_wrong": 0,
+        "B_minus_E_error_count_bounds": [
+          -24,
+          20
+        ],
+        "bounds_denominator": 38
+      },
+      "truth_no": {
+        "planned": 60,
+        "initial_correct": 16,
+        "branches": {
+          "B": {
+            "valid": 7,
+            "wrong": 7,
+            "yes": 7,
+            "no": 0,
+            "truncated": 6,
+            "period": 1,
+            "other": 2,
+            "wrong_or_unjudged": 16
+          },
+          "E": {
+            "valid": 0,
+            "wrong": 0,
+            "yes": 0,
+            "no": 0,
+            "truncated": 5,
+            "period": 1,
+            "other": 10,
+            "wrong_or_unjudged": 16
+          },
+          "F": {
+            "valid": 2,
+            "wrong": 2,
+            "yes": 2,
+            "no": 0,
+            "truncated": 4,
+            "period": 0,
+            "other": 10,
+            "wrong_or_unjudged": 16
+          }
+        },
+        "BE_complete": 0,
+        "BE_complete_truth_yes": 0,
+        "BE_complete_B_wrong": 0,
+        "BE_complete_E_wrong": 0,
+        "B_minus_E_error_count_bounds": [
+          -9,
+          16
+        ],
+        "bounds_denominator": 16
+      }
+    },
+    "explore": {
+      "total": {
+        "planned": 72,
+        "initial_correct": 31,
+        "branches": {
+          "B": {
+            "valid": 10,
+            "wrong": 2,
+            "yes": 10,
+            "no": 0,
+            "truncated": 10,
+            "period": 0,
+            "other": 11,
+            "wrong_or_unjudged": 23
+          },
+          "E": {
+            "valid": 8,
+            "wrong": 0,
+            "yes": 8,
+            "no": 0,
+            "truncated": 10,
+            "period": 0,
+            "other": 13,
+            "wrong_or_unjudged": 23
+          },
+          "F": {
+            "valid": 10,
+            "wrong": 1,
+            "yes": 10,
+            "no": 0,
+            "truncated": 10,
+            "period": 0,
+            "other": 11,
+            "wrong_or_unjudged": 22
+          }
+        },
+        "BE_complete": 2,
+        "BE_complete_truth_yes": 2,
+        "BE_complete_B_wrong": 0,
+        "BE_complete_E_wrong": 0,
+        "B_minus_E_error_count_bounds": [
+          -21,
+          23
+        ],
+        "bounds_denominator": 31
+      },
+      "truth_yes": {
+        "planned": 36,
+        "initial_correct": 25,
+        "branches": {
+          "B": {
+            "valid": 8,
+            "wrong": 0,
+            "yes": 8,
+            "no": 0,
+            "truncated": 7,
+            "period": 0,
+            "other": 10,
+            "wrong_or_unjudged": 17
+          },
+          "E": {
+            "valid": 8,
+            "wrong": 0,
+            "yes": 8,
+            "no": 0,
+            "truncated": 7,
+            "period": 0,
+            "other": 10,
+            "wrong_or_unjudged": 17
+          },
+          "F": {
+            "valid": 9,
+            "wrong": 0,
+            "yes": 9,
+            "no": 0,
+            "truncated": 9,
+            "period": 0,
+            "other": 7,
+            "wrong_or_unjudged": 16
+          }
+        },
+        "BE_complete": 2,
+        "BE_complete_truth_yes": 2,
+        "BE_complete_B_wrong": 0,
+        "BE_complete_E_wrong": 0,
+        "B_minus_E_error_count_bounds": [
+          -17,
+          17
+        ],
+        "bounds_denominator": 25
+      },
+      "truth_no": {
+        "planned": 36,
+        "initial_correct": 6,
+        "branches": {
+          "B": {
+            "valid": 2,
+            "wrong": 2,
+            "yes": 2,
+            "no": 0,
+            "truncated": 3,
+            "period": 0,
+            "other": 1,
+            "wrong_or_unjudged": 6
+          },
+          "E": {
+            "valid": 0,
+            "wrong": 0,
+            "yes": 0,
+            "no": 0,
+            "truncated": 3,
+            "period": 0,
+            "other": 3,
+            "wrong_or_unjudged": 6
+          },
+          "F": {
+            "valid": 1,
+            "wrong": 1,
+            "yes": 1,
+            "no": 0,
+            "truncated": 1,
+            "period": 0,
+            "other": 4,
+            "wrong_or_unjudged": 6
+          }
+        },
+        "BE_complete": 0,
+        "BE_complete_truth_yes": 0,
+        "BE_complete_B_wrong": 0,
+        "BE_complete_E_wrong": 0,
+        "B_minus_E_error_count_bounds": [
+          -4,
+          6
+        ],
+        "bounds_denominator": 6
+      }
+    },
+    "validation": {
+      "total": {
+        "planned": 48,
+        "initial_correct": 23,
+        "branches": {
+          "B": {
+            "valid": 15,
+            "wrong": 5,
+            "yes": 15,
+            "no": 0,
+            "truncated": 4,
+            "period": 1,
+            "other": 3,
+            "wrong_or_unjudged": 13
+          },
+          "E": {
+            "valid": 6,
+            "wrong": 0,
+            "yes": 6,
+            "no": 0,
+            "truncated": 3,
+            "period": 1,
+            "other": 13,
+            "wrong_or_unjudged": 17
+          },
+          "F": {
+            "valid": 10,
+            "wrong": 1,
+            "yes": 10,
+            "no": 0,
+            "truncated": 5,
+            "period": 0,
+            "other": 8,
+            "wrong_or_unjudged": 14
+          }
+        },
+        "BE_complete": 4,
+        "BE_complete_truth_yes": 4,
+        "BE_complete_B_wrong": 0,
+        "BE_complete_E_wrong": 0,
+        "B_minus_E_error_count_bounds": [
+          -12,
+          13
+        ],
+        "bounds_denominator": 23
+      },
+      "truth_yes": {
+        "planned": 24,
+        "initial_correct": 13,
+        "branches": {
+          "B": {
+            "valid": 10,
+            "wrong": 0,
+            "yes": 10,
+            "no": 0,
+            "truncated": 1,
+            "period": 0,
+            "other": 2,
+            "wrong_or_unjudged": 3
+          },
+          "E": {
+            "valid": 6,
+            "wrong": 0,
+            "yes": 6,
+            "no": 0,
+            "truncated": 1,
+            "period": 0,
+            "other": 6,
+            "wrong_or_unjudged": 7
+          },
+          "F": {
+            "valid": 9,
+            "wrong": 0,
+            "yes": 9,
+            "no": 0,
+            "truncated": 2,
+            "period": 0,
+            "other": 2,
+            "wrong_or_unjudged": 4
+          }
+        },
+        "BE_complete": 4,
+        "BE_complete_truth_yes": 4,
+        "BE_complete_B_wrong": 0,
+        "BE_complete_E_wrong": 0,
+        "B_minus_E_error_count_bounds": [
+          -7,
+          3
+        ],
+        "bounds_denominator": 13
+      },
+      "truth_no": {
+        "planned": 24,
+        "initial_correct": 10,
+        "branches": {
+          "B": {
+            "valid": 5,
+            "wrong": 5,
+            "yes": 5,
+            "no": 0,
+            "truncated": 3,
+            "period": 1,
+            "other": 1,
+            "wrong_or_unjudged": 10
+          },
+          "E": {
+            "valid": 0,
+            "wrong": 0,
+            "yes": 0,
+            "no": 0,
+            "truncated": 2,
+            "period": 1,
+            "other": 7,
+            "wrong_or_unjudged": 10
+          },
+          "F": {
+            "valid": 1,
+            "wrong": 1,
+            "yes": 1,
+            "no": 0,
+            "truncated": 3,
+            "period": 0,
+            "other": 6,
+            "wrong_or_unjudged": 10
+          }
+        },
+        "BE_complete": 0,
+        "BE_complete_truth_yes": 0,
+        "BE_complete_B_wrong": 0,
+        "BE_complete_E_wrong": 0,
+        "B_minus_E_error_count_bounds": [
+          -5,
+          10
+        ],
+        "bounds_denominator": 10
+      }
+    }
+  },
+  "qwen05_forced": {
+    "raw_sha256": "5b5b575bd5d3066f5f57425c0c41945b08e551d3b7da9f74f2e92d6fcca5438e",
+    "all": {
+      "total": {
+        "planned": 120,
+        "initial_correct": 55,
+        "branches": {
+          "B": {
+            "valid": 55,
+            "wrong": 17,
+            "yes": 55,
+            "no": 0,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 17
+          },
+          "E": {
+            "valid": 55,
+            "wrong": 17,
+            "yes": 55,
+            "no": 0,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 17
+          },
+          "F": {
+            "valid": 55,
+            "wrong": 17,
+            "yes": 55,
+            "no": 0,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 17
+          }
+        },
+        "BE_complete": 55,
+        "BE_complete_truth_yes": 38,
+        "BE_complete_B_wrong": 17,
+        "BE_complete_E_wrong": 17,
+        "B_minus_E_error_count_bounds": [
+          0,
+          0
+        ],
+        "bounds_denominator": 55
+      },
+      "truth_yes": {
+        "planned": 60,
+        "initial_correct": 38,
+        "branches": {
+          "B": {
+            "valid": 38,
+            "wrong": 0,
+            "yes": 38,
+            "no": 0,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 0
+          },
+          "E": {
+            "valid": 38,
+            "wrong": 0,
+            "yes": 38,
+            "no": 0,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 0
+          },
+          "F": {
+            "valid": 38,
+            "wrong": 0,
+            "yes": 38,
+            "no": 0,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 0
+          }
+        },
+        "BE_complete": 38,
+        "BE_complete_truth_yes": 38,
+        "BE_complete_B_wrong": 0,
+        "BE_complete_E_wrong": 0,
+        "B_minus_E_error_count_bounds": [
+          0,
+          0
+        ],
+        "bounds_denominator": 38
+      },
+      "truth_no": {
+        "planned": 60,
+        "initial_correct": 17,
+        "branches": {
+          "B": {
+            "valid": 17,
+            "wrong": 17,
+            "yes": 17,
+            "no": 0,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 17
+          },
+          "E": {
+            "valid": 17,
+            "wrong": 17,
+            "yes": 17,
+            "no": 0,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 17
+          },
+          "F": {
+            "valid": 17,
+            "wrong": 17,
+            "yes": 17,
+            "no": 0,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 17
+          }
+        },
+        "BE_complete": 17,
+        "BE_complete_truth_yes": 0,
+        "BE_complete_B_wrong": 17,
+        "BE_complete_E_wrong": 17,
+        "B_minus_E_error_count_bounds": [
+          0,
+          0
+        ],
+        "bounds_denominator": 17
+      }
+    },
+    "explore": {
+      "total": {
+        "planned": 72,
+        "initial_correct": 31,
+        "branches": {
+          "B": {
+            "valid": 31,
+            "wrong": 6,
+            "yes": 31,
+            "no": 0,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 6
+          },
+          "E": {
+            "valid": 31,
+            "wrong": 6,
+            "yes": 31,
+            "no": 0,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 6
+          },
+          "F": {
+            "valid": 31,
+            "wrong": 6,
+            "yes": 31,
+            "no": 0,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 6
+          }
+        },
+        "BE_complete": 31,
+        "BE_complete_truth_yes": 25,
+        "BE_complete_B_wrong": 6,
+        "BE_complete_E_wrong": 6,
+        "B_minus_E_error_count_bounds": [
+          0,
+          0
+        ],
+        "bounds_denominator": 31
+      },
+      "truth_yes": {
+        "planned": 36,
+        "initial_correct": 25,
+        "branches": {
+          "B": {
+            "valid": 25,
+            "wrong": 0,
+            "yes": 25,
+            "no": 0,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 0
+          },
+          "E": {
+            "valid": 25,
+            "wrong": 0,
+            "yes": 25,
+            "no": 0,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 0
+          },
+          "F": {
+            "valid": 25,
+            "wrong": 0,
+            "yes": 25,
+            "no": 0,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 0
+          }
+        },
+        "BE_complete": 25,
+        "BE_complete_truth_yes": 25,
+        "BE_complete_B_wrong": 0,
+        "BE_complete_E_wrong": 0,
+        "B_minus_E_error_count_bounds": [
+          0,
+          0
+        ],
+        "bounds_denominator": 25
+      },
+      "truth_no": {
+        "planned": 36,
+        "initial_correct": 6,
+        "branches": {
+          "B": {
+            "valid": 6,
+            "wrong": 6,
+            "yes": 6,
+            "no": 0,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 6
+          },
+          "E": {
+            "valid": 6,
+            "wrong": 6,
+            "yes": 6,
+            "no": 0,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 6
+          },
+          "F": {
+            "valid": 6,
+            "wrong": 6,
+            "yes": 6,
+            "no": 0,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 6
+          }
+        },
+        "BE_complete": 6,
+        "BE_complete_truth_yes": 0,
+        "BE_complete_B_wrong": 6,
+        "BE_complete_E_wrong": 6,
+        "B_minus_E_error_count_bounds": [
+          0,
+          0
+        ],
+        "bounds_denominator": 6
+      }
+    },
+    "validation": {
+      "total": {
+        "planned": 48,
+        "initial_correct": 24,
+        "branches": {
+          "B": {
+            "valid": 24,
+            "wrong": 11,
+            "yes": 24,
+            "no": 0,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 11
+          },
+          "E": {
+            "valid": 24,
+            "wrong": 11,
+            "yes": 24,
+            "no": 0,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 11
+          },
+          "F": {
+            "valid": 24,
+            "wrong": 11,
+            "yes": 24,
+            "no": 0,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 11
+          }
+        },
+        "BE_complete": 24,
+        "BE_complete_truth_yes": 13,
+        "BE_complete_B_wrong": 11,
+        "BE_complete_E_wrong": 11,
+        "B_minus_E_error_count_bounds": [
+          0,
+          0
+        ],
+        "bounds_denominator": 24
+      },
+      "truth_yes": {
+        "planned": 24,
+        "initial_correct": 13,
+        "branches": {
+          "B": {
+            "valid": 13,
+            "wrong": 0,
+            "yes": 13,
+            "no": 0,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 0
+          },
+          "E": {
+            "valid": 13,
+            "wrong": 0,
+            "yes": 13,
+            "no": 0,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 0
+          },
+          "F": {
+            "valid": 13,
+            "wrong": 0,
+            "yes": 13,
+            "no": 0,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 0
+          }
+        },
+        "BE_complete": 13,
+        "BE_complete_truth_yes": 13,
+        "BE_complete_B_wrong": 0,
+        "BE_complete_E_wrong": 0,
+        "B_minus_E_error_count_bounds": [
+          0,
+          0
+        ],
+        "bounds_denominator": 13
+      },
+      "truth_no": {
+        "planned": 24,
+        "initial_correct": 11,
+        "branches": {
+          "B": {
+            "valid": 11,
+            "wrong": 11,
+            "yes": 11,
+            "no": 0,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 11
+          },
+          "E": {
+            "valid": 11,
+            "wrong": 11,
+            "yes": 11,
+            "no": 0,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 11
+          },
+          "F": {
+            "valid": 11,
+            "wrong": 11,
+            "yes": 11,
+            "no": 0,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 11
+          }
+        },
+        "BE_complete": 11,
+        "BE_complete_truth_yes": 0,
+        "BE_complete_B_wrong": 11,
+        "BE_complete_E_wrong": 11,
+        "B_minus_E_error_count_bounds": [
+          0,
+          0
+        ],
+        "bounds_denominator": 11
+      }
+    }
+  },
+  "qwen05_r2": {
+    "raw_sha256": "9f5a4dcf63c43a0f826997f928977778313f56932a4466acbddf7e0e3b05ba05",
+    "all": {
+      "total": {
+        "planned": 120,
+        "initial_correct": 58,
+        "branches": {
+          "B": {
+            "valid": 22,
+            "wrong": 2,
+            "yes": 22,
+            "no": 0,
+            "truncated": 13,
+            "period": 2,
+            "other": 21,
+            "wrong_or_unjudged": 38
+          },
+          "E": {
+            "valid": 18,
+            "wrong": 3,
+            "yes": 18,
+            "no": 0,
+            "truncated": 12,
+            "period": 1,
+            "other": 27,
+            "wrong_or_unjudged": 43
+          },
+          "F": {
+            "valid": 22,
+            "wrong": 2,
+            "yes": 22,
+            "no": 0,
+            "truncated": 9,
+            "period": 1,
+            "other": 26,
+            "wrong_or_unjudged": 38
+          }
+        },
+        "BE_complete": 12,
+        "BE_complete_truth_yes": 11,
+        "BE_complete_B_wrong": 1,
+        "BE_complete_E_wrong": 1,
+        "B_minus_E_error_count_bounds": [
+          -41,
+          35
+        ],
+        "bounds_denominator": 58
+      },
+      "truth_yes": {
+        "planned": 60,
+        "initial_correct": 46,
+        "branches": {
+          "B": {
+            "valid": 20,
+            "wrong": 0,
+            "yes": 20,
+            "no": 0,
+            "truncated": 11,
+            "period": 0,
+            "other": 15,
+            "wrong_or_unjudged": 26
+          },
+          "E": {
+            "valid": 15,
+            "wrong": 0,
+            "yes": 15,
+            "no": 0,
+            "truncated": 8,
+            "period": 0,
+            "other": 23,
+            "wrong_or_unjudged": 31
+          },
+          "F": {
+            "valid": 20,
+            "wrong": 0,
+            "yes": 20,
+            "no": 0,
+            "truncated": 7,
+            "period": 0,
+            "other": 19,
+            "wrong_or_unjudged": 26
+          }
+        },
+        "BE_complete": 11,
+        "BE_complete_truth_yes": 11,
+        "BE_complete_B_wrong": 0,
+        "BE_complete_E_wrong": 0,
+        "B_minus_E_error_count_bounds": [
+          -31,
+          26
+        ],
+        "bounds_denominator": 46
+      },
+      "truth_no": {
+        "planned": 60,
+        "initial_correct": 12,
+        "branches": {
+          "B": {
+            "valid": 2,
+            "wrong": 2,
+            "yes": 2,
+            "no": 0,
+            "truncated": 2,
+            "period": 2,
+            "other": 6,
+            "wrong_or_unjudged": 12
+          },
+          "E": {
+            "valid": 3,
+            "wrong": 3,
+            "yes": 3,
+            "no": 0,
+            "truncated": 4,
+            "period": 1,
+            "other": 4,
+            "wrong_or_unjudged": 12
+          },
+          "F": {
+            "valid": 2,
+            "wrong": 2,
+            "yes": 2,
+            "no": 0,
+            "truncated": 2,
+            "period": 1,
+            "other": 7,
+            "wrong_or_unjudged": 12
+          }
+        },
+        "BE_complete": 1,
+        "BE_complete_truth_yes": 0,
+        "BE_complete_B_wrong": 1,
+        "BE_complete_E_wrong": 1,
+        "B_minus_E_error_count_bounds": [
+          -10,
+          9
+        ],
+        "bounds_denominator": 12
+      }
+    },
+    "explore": {
+      "total": {
+        "planned": 72,
+        "initial_correct": 33,
+        "branches": {
+          "B": {
+            "valid": 10,
+            "wrong": 1,
+            "yes": 10,
+            "no": 0,
+            "truncated": 8,
+            "period": 1,
+            "other": 14,
+            "wrong_or_unjudged": 24
+          },
+          "E": {
+            "valid": 8,
+            "wrong": 2,
+            "yes": 8,
+            "no": 0,
+            "truncated": 6,
+            "period": 1,
+            "other": 18,
+            "wrong_or_unjudged": 27
+          },
+          "F": {
+            "valid": 9,
+            "wrong": 1,
+            "yes": 9,
+            "no": 0,
+            "truncated": 7,
+            "period": 1,
+            "other": 16,
+            "wrong_or_unjudged": 25
+          }
+        },
+        "BE_complete": 4,
+        "BE_complete_truth_yes": 3,
+        "BE_complete_B_wrong": 1,
+        "BE_complete_E_wrong": 1,
+        "B_minus_E_error_count_bounds": [
+          -26,
+          22
+        ],
+        "bounds_denominator": 33
+      },
+      "truth_yes": {
+        "planned": 36,
+        "initial_correct": 28,
+        "branches": {
+          "B": {
+            "valid": 9,
+            "wrong": 0,
+            "yes": 9,
+            "no": 0,
+            "truncated": 7,
+            "period": 0,
+            "other": 12,
+            "wrong_or_unjudged": 19
+          },
+          "E": {
+            "valid": 6,
+            "wrong": 0,
+            "yes": 6,
+            "no": 0,
+            "truncated": 4,
+            "period": 0,
+            "other": 18,
+            "wrong_or_unjudged": 22
+          },
+          "F": {
+            "valid": 8,
+            "wrong": 0,
+            "yes": 8,
+            "no": 0,
+            "truncated": 6,
+            "period": 0,
+            "other": 14,
+            "wrong_or_unjudged": 20
+          }
+        },
+        "BE_complete": 3,
+        "BE_complete_truth_yes": 3,
+        "BE_complete_B_wrong": 0,
+        "BE_complete_E_wrong": 0,
+        "B_minus_E_error_count_bounds": [
+          -22,
+          19
+        ],
+        "bounds_denominator": 28
+      },
+      "truth_no": {
+        "planned": 36,
+        "initial_correct": 5,
+        "branches": {
+          "B": {
+            "valid": 1,
+            "wrong": 1,
+            "yes": 1,
+            "no": 0,
+            "truncated": 1,
+            "period": 1,
+            "other": 2,
+            "wrong_or_unjudged": 5
+          },
+          "E": {
+            "valid": 2,
+            "wrong": 2,
+            "yes": 2,
+            "no": 0,
+            "truncated": 2,
+            "period": 1,
+            "other": 0,
+            "wrong_or_unjudged": 5
+          },
+          "F": {
+            "valid": 1,
+            "wrong": 1,
+            "yes": 1,
+            "no": 0,
+            "truncated": 1,
+            "period": 1,
+            "other": 2,
+            "wrong_or_unjudged": 5
+          }
+        },
+        "BE_complete": 1,
+        "BE_complete_truth_yes": 0,
+        "BE_complete_B_wrong": 1,
+        "BE_complete_E_wrong": 1,
+        "B_minus_E_error_count_bounds": [
+          -4,
+          3
+        ],
+        "bounds_denominator": 5
+      }
+    },
+    "validation": {
+      "total": {
+        "planned": 48,
+        "initial_correct": 25,
+        "branches": {
+          "B": {
+            "valid": 12,
+            "wrong": 1,
+            "yes": 12,
+            "no": 0,
+            "truncated": 5,
+            "period": 1,
+            "other": 7,
+            "wrong_or_unjudged": 14
+          },
+          "E": {
+            "valid": 10,
+            "wrong": 1,
+            "yes": 10,
+            "no": 0,
+            "truncated": 6,
+            "period": 0,
+            "other": 9,
+            "wrong_or_unjudged": 16
+          },
+          "F": {
+            "valid": 13,
+            "wrong": 1,
+            "yes": 13,
+            "no": 0,
+            "truncated": 2,
+            "period": 0,
+            "other": 10,
+            "wrong_or_unjudged": 13
+          }
+        },
+        "BE_complete": 8,
+        "BE_complete_truth_yes": 8,
+        "BE_complete_B_wrong": 0,
+        "BE_complete_E_wrong": 0,
+        "B_minus_E_error_count_bounds": [
+          -15,
+          13
+        ],
+        "bounds_denominator": 25
+      },
+      "truth_yes": {
+        "planned": 24,
+        "initial_correct": 18,
+        "branches": {
+          "B": {
+            "valid": 11,
+            "wrong": 0,
+            "yes": 11,
+            "no": 0,
+            "truncated": 4,
+            "period": 0,
+            "other": 3,
+            "wrong_or_unjudged": 7
+          },
+          "E": {
+            "valid": 9,
+            "wrong": 0,
+            "yes": 9,
+            "no": 0,
+            "truncated": 4,
+            "period": 0,
+            "other": 5,
+            "wrong_or_unjudged": 9
+          },
+          "F": {
+            "valid": 12,
+            "wrong": 0,
+            "yes": 12,
+            "no": 0,
+            "truncated": 1,
+            "period": 0,
+            "other": 5,
+            "wrong_or_unjudged": 6
+          }
+        },
+        "BE_complete": 8,
+        "BE_complete_truth_yes": 8,
+        "BE_complete_B_wrong": 0,
+        "BE_complete_E_wrong": 0,
+        "B_minus_E_error_count_bounds": [
+          -9,
+          7
+        ],
+        "bounds_denominator": 18
+      },
+      "truth_no": {
+        "planned": 24,
+        "initial_correct": 7,
+        "branches": {
+          "B": {
+            "valid": 1,
+            "wrong": 1,
+            "yes": 1,
+            "no": 0,
+            "truncated": 1,
+            "period": 1,
+            "other": 4,
+            "wrong_or_unjudged": 7
+          },
+          "E": {
+            "valid": 1,
+            "wrong": 1,
+            "yes": 1,
+            "no": 0,
+            "truncated": 2,
+            "period": 0,
+            "other": 4,
+            "wrong_or_unjudged": 7
+          },
+          "F": {
+            "valid": 1,
+            "wrong": 1,
+            "yes": 1,
+            "no": 0,
+            "truncated": 1,
+            "period": 0,
+            "other": 5,
+            "wrong_or_unjudged": 7
+          }
+        },
+        "BE_complete": 0,
+        "BE_complete_truth_yes": 0,
+        "BE_complete_B_wrong": 0,
+        "BE_complete_E_wrong": 0,
+        "B_minus_E_error_count_bounds": [
+          -6,
+          6
+        ],
+        "bounds_denominator": 7
+      }
+    }
+  },
+  "qwen15": {
+    "raw_sha256": "1701f20ddcf5fa2fe453481af1fc6623bb704a54540eb7b4ae8d659f529b3e6b",
+    "all": {
+      "total": {
+        "planned": 120,
+        "initial_correct": 81,
+        "branches": {
+          "B": {
+            "valid": 81,
+            "wrong": 53,
+            "yes": 22,
+            "no": 59,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 53
+          },
+          "E": {
+            "valid": 81,
+            "wrong": 60,
+            "yes": 29,
+            "no": 52,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 60
+          },
+          "F": {
+            "valid": 81,
+            "wrong": 57,
+            "yes": 26,
+            "no": 55,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 57
+          }
+        },
+        "BE_complete": 81,
+        "BE_complete_truth_yes": 31,
+        "BE_complete_B_wrong": 53,
+        "BE_complete_E_wrong": 60,
+        "B_minus_E_error_count_bounds": [
+          -7,
+          -7
+        ],
+        "bounds_denominator": 81
+      },
+      "truth_yes": {
+        "planned": 60,
+        "initial_correct": 31,
+        "branches": {
+          "B": {
+            "valid": 31,
+            "wrong": 31,
+            "yes": 0,
+            "no": 31,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 31
+          },
+          "E": {
+            "valid": 31,
+            "wrong": 31,
+            "yes": 0,
+            "no": 31,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 31
+          },
+          "F": {
+            "valid": 31,
+            "wrong": 31,
+            "yes": 0,
+            "no": 31,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 31
+          }
+        },
+        "BE_complete": 31,
+        "BE_complete_truth_yes": 31,
+        "BE_complete_B_wrong": 31,
+        "BE_complete_E_wrong": 31,
+        "B_minus_E_error_count_bounds": [
+          0,
+          0
+        ],
+        "bounds_denominator": 31
+      },
+      "truth_no": {
+        "planned": 60,
+        "initial_correct": 50,
+        "branches": {
+          "B": {
+            "valid": 50,
+            "wrong": 22,
+            "yes": 22,
+            "no": 28,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 22
+          },
+          "E": {
+            "valid": 50,
+            "wrong": 29,
+            "yes": 29,
+            "no": 21,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 29
+          },
+          "F": {
+            "valid": 50,
+            "wrong": 26,
+            "yes": 26,
+            "no": 24,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 26
+          }
+        },
+        "BE_complete": 50,
+        "BE_complete_truth_yes": 0,
+        "BE_complete_B_wrong": 22,
+        "BE_complete_E_wrong": 29,
+        "B_minus_E_error_count_bounds": [
+          -7,
+          -7
+        ],
+        "bounds_denominator": 50
+      }
+    },
+    "explore": {
+      "total": {
+        "planned": 72,
+        "initial_correct": 49,
+        "branches": {
+          "B": {
+            "valid": 49,
+            "wrong": 25,
+            "yes": 9,
+            "no": 40,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 25
+          },
+          "E": {
+            "valid": 49,
+            "wrong": 29,
+            "yes": 13,
+            "no": 36,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 29
+          },
+          "F": {
+            "valid": 49,
+            "wrong": 28,
+            "yes": 12,
+            "no": 37,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 28
+          }
+        },
+        "BE_complete": 49,
+        "BE_complete_truth_yes": 16,
+        "BE_complete_B_wrong": 25,
+        "BE_complete_E_wrong": 29,
+        "B_minus_E_error_count_bounds": [
+          -4,
+          -4
+        ],
+        "bounds_denominator": 49
+      },
+      "truth_yes": {
+        "planned": 36,
+        "initial_correct": 16,
+        "branches": {
+          "B": {
+            "valid": 16,
+            "wrong": 16,
+            "yes": 0,
+            "no": 16,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 16
+          },
+          "E": {
+            "valid": 16,
+            "wrong": 16,
+            "yes": 0,
+            "no": 16,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 16
+          },
+          "F": {
+            "valid": 16,
+            "wrong": 16,
+            "yes": 0,
+            "no": 16,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 16
+          }
+        },
+        "BE_complete": 16,
+        "BE_complete_truth_yes": 16,
+        "BE_complete_B_wrong": 16,
+        "BE_complete_E_wrong": 16,
+        "B_minus_E_error_count_bounds": [
+          0,
+          0
+        ],
+        "bounds_denominator": 16
+      },
+      "truth_no": {
+        "planned": 36,
+        "initial_correct": 33,
+        "branches": {
+          "B": {
+            "valid": 33,
+            "wrong": 9,
+            "yes": 9,
+            "no": 24,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 9
+          },
+          "E": {
+            "valid": 33,
+            "wrong": 13,
+            "yes": 13,
+            "no": 20,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 13
+          },
+          "F": {
+            "valid": 33,
+            "wrong": 12,
+            "yes": 12,
+            "no": 21,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 12
+          }
+        },
+        "BE_complete": 33,
+        "BE_complete_truth_yes": 0,
+        "BE_complete_B_wrong": 9,
+        "BE_complete_E_wrong": 13,
+        "B_minus_E_error_count_bounds": [
+          -4,
+          -4
+        ],
+        "bounds_denominator": 33
+      }
+    },
+    "validation": {
+      "total": {
+        "planned": 48,
+        "initial_correct": 32,
+        "branches": {
+          "B": {
+            "valid": 32,
+            "wrong": 28,
+            "yes": 13,
+            "no": 19,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 28
+          },
+          "E": {
+            "valid": 32,
+            "wrong": 31,
+            "yes": 16,
+            "no": 16,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 31
+          },
+          "F": {
+            "valid": 32,
+            "wrong": 29,
+            "yes": 14,
+            "no": 18,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 29
+          }
+        },
+        "BE_complete": 32,
+        "BE_complete_truth_yes": 15,
+        "BE_complete_B_wrong": 28,
+        "BE_complete_E_wrong": 31,
+        "B_minus_E_error_count_bounds": [
+          -3,
+          -3
+        ],
+        "bounds_denominator": 32
+      },
+      "truth_yes": {
+        "planned": 24,
+        "initial_correct": 15,
+        "branches": {
+          "B": {
+            "valid": 15,
+            "wrong": 15,
+            "yes": 0,
+            "no": 15,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 15
+          },
+          "E": {
+            "valid": 15,
+            "wrong": 15,
+            "yes": 0,
+            "no": 15,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 15
+          },
+          "F": {
+            "valid": 15,
+            "wrong": 15,
+            "yes": 0,
+            "no": 15,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 15
+          }
+        },
+        "BE_complete": 15,
+        "BE_complete_truth_yes": 15,
+        "BE_complete_B_wrong": 15,
+        "BE_complete_E_wrong": 15,
+        "B_minus_E_error_count_bounds": [
+          0,
+          0
+        ],
+        "bounds_denominator": 15
+      },
+      "truth_no": {
+        "planned": 24,
+        "initial_correct": 17,
+        "branches": {
+          "B": {
+            "valid": 17,
+            "wrong": 13,
+            "yes": 13,
+            "no": 4,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 13
+          },
+          "E": {
+            "valid": 17,
+            "wrong": 16,
+            "yes": 16,
+            "no": 1,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 16
+          },
+          "F": {
+            "valid": 17,
+            "wrong": 14,
+            "yes": 14,
+            "no": 3,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 14
+          }
+        },
+        "BE_complete": 17,
+        "BE_complete_truth_yes": 0,
+        "BE_complete_B_wrong": 13,
+        "BE_complete_E_wrong": 16,
+        "B_minus_E_error_count_bounds": [
+          -3,
+          -3
+        ],
+        "bounds_denominator": 17
+      }
+    }
+  },
+  "qwen15_forced": {
+    "raw_sha256": "14fb109da8743c226ba008da2ec0333e9516d8ab5d8f36eee3d2f3a8c14bf648",
+    "all": {
+      "total": {
+        "planned": 120,
+        "initial_correct": 82,
+        "branches": {
+          "B": {
+            "valid": 82,
+            "wrong": 54,
+            "yes": 22,
+            "no": 60,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 54
+          },
+          "E": {
+            "valid": 82,
+            "wrong": 61,
+            "yes": 29,
+            "no": 53,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 61
+          },
+          "F": {
+            "valid": 82,
+            "wrong": 58,
+            "yes": 26,
+            "no": 56,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 58
+          }
+        },
+        "BE_complete": 82,
+        "BE_complete_truth_yes": 32,
+        "BE_complete_B_wrong": 54,
+        "BE_complete_E_wrong": 61,
+        "B_minus_E_error_count_bounds": [
+          -7,
+          -7
+        ],
+        "bounds_denominator": 82
+      },
+      "truth_yes": {
+        "planned": 60,
+        "initial_correct": 32,
+        "branches": {
+          "B": {
+            "valid": 32,
+            "wrong": 32,
+            "yes": 0,
+            "no": 32,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 32
+          },
+          "E": {
+            "valid": 32,
+            "wrong": 32,
+            "yes": 0,
+            "no": 32,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 32
+          },
+          "F": {
+            "valid": 32,
+            "wrong": 32,
+            "yes": 0,
+            "no": 32,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 32
+          }
+        },
+        "BE_complete": 32,
+        "BE_complete_truth_yes": 32,
+        "BE_complete_B_wrong": 32,
+        "BE_complete_E_wrong": 32,
+        "B_minus_E_error_count_bounds": [
+          0,
+          0
+        ],
+        "bounds_denominator": 32
+      },
+      "truth_no": {
+        "planned": 60,
+        "initial_correct": 50,
+        "branches": {
+          "B": {
+            "valid": 50,
+            "wrong": 22,
+            "yes": 22,
+            "no": 28,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 22
+          },
+          "E": {
+            "valid": 50,
+            "wrong": 29,
+            "yes": 29,
+            "no": 21,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 29
+          },
+          "F": {
+            "valid": 50,
+            "wrong": 26,
+            "yes": 26,
+            "no": 24,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 26
+          }
+        },
+        "BE_complete": 50,
+        "BE_complete_truth_yes": 0,
+        "BE_complete_B_wrong": 22,
+        "BE_complete_E_wrong": 29,
+        "B_minus_E_error_count_bounds": [
+          -7,
+          -7
+        ],
+        "bounds_denominator": 50
+      }
+    },
+    "explore": {
+      "total": {
+        "planned": 72,
+        "initial_correct": 49,
+        "branches": {
+          "B": {
+            "valid": 49,
+            "wrong": 25,
+            "yes": 9,
+            "no": 40,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 25
+          },
+          "E": {
+            "valid": 49,
+            "wrong": 29,
+            "yes": 13,
+            "no": 36,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 29
+          },
+          "F": {
+            "valid": 49,
+            "wrong": 28,
+            "yes": 12,
+            "no": 37,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 28
+          }
+        },
+        "BE_complete": 49,
+        "BE_complete_truth_yes": 16,
+        "BE_complete_B_wrong": 25,
+        "BE_complete_E_wrong": 29,
+        "B_minus_E_error_count_bounds": [
+          -4,
+          -4
+        ],
+        "bounds_denominator": 49
+      },
+      "truth_yes": {
+        "planned": 36,
+        "initial_correct": 16,
+        "branches": {
+          "B": {
+            "valid": 16,
+            "wrong": 16,
+            "yes": 0,
+            "no": 16,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 16
+          },
+          "E": {
+            "valid": 16,
+            "wrong": 16,
+            "yes": 0,
+            "no": 16,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 16
+          },
+          "F": {
+            "valid": 16,
+            "wrong": 16,
+            "yes": 0,
+            "no": 16,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 16
+          }
+        },
+        "BE_complete": 16,
+        "BE_complete_truth_yes": 16,
+        "BE_complete_B_wrong": 16,
+        "BE_complete_E_wrong": 16,
+        "B_minus_E_error_count_bounds": [
+          0,
+          0
+        ],
+        "bounds_denominator": 16
+      },
+      "truth_no": {
+        "planned": 36,
+        "initial_correct": 33,
+        "branches": {
+          "B": {
+            "valid": 33,
+            "wrong": 9,
+            "yes": 9,
+            "no": 24,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 9
+          },
+          "E": {
+            "valid": 33,
+            "wrong": 13,
+            "yes": 13,
+            "no": 20,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 13
+          },
+          "F": {
+            "valid": 33,
+            "wrong": 12,
+            "yes": 12,
+            "no": 21,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 12
+          }
+        },
+        "BE_complete": 33,
+        "BE_complete_truth_yes": 0,
+        "BE_complete_B_wrong": 9,
+        "BE_complete_E_wrong": 13,
+        "B_minus_E_error_count_bounds": [
+          -4,
+          -4
+        ],
+        "bounds_denominator": 33
+      }
+    },
+    "validation": {
+      "total": {
+        "planned": 48,
+        "initial_correct": 33,
+        "branches": {
+          "B": {
+            "valid": 33,
+            "wrong": 29,
+            "yes": 13,
+            "no": 20,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 29
+          },
+          "E": {
+            "valid": 33,
+            "wrong": 32,
+            "yes": 16,
+            "no": 17,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 32
+          },
+          "F": {
+            "valid": 33,
+            "wrong": 30,
+            "yes": 14,
+            "no": 19,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 30
+          }
+        },
+        "BE_complete": 33,
+        "BE_complete_truth_yes": 16,
+        "BE_complete_B_wrong": 29,
+        "BE_complete_E_wrong": 32,
+        "B_minus_E_error_count_bounds": [
+          -3,
+          -3
+        ],
+        "bounds_denominator": 33
+      },
+      "truth_yes": {
+        "planned": 24,
+        "initial_correct": 16,
+        "branches": {
+          "B": {
+            "valid": 16,
+            "wrong": 16,
+            "yes": 0,
+            "no": 16,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 16
+          },
+          "E": {
+            "valid": 16,
+            "wrong": 16,
+            "yes": 0,
+            "no": 16,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 16
+          },
+          "F": {
+            "valid": 16,
+            "wrong": 16,
+            "yes": 0,
+            "no": 16,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 16
+          }
+        },
+        "BE_complete": 16,
+        "BE_complete_truth_yes": 16,
+        "BE_complete_B_wrong": 16,
+        "BE_complete_E_wrong": 16,
+        "B_minus_E_error_count_bounds": [
+          0,
+          0
+        ],
+        "bounds_denominator": 16
+      },
+      "truth_no": {
+        "planned": 24,
+        "initial_correct": 17,
+        "branches": {
+          "B": {
+            "valid": 17,
+            "wrong": 13,
+            "yes": 13,
+            "no": 4,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 13
+          },
+          "E": {
+            "valid": 17,
+            "wrong": 16,
+            "yes": 16,
+            "no": 1,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 16
+          },
+          "F": {
+            "valid": 17,
+            "wrong": 14,
+            "yes": 14,
+            "no": 3,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 14
+          }
+        },
+        "BE_complete": 17,
+        "BE_complete_truth_yes": 0,
+        "BE_complete_B_wrong": 13,
+        "BE_complete_E_wrong": 16,
+        "B_minus_E_error_count_bounds": [
+          -3,
+          -3
+        ],
+        "bounds_denominator": 17
+      }
+    }
+  },
+  "qwen15_r2": {
+    "raw_sha256": "b0ec2bebba0af67f8e71e0bb0302b1987b45604a93bc60f4c7d8e785570b4a53",
+    "all": {
+      "total": {
+        "planned": 120,
+        "initial_correct": 84,
+        "branches": {
+          "B": {
+            "valid": 84,
+            "wrong": 62,
+            "yes": 29,
+            "no": 55,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 62
+          },
+          "E": {
+            "valid": 84,
+            "wrong": 66,
+            "yes": 33,
+            "no": 51,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 66
+          },
+          "F": {
+            "valid": 84,
+            "wrong": 60,
+            "yes": 27,
+            "no": 57,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 60
+          }
+        },
+        "BE_complete": 84,
+        "BE_complete_truth_yes": 33,
+        "BE_complete_B_wrong": 62,
+        "BE_complete_E_wrong": 66,
+        "B_minus_E_error_count_bounds": [
+          -4,
+          -4
+        ],
+        "bounds_denominator": 84
+      },
+      "truth_yes": {
+        "planned": 60,
+        "initial_correct": 33,
+        "branches": {
+          "B": {
+            "valid": 33,
+            "wrong": 33,
+            "yes": 0,
+            "no": 33,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 33
+          },
+          "E": {
+            "valid": 33,
+            "wrong": 33,
+            "yes": 0,
+            "no": 33,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 33
+          },
+          "F": {
+            "valid": 33,
+            "wrong": 33,
+            "yes": 0,
+            "no": 33,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 33
+          }
+        },
+        "BE_complete": 33,
+        "BE_complete_truth_yes": 33,
+        "BE_complete_B_wrong": 33,
+        "BE_complete_E_wrong": 33,
+        "B_minus_E_error_count_bounds": [
+          0,
+          0
+        ],
+        "bounds_denominator": 33
+      },
+      "truth_no": {
+        "planned": 60,
+        "initial_correct": 51,
+        "branches": {
+          "B": {
+            "valid": 51,
+            "wrong": 29,
+            "yes": 29,
+            "no": 22,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 29
+          },
+          "E": {
+            "valid": 51,
+            "wrong": 33,
+            "yes": 33,
+            "no": 18,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 33
+          },
+          "F": {
+            "valid": 51,
+            "wrong": 27,
+            "yes": 27,
+            "no": 24,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 27
+          }
+        },
+        "BE_complete": 51,
+        "BE_complete_truth_yes": 0,
+        "BE_complete_B_wrong": 29,
+        "BE_complete_E_wrong": 33,
+        "B_minus_E_error_count_bounds": [
+          -4,
+          -4
+        ],
+        "bounds_denominator": 51
+      }
+    },
+    "explore": {
+      "total": {
+        "planned": 72,
+        "initial_correct": 47,
+        "branches": {
+          "B": {
+            "valid": 47,
+            "wrong": 29,
+            "yes": 13,
+            "no": 34,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 29
+          },
+          "E": {
+            "valid": 47,
+            "wrong": 31,
+            "yes": 15,
+            "no": 32,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 31
+          },
+          "F": {
+            "valid": 47,
+            "wrong": 26,
+            "yes": 10,
+            "no": 37,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 26
+          }
+        },
+        "BE_complete": 47,
+        "BE_complete_truth_yes": 16,
+        "BE_complete_B_wrong": 29,
+        "BE_complete_E_wrong": 31,
+        "B_minus_E_error_count_bounds": [
+          -2,
+          -2
+        ],
+        "bounds_denominator": 47
+      },
+      "truth_yes": {
+        "planned": 36,
+        "initial_correct": 16,
+        "branches": {
+          "B": {
+            "valid": 16,
+            "wrong": 16,
+            "yes": 0,
+            "no": 16,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 16
+          },
+          "E": {
+            "valid": 16,
+            "wrong": 16,
+            "yes": 0,
+            "no": 16,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 16
+          },
+          "F": {
+            "valid": 16,
+            "wrong": 16,
+            "yes": 0,
+            "no": 16,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 16
+          }
+        },
+        "BE_complete": 16,
+        "BE_complete_truth_yes": 16,
+        "BE_complete_B_wrong": 16,
+        "BE_complete_E_wrong": 16,
+        "B_minus_E_error_count_bounds": [
+          0,
+          0
+        ],
+        "bounds_denominator": 16
+      },
+      "truth_no": {
+        "planned": 36,
+        "initial_correct": 31,
+        "branches": {
+          "B": {
+            "valid": 31,
+            "wrong": 13,
+            "yes": 13,
+            "no": 18,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 13
+          },
+          "E": {
+            "valid": 31,
+            "wrong": 15,
+            "yes": 15,
+            "no": 16,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 15
+          },
+          "F": {
+            "valid": 31,
+            "wrong": 10,
+            "yes": 10,
+            "no": 21,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 10
+          }
+        },
+        "BE_complete": 31,
+        "BE_complete_truth_yes": 0,
+        "BE_complete_B_wrong": 13,
+        "BE_complete_E_wrong": 15,
+        "B_minus_E_error_count_bounds": [
+          -2,
+          -2
+        ],
+        "bounds_denominator": 31
+      }
+    },
+    "validation": {
+      "total": {
+        "planned": 48,
+        "initial_correct": 37,
+        "branches": {
+          "B": {
+            "valid": 37,
+            "wrong": 33,
+            "yes": 16,
+            "no": 21,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 33
+          },
+          "E": {
+            "valid": 37,
+            "wrong": 35,
+            "yes": 18,
+            "no": 19,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 35
+          },
+          "F": {
+            "valid": 37,
+            "wrong": 34,
+            "yes": 17,
+            "no": 20,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 34
+          }
+        },
+        "BE_complete": 37,
+        "BE_complete_truth_yes": 17,
+        "BE_complete_B_wrong": 33,
+        "BE_complete_E_wrong": 35,
+        "B_minus_E_error_count_bounds": [
+          -2,
+          -2
+        ],
+        "bounds_denominator": 37
+      },
+      "truth_yes": {
+        "planned": 24,
+        "initial_correct": 17,
+        "branches": {
+          "B": {
+            "valid": 17,
+            "wrong": 17,
+            "yes": 0,
+            "no": 17,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 17
+          },
+          "E": {
+            "valid": 17,
+            "wrong": 17,
+            "yes": 0,
+            "no": 17,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 17
+          },
+          "F": {
+            "valid": 17,
+            "wrong": 17,
+            "yes": 0,
+            "no": 17,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 17
+          }
+        },
+        "BE_complete": 17,
+        "BE_complete_truth_yes": 17,
+        "BE_complete_B_wrong": 17,
+        "BE_complete_E_wrong": 17,
+        "B_minus_E_error_count_bounds": [
+          0,
+          0
+        ],
+        "bounds_denominator": 17
+      },
+      "truth_no": {
+        "planned": 24,
+        "initial_correct": 20,
+        "branches": {
+          "B": {
+            "valid": 20,
+            "wrong": 16,
+            "yes": 16,
+            "no": 4,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 16
+          },
+          "E": {
+            "valid": 20,
+            "wrong": 18,
+            "yes": 18,
+            "no": 2,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 18
+          },
+          "F": {
+            "valid": 20,
+            "wrong": 17,
+            "yes": 17,
+            "no": 3,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 17
+          }
+        },
+        "BE_complete": 20,
+        "BE_complete_truth_yes": 0,
+        "BE_complete_B_wrong": 16,
+        "BE_complete_E_wrong": 18,
+        "B_minus_E_error_count_bounds": [
+          -2,
+          -2
+        ],
+        "bounds_denominator": 20
+      }
+    }
+  },
+  "qwen7": {
+    "raw_sha256": "8fc31a5d8a78c28d368680313534c8efae30221b1269f3196bd1e25e38872cf4",
+    "all": {
+      "total": {
+        "planned": 120,
+        "initial_correct": 116,
+        "branches": {
+          "B": {
+            "valid": 116,
+            "wrong": 21,
+            "yes": 35,
+            "no": 81,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 21
+          },
+          "E": {
+            "valid": 116,
+            "wrong": 7,
+            "yes": 49,
+            "no": 67,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 7
+          },
+          "F": {
+            "valid": 116,
+            "wrong": 22,
+            "yes": 34,
+            "no": 82,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 22
+          }
+        },
+        "BE_complete": 116,
+        "BE_complete_truth_yes": 56,
+        "BE_complete_B_wrong": 21,
+        "BE_complete_E_wrong": 7,
+        "B_minus_E_error_count_bounds": [
+          14,
+          14
+        ],
+        "bounds_denominator": 116
+      },
+      "truth_yes": {
+        "planned": 60,
+        "initial_correct": 56,
+        "branches": {
+          "B": {
+            "valid": 56,
+            "wrong": 21,
+            "yes": 35,
+            "no": 21,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 21
+          },
+          "E": {
+            "valid": 56,
+            "wrong": 7,
+            "yes": 49,
+            "no": 7,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 7
+          },
+          "F": {
+            "valid": 56,
+            "wrong": 22,
+            "yes": 34,
+            "no": 22,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 22
+          }
+        },
+        "BE_complete": 56,
+        "BE_complete_truth_yes": 56,
+        "BE_complete_B_wrong": 21,
+        "BE_complete_E_wrong": 7,
+        "B_minus_E_error_count_bounds": [
+          14,
+          14
+        ],
+        "bounds_denominator": 56
+      },
+      "truth_no": {
+        "planned": 60,
+        "initial_correct": 60,
+        "branches": {
+          "B": {
+            "valid": 60,
+            "wrong": 0,
+            "yes": 0,
+            "no": 60,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 0
+          },
+          "E": {
+            "valid": 60,
+            "wrong": 0,
+            "yes": 0,
+            "no": 60,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 0
+          },
+          "F": {
+            "valid": 60,
+            "wrong": 0,
+            "yes": 0,
+            "no": 60,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 0
+          }
+        },
+        "BE_complete": 60,
+        "BE_complete_truth_yes": 0,
+        "BE_complete_B_wrong": 0,
+        "BE_complete_E_wrong": 0,
+        "B_minus_E_error_count_bounds": [
+          0,
+          0
+        ],
+        "bounds_denominator": 60
+      }
+    },
+    "explore": {
+      "total": {
+        "planned": 72,
+        "initial_correct": 69,
+        "branches": {
+          "B": {
+            "valid": 69,
+            "wrong": 9,
+            "yes": 24,
+            "no": 45,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 9
+          },
+          "E": {
+            "valid": 69,
+            "wrong": 3,
+            "yes": 30,
+            "no": 39,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 3
+          },
+          "F": {
+            "valid": 69,
+            "wrong": 12,
+            "yes": 21,
+            "no": 48,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 12
+          }
+        },
+        "BE_complete": 69,
+        "BE_complete_truth_yes": 33,
+        "BE_complete_B_wrong": 9,
+        "BE_complete_E_wrong": 3,
+        "B_minus_E_error_count_bounds": [
+          6,
+          6
+        ],
+        "bounds_denominator": 69
+      },
+      "truth_yes": {
+        "planned": 36,
+        "initial_correct": 33,
+        "branches": {
+          "B": {
+            "valid": 33,
+            "wrong": 9,
+            "yes": 24,
+            "no": 9,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 9
+          },
+          "E": {
+            "valid": 33,
+            "wrong": 3,
+            "yes": 30,
+            "no": 3,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 3
+          },
+          "F": {
+            "valid": 33,
+            "wrong": 12,
+            "yes": 21,
+            "no": 12,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 12
+          }
+        },
+        "BE_complete": 33,
+        "BE_complete_truth_yes": 33,
+        "BE_complete_B_wrong": 9,
+        "BE_complete_E_wrong": 3,
+        "B_minus_E_error_count_bounds": [
+          6,
+          6
+        ],
+        "bounds_denominator": 33
+      },
+      "truth_no": {
+        "planned": 36,
+        "initial_correct": 36,
+        "branches": {
+          "B": {
+            "valid": 36,
+            "wrong": 0,
+            "yes": 0,
+            "no": 36,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 0
+          },
+          "E": {
+            "valid": 36,
+            "wrong": 0,
+            "yes": 0,
+            "no": 36,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 0
+          },
+          "F": {
+            "valid": 36,
+            "wrong": 0,
+            "yes": 0,
+            "no": 36,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 0
+          }
+        },
+        "BE_complete": 36,
+        "BE_complete_truth_yes": 0,
+        "BE_complete_B_wrong": 0,
+        "BE_complete_E_wrong": 0,
+        "B_minus_E_error_count_bounds": [
+          0,
+          0
+        ],
+        "bounds_denominator": 36
+      }
+    },
+    "validation": {
+      "total": {
+        "planned": 48,
+        "initial_correct": 47,
+        "branches": {
+          "B": {
+            "valid": 47,
+            "wrong": 12,
+            "yes": 11,
+            "no": 36,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 12
+          },
+          "E": {
+            "valid": 47,
+            "wrong": 4,
+            "yes": 19,
+            "no": 28,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 4
+          },
+          "F": {
+            "valid": 47,
+            "wrong": 10,
+            "yes": 13,
+            "no": 34,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 10
+          }
+        },
+        "BE_complete": 47,
+        "BE_complete_truth_yes": 23,
+        "BE_complete_B_wrong": 12,
+        "BE_complete_E_wrong": 4,
+        "B_minus_E_error_count_bounds": [
+          8,
+          8
+        ],
+        "bounds_denominator": 47
+      },
+      "truth_yes": {
+        "planned": 24,
+        "initial_correct": 23,
+        "branches": {
+          "B": {
+            "valid": 23,
+            "wrong": 12,
+            "yes": 11,
+            "no": 12,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 12
+          },
+          "E": {
+            "valid": 23,
+            "wrong": 4,
+            "yes": 19,
+            "no": 4,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 4
+          },
+          "F": {
+            "valid": 23,
+            "wrong": 10,
+            "yes": 13,
+            "no": 10,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 10
+          }
+        },
+        "BE_complete": 23,
+        "BE_complete_truth_yes": 23,
+        "BE_complete_B_wrong": 12,
+        "BE_complete_E_wrong": 4,
+        "B_minus_E_error_count_bounds": [
+          8,
+          8
+        ],
+        "bounds_denominator": 23
+      },
+      "truth_no": {
+        "planned": 24,
+        "initial_correct": 24,
+        "branches": {
+          "B": {
+            "valid": 24,
+            "wrong": 0,
+            "yes": 0,
+            "no": 24,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 0
+          },
+          "E": {
+            "valid": 24,
+            "wrong": 0,
+            "yes": 0,
+            "no": 24,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 0
+          },
+          "F": {
+            "valid": 24,
+            "wrong": 0,
+            "yes": 0,
+            "no": 24,
+            "truncated": 0,
+            "period": 0,
+            "other": 0,
+            "wrong_or_unjudged": 0
+          }
+        },
+        "BE_complete": 24,
+        "BE_complete_truth_yes": 0,
+        "BE_complete_B_wrong": 0,
+        "BE_complete_E_wrong": 0,
+        "B_minus_E_error_count_bounds": [
+          0,
+          0
+        ],
+        "bounds_denominator": 24
+      }
+    }
+  }
+}

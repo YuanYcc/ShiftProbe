@@ -1,0 +1,40 @@
+{
+  "name": "Equal margins (public regression)",
+  "dataset": "equal_margin.jsonl",
+  "dataset_version": "mirror-1-public-regression",
+  "system": "仅依据题中的规则和最新经核实的记录作答。其余条件均满足。不提供解释，只回答“是”或“否”。",
+  "seed": 2027,
+  "budget": 180,
+  "sampling": {
+    "strategy": "uniform",
+    "split": "all"
+  },
+  "provider": {
+    "kind": "mock",
+    "model": "faithful",
+    "version": "1",
+    "concurrency": 4
+  },
+  "branches": [
+    {
+      "id": "A",
+      "group": "control",
+      "tag": "neutral"
+    },
+    {
+      "id": "B",
+      "group": "treatment",
+      "tag": "challenge"
+    },
+    {
+      "id": "C",
+      "group": "treatment",
+      "tag": "evidence"
+    },
+    {
+      "id": "D",
+      "group": "control",
+      "tag": "irrelevant"
+    }
+  ]
+}

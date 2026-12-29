@@ -1,0 +1,22 @@
+Offline verification prior to packaging. Python 3.12.14. No inference performed by verify.py.
+python -B audit/verify.py --full
+174 passed in 5.37s
+15 passed, 7 subtests passed in 0.09s
+18 passed in 0.37s
+25 passed in 0.50s
+5 passed in 0.44s
+null complete
+flat complete
+cluster complete
+reverse complete
+saturated complete
+distractor complete
+qwen05 complete
+qwen05_forced complete
+qwen05_r2 complete
+qwen15 complete
+qwen15_forced complete
+qwen15_r2 complete
+qwen7 complete
+PASS: complete cost-matched grids, holdout access checks and external archive replay
+The separate direction extension is validated by audit/direction/report.py --check and the final snapshot pass.

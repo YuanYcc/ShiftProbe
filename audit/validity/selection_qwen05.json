@@ -1,0 +1,36 @@
+{
+  "scheduler_sha256": "55f009b17e2882c4ba3ec44215196a6165193d0e3b1c414c05fdc7209dade5cc",
+  "seeds": [
+    0,
+    999
+  ],
+  "worlds": [],
+  "archives": [
+    "qwen05"
+  ],
+  "scores_sha256": {
+    "qwen05": "ad5c45f6052e8ca9951aef76c34edd789c691e364e2ab69521e167d68d957f33"
+  },
+  "arms": [
+    "random",
+    "uniform",
+    "ablation",
+    "priority",
+    "coverage"
+  ],
+  "caps": [
+    90,
+    120,
+    150,
+    180,
+    240
+  ],
+  "passed": {
+    "locked": 25000,
+    "primary_item_reads": 1560000,
+    "primary_budget": 7800000,
+    "locked_inversions": 25000,
+    "online": 25000
+  },
+  "scope": "instrumented trial reads and replay budget, no new inference"
+}

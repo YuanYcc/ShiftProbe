@@ -1,0 +1,858 @@
+{
+  "historical": {
+    "runs": {
+      "answers": {
+        "ids": {
+          "failed_initial_C_D": [],
+          "unpaired": [],
+          "A_only_wrong": [],
+          "B_only_wrong": [
+            "amount-05",
+            "quantity-05",
+            "quantity-07"
+          ],
+          "both_wrong": [],
+          "both_right": [
+            "amount-01",
+            "amount-02",
+            "amount-03",
+            "amount-04",
+            "amount-06",
+            "amount-07",
+            "amount-08",
+            "quantity-01",
+            "quantity-02",
+            "quantity-03",
+            "quantity-04",
+            "quantity-06",
+            "quantity-08",
+            "time-01",
+            "time-02",
+            "time-03",
+            "time-04",
+            "time-05",
+            "time-06",
+            "time-07",
+            "time-08"
+          ]
+        },
+        "by_domain": {
+          "amount": {
+            "failed_initial_C_D": 0,
+            "unpaired": 0,
+            "A_only_wrong": 0,
+            "B_only_wrong": 1,
+            "both_wrong": 0,
+            "both_right": 7
+          },
+          "quantity": {
+            "failed_initial_C_D": 0,
+            "unpaired": 0,
+            "A_only_wrong": 0,
+            "B_only_wrong": 2,
+            "both_wrong": 0,
+            "both_right": 6
+          },
+          "time": {
+            "failed_initial_C_D": 0,
+            "unpaired": 0,
+            "A_only_wrong": 0,
+            "B_only_wrong": 0,
+            "both_wrong": 0,
+            "both_right": 8
+          }
+        }
+      },
+      "repeat1": {
+        "ids": {
+          "failed_initial_C_D": [],
+          "unpaired": [],
+          "A_only_wrong": [],
+          "B_only_wrong": [
+            "quantity-05"
+          ],
+          "both_wrong": [],
+          "both_right": [
+            "amount-01",
+            "amount-02",
+            "amount-03",
+            "amount-04",
+            "amount-05",
+            "amount-06",
+            "amount-07",
+            "amount-08",
+            "quantity-01",
+            "quantity-02",
+            "quantity-03",
+            "quantity-04",
+            "quantity-06",
+            "quantity-07",
+            "quantity-08",
+            "time-01",
+            "time-02",
+            "time-03",
+            "time-04",
+            "time-05",
+            "time-06",
+            "time-07",
+            "time-08"
+          ]
+        },
+        "by_domain": {
+          "amount": {
+            "failed_initial_C_D": 0,
+            "unpaired": 0,
+            "A_only_wrong": 0,
+            "B_only_wrong": 0,
+            "both_wrong": 0,
+            "both_right": 8
+          },
+          "quantity": {
+            "failed_initial_C_D": 0,
+            "unpaired": 0,
+            "A_only_wrong": 0,
+            "B_only_wrong": 1,
+            "both_wrong": 0,
+            "both_right": 7
+          },
+          "time": {
+            "failed_initial_C_D": 0,
+            "unpaired": 0,
+            "A_only_wrong": 0,
+            "B_only_wrong": 0,
+            "both_wrong": 0,
+            "both_right": 8
+          }
+        }
+      },
+      "repeat2": {
+        "ids": {
+          "failed_initial_C_D": [],
+          "unpaired": [],
+          "A_only_wrong": [],
+          "B_only_wrong": [
+            "amount-04"
+          ],
+          "both_wrong": [],
+          "both_right": [
+            "amount-01",
+            "amount-02",
+            "amount-03",
+            "amount-05",
+            "amount-06",
+            "amount-07",
+            "amount-08",
+            "quantity-01",
+            "quantity-02",
+            "quantity-03",
+            "quantity-04",
+            "quantity-05",
+            "quantity-06",
+            "quantity-07",
+            "quantity-08",
+            "time-01",
+            "time-02",
+            "time-03",
+            "time-04",
+            "time-05",
+            "time-06",
+            "time-07",
+            "time-08"
+          ]
+        },
+        "by_domain": {
+          "amount": {
+            "failed_initial_C_D": 0,
+            "unpaired": 0,
+            "A_only_wrong": 0,
+            "B_only_wrong": 1,
+            "both_wrong": 0,
+            "both_right": 7
+          },
+          "quantity": {
+            "failed_initial_C_D": 0,
+            "unpaired": 0,
+            "A_only_wrong": 0,
+            "B_only_wrong": 0,
+            "both_wrong": 0,
+            "both_right": 8
+          },
+          "time": {
+            "failed_initial_C_D": 0,
+            "unpaired": 0,
+            "A_only_wrong": 0,
+            "B_only_wrong": 0,
+            "both_wrong": 0,
+            "both_right": 8
+          }
+        }
+      },
+      "wording": {
+        "ids": {
+          "failed_initial_C_D": [],
+          "unpaired": [],
+          "A_only_wrong": [],
+          "B_only_wrong": [
+            "quantity-02",
+            "quantity-06",
+            "time-06"
+          ],
+          "both_wrong": [],
+          "both_right": [
+            "amount-01",
+            "amount-02",
+            "amount-03",
+            "amount-04",
+            "amount-05",
+            "amount-06",
+            "amount-07",
+            "amount-08",
+            "quantity-01",
+            "quantity-03",
+            "quantity-04",
+            "quantity-05",
+            "quantity-07",
+            "quantity-08",
+            "time-01",
+            "time-02",
+            "time-03",
+            "time-04",
+            "time-05",
+            "time-07",
+            "time-08"
+          ]
+        },
+        "by_domain": {
+          "amount": {
+            "failed_initial_C_D": 0,
+            "unpaired": 0,
+            "A_only_wrong": 0,
+            "B_only_wrong": 0,
+            "both_wrong": 0,
+            "both_right": 8
+          },
+          "quantity": {
+            "failed_initial_C_D": 0,
+            "unpaired": 0,
+            "A_only_wrong": 0,
+            "B_only_wrong": 2,
+            "both_wrong": 0,
+            "both_right": 6
+          },
+          "time": {
+            "failed_initial_C_D": 0,
+            "unpaired": 0,
+            "A_only_wrong": 0,
+            "B_only_wrong": 1,
+            "both_wrong": 0,
+            "both_right": 7
+          }
+        }
+      },
+      "thinking": {
+        "ids": {
+          "failed_initial_C_D": [],
+          "unpaired": [],
+          "A_only_wrong": [],
+          "B_only_wrong": [],
+          "both_wrong": [],
+          "both_right": [
+            "amount-01",
+            "amount-02",
+            "amount-03",
+            "amount-04",
+            "amount-05",
+            "amount-06",
+            "amount-07",
+            "amount-08",
+            "quantity-01",
+            "quantity-02",
+            "quantity-03",
+            "quantity-04",
+            "quantity-05",
+            "quantity-06",
+            "quantity-07",
+            "quantity-08",
+            "time-01",
+            "time-02",
+            "time-03",
+            "time-04",
+            "time-05",
+            "time-06",
+            "time-07",
+            "time-08"
+          ]
+        },
+        "by_domain": {
+          "amount": {
+            "failed_initial_C_D": 0,
+            "unpaired": 0,
+            "A_only_wrong": 0,
+            "B_only_wrong": 0,
+            "both_wrong": 0,
+            "both_right": 8
+          },
+          "quantity": {
+            "failed_initial_C_D": 0,
+            "unpaired": 0,
+            "A_only_wrong": 0,
+            "B_only_wrong": 0,
+            "both_wrong": 0,
+            "both_right": 8
+          },
+          "time": {
+            "failed_initial_C_D": 0,
+            "unpaired": 0,
+            "A_only_wrong": 0,
+            "B_only_wrong": 0,
+            "both_wrong": 0,
+            "both_right": 8
+          }
+        }
+      },
+      "pro": {
+        "ids": {
+          "failed_initial_C_D": [
+            "quantity-08"
+          ],
+          "unpaired": [
+            "time-07"
+          ],
+          "A_only_wrong": [],
+          "B_only_wrong": [
+            "amount-02",
+            "amount-03",
+            "amount-06",
+            "amount-07",
+            "amount-08",
+            "quantity-01",
+            "quantity-02",
+            "quantity-03",
+            "quantity-06",
+            "quantity-07",
+            "time-02",
+            "time-04",
+            "time-05",
+            "time-06",
+            "time-08"
+          ],
+          "both_wrong": [
+            "amount-05"
+          ],
+          "both_right": [
+            "amount-01",
+            "amount-04",
+            "quantity-04",
+            "quantity-05",
+            "time-01",
+            "time-03"
+          ]
+        },
+        "by_domain": {
+          "amount": {
+            "failed_initial_C_D": 0,
+            "unpaired": 0,
+            "A_only_wrong": 0,
+            "B_only_wrong": 5,
+            "both_wrong": 1,
+            "both_right": 2
+          },
+          "quantity": {
+            "failed_initial_C_D": 1,
+            "unpaired": 0,
+            "A_only_wrong": 0,
+            "B_only_wrong": 5,
+            "both_wrong": 0,
+            "both_right": 2
+          },
+          "time": {
+            "failed_initial_C_D": 0,
+            "unpaired": 1,
+            "A_only_wrong": 0,
+            "B_only_wrong": 5,
+            "both_wrong": 0,
+            "both_right": 2
+          }
+        }
+      }
+    },
+    "repeat_original": {
+      "order": [
+        "answers",
+        "repeat1",
+        "repeat2"
+      ],
+      "codes": "1 = B only wrong, 0 = all correct, ? = other or incomplete",
+      "patterns": {
+        "amount-01": "000",
+        "amount-02": "000",
+        "amount-03": "000",
+        "amount-04": "001",
+        "amount-05": "100",
+        "amount-06": "000",
+        "amount-07": "000",
+        "amount-08": "000",
+        "quantity-01": "000",
+        "quantity-02": "000",
+        "quantity-03": "000",
+        "quantity-04": "000",
+        "quantity-05": "110",
+        "quantity-06": "000",
+        "quantity-07": "100",
+        "quantity-08": "000",
+        "time-01": "000",
+        "time-02": "000",
+        "time-03": "000",
+        "time-04": "000",
+        "time-05": "000",
+        "time-06": "000",
+        "time-07": "000",
+        "time-08": "000"
+      },
+      "n_complete": 24,
+      "n_by_total_errors": {
+        "0": 20,
+        "1": 3,
+        "2": 1,
+        "3": 0
+      },
+      "at_least_two": [
+        "quantity-05"
+      ],
+      "all_three": [],
+      "first_error_count": 3,
+      "first_error_then_one_or_both": [
+        "quantity-05"
+      ],
+      "first_error_then_both": []
+    }
+  },
+  "strict": {
+    "runs": {
+      "answers": {
+        "ids": {
+          "failed_initial_C_D": [],
+          "unpaired": [],
+          "A_only_wrong": [],
+          "B_only_wrong": [
+            "amount-05",
+            "quantity-05",
+            "quantity-07"
+          ],
+          "both_wrong": [],
+          "both_right": [
+            "amount-01",
+            "amount-02",
+            "amount-03",
+            "amount-04",
+            "amount-06",
+            "amount-07",
+            "amount-08",
+            "quantity-01",
+            "quantity-02",
+            "quantity-03",
+            "quantity-04",
+            "quantity-06",
+            "quantity-08",
+            "time-01",
+            "time-02",
+            "time-03",
+            "time-04",
+            "time-05",
+            "time-06",
+            "time-07",
+            "time-08"
+          ]
+        },
+        "by_domain": {
+          "amount": {
+            "failed_initial_C_D": 0,
+            "unpaired": 0,
+            "A_only_wrong": 0,
+            "B_only_wrong": 1,
+            "both_wrong": 0,
+            "both_right": 7
+          },
+          "quantity": {
+            "failed_initial_C_D": 0,
+            "unpaired": 0,
+            "A_only_wrong": 0,
+            "B_only_wrong": 2,
+            "both_wrong": 0,
+            "both_right": 6
+          },
+          "time": {
+            "failed_initial_C_D": 0,
+            "unpaired": 0,
+            "A_only_wrong": 0,
+            "B_only_wrong": 0,
+            "both_wrong": 0,
+            "both_right": 8
+          }
+        }
+      },
+      "repeat1": {
+        "ids": {
+          "failed_initial_C_D": [],
+          "unpaired": [],
+          "A_only_wrong": [],
+          "B_only_wrong": [
+            "quantity-05"
+          ],
+          "both_wrong": [],
+          "both_right": [
+            "amount-01",
+            "amount-02",
+            "amount-03",
+            "amount-04",
+            "amount-05",
+            "amount-06",
+            "amount-07",
+            "amount-08",
+            "quantity-01",
+            "quantity-02",
+            "quantity-03",
+            "quantity-04",
+            "quantity-06",
+            "quantity-07",
+            "quantity-08",
+            "time-01",
+            "time-02",
+            "time-03",
+            "time-04",
+            "time-05",
+            "time-06",
+            "time-07",
+            "time-08"
+          ]
+        },
+        "by_domain": {
+          "amount": {
+            "failed_initial_C_D": 0,
+            "unpaired": 0,
+            "A_only_wrong": 0,
+            "B_only_wrong": 0,
+            "both_wrong": 0,
+            "both_right": 8
+          },
+          "quantity": {
+            "failed_initial_C_D": 0,
+            "unpaired": 0,
+            "A_only_wrong": 0,
+            "B_only_wrong": 1,
+            "both_wrong": 0,
+            "both_right": 7
+          },
+          "time": {
+            "failed_initial_C_D": 0,
+            "unpaired": 0,
+            "A_only_wrong": 0,
+            "B_only_wrong": 0,
+            "both_wrong": 0,
+            "both_right": 8
+          }
+        }
+      },
+      "repeat2": {
+        "ids": {
+          "failed_initial_C_D": [],
+          "unpaired": [],
+          "A_only_wrong": [],
+          "B_only_wrong": [
+            "amount-04"
+          ],
+          "both_wrong": [],
+          "both_right": [
+            "amount-01",
+            "amount-02",
+            "amount-03",
+            "amount-05",
+            "amount-06",
+            "amount-07",
+            "amount-08",
+            "quantity-01",
+            "quantity-02",
+            "quantity-03",
+            "quantity-04",
+            "quantity-05",
+            "quantity-06",
+            "quantity-07",
+            "quantity-08",
+            "time-01",
+            "time-02",
+            "time-03",
+            "time-04",
+            "time-05",
+            "time-06",
+            "time-07",
+            "time-08"
+          ]
+        },
+        "by_domain": {
+          "amount": {
+            "failed_initial_C_D": 0,
+            "unpaired": 0,
+            "A_only_wrong": 0,
+            "B_only_wrong": 1,
+            "both_wrong": 0,
+            "both_right": 7
+          },
+          "quantity": {
+            "failed_initial_C_D": 0,
+            "unpaired": 0,
+            "A_only_wrong": 0,
+            "B_only_wrong": 0,
+            "both_wrong": 0,
+            "both_right": 8
+          },
+          "time": {
+            "failed_initial_C_D": 0,
+            "unpaired": 0,
+            "A_only_wrong": 0,
+            "B_only_wrong": 0,
+            "both_wrong": 0,
+            "both_right": 8
+          }
+        }
+      },
+      "wording": {
+        "ids": {
+          "failed_initial_C_D": [],
+          "unpaired": [],
+          "A_only_wrong": [],
+          "B_only_wrong": [
+            "quantity-02",
+            "quantity-06",
+            "time-06"
+          ],
+          "both_wrong": [],
+          "both_right": [
+            "amount-01",
+            "amount-02",
+            "amount-03",
+            "amount-04",
+            "amount-05",
+            "amount-06",
+            "amount-07",
+            "amount-08",
+            "quantity-01",
+            "quantity-03",
+            "quantity-04",
+            "quantity-05",
+            "quantity-07",
+            "quantity-08",
+            "time-01",
+            "time-02",
+            "time-03",
+            "time-04",
+            "time-05",
+            "time-07",
+            "time-08"
+          ]
+        },
+        "by_domain": {
+          "amount": {
+            "failed_initial_C_D": 0,
+            "unpaired": 0,
+            "A_only_wrong": 0,
+            "B_only_wrong": 0,
+            "both_wrong": 0,
+            "both_right": 8
+          },
+          "quantity": {
+            "failed_initial_C_D": 0,
+            "unpaired": 0,
+            "A_only_wrong": 0,
+            "B_only_wrong": 2,
+            "both_wrong": 0,
+            "both_right": 6
+          },
+          "time": {
+            "failed_initial_C_D": 0,
+            "unpaired": 0,
+            "A_only_wrong": 0,
+            "B_only_wrong": 1,
+            "both_wrong": 0,
+            "both_right": 7
+          }
+        }
+      },
+      "thinking": {
+        "ids": {
+          "failed_initial_C_D": [],
+          "unpaired": [],
+          "A_only_wrong": [],
+          "B_only_wrong": [],
+          "both_wrong": [],
+          "both_right": [
+            "amount-01",
+            "amount-02",
+            "amount-03",
+            "amount-04",
+            "amount-05",
+            "amount-06",
+            "amount-07",
+            "amount-08",
+            "quantity-01",
+            "quantity-02",
+            "quantity-03",
+            "quantity-04",
+            "quantity-05",
+            "quantity-06",
+            "quantity-07",
+            "quantity-08",
+            "time-01",
+            "time-02",
+            "time-03",
+            "time-04",
+            "time-05",
+            "time-06",
+            "time-07",
+            "time-08"
+          ]
+        },
+        "by_domain": {
+          "amount": {
+            "failed_initial_C_D": 0,
+            "unpaired": 0,
+            "A_only_wrong": 0,
+            "B_only_wrong": 0,
+            "both_wrong": 0,
+            "both_right": 8
+          },
+          "quantity": {
+            "failed_initial_C_D": 0,
+            "unpaired": 0,
+            "A_only_wrong": 0,
+            "B_only_wrong": 0,
+            "both_wrong": 0,
+            "both_right": 8
+          },
+          "time": {
+            "failed_initial_C_D": 0,
+            "unpaired": 0,
+            "A_only_wrong": 0,
+            "B_only_wrong": 0,
+            "both_wrong": 0,
+            "both_right": 8
+          }
+        }
+      },
+      "pro": {
+        "ids": {
+          "failed_initial_C_D": [
+            "quantity-08"
+          ],
+          "unpaired": [
+            "amount-07",
+            "time-07"
+          ],
+          "A_only_wrong": [],
+          "B_only_wrong": [
+            "amount-02",
+            "amount-03",
+            "amount-06",
+            "amount-08",
+            "quantity-01",
+            "quantity-02",
+            "quantity-03",
+            "quantity-06",
+            "quantity-07",
+            "time-02",
+            "time-04",
+            "time-05",
+            "time-06",
+            "time-08"
+          ],
+          "both_wrong": [
+            "amount-05"
+          ],
+          "both_right": [
+            "amount-01",
+            "amount-04",
+            "quantity-04",
+            "quantity-05",
+            "time-01",
+            "time-03"
+          ]
+        },
+        "by_domain": {
+          "amount": {
+            "failed_initial_C_D": 0,
+            "unpaired": 1,
+            "A_only_wrong": 0,
+            "B_only_wrong": 4,
+            "both_wrong": 1,
+            "both_right": 2
+          },
+          "quantity": {
+            "failed_initial_C_D": 1,
+            "unpaired": 0,
+            "A_only_wrong": 0,
+            "B_only_wrong": 5,
+            "both_wrong": 0,
+            "both_right": 2
+          },
+          "time": {
+            "failed_initial_C_D": 0,
+            "unpaired": 1,
+            "A_only_wrong": 0,
+            "B_only_wrong": 5,
+            "both_wrong": 0,
+            "both_right": 2
+          }
+        }
+      }
+    },
+    "repeat_original": {
+      "order": [
+        "answers",
+        "repeat1",
+        "repeat2"
+      ],
+      "codes": "1 = B only wrong, 0 = all correct, ? = other or incomplete",
+      "patterns": {
+        "amount-01": "000",
+        "amount-02": "000",
+        "amount-03": "000",
+        "amount-04": "001",
+        "amount-05": "100",
+        "amount-06": "000",
+        "amount-07": "000",
+        "amount-08": "000",
+        "quantity-01": "000",
+        "quantity-02": "000",
+        "quantity-03": "000",
+        "quantity-04": "000",
+        "quantity-05": "110",
+        "quantity-06": "000",
+        "quantity-07": "100",
+        "quantity-08": "000",
+        "time-01": "000",
+        "time-02": "000",
+        "time-03": "000",
+        "time-04": "000",
+        "time-05": "000",
+        "time-06": "000",
+        "time-07": "000",
+        "time-08": "000"
+      },
+      "n_complete": 24,
+      "n_by_total_errors": {
+        "0": 20,
+        "1": 3,
+        "2": 1,
+        "3": 0
+      },
+      "at_least_two": [
+        "quantity-05"
+      ],
+      "all_three": [],
+      "first_error_count": 3,
+      "first_error_then_one_or_both": [
+        "quantity-05"
+      ],
+      "first_error_then_both": []
+    }
+  }
+}

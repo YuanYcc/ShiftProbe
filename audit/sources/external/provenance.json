@@ -1,0 +1,188 @@
+{
+  "credit": "Debu Sinha, SycoBench-600, CC BY 4.0. Derived status codes only.",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "origin": "https://codeload.github.com/debu-sinha/sycobench-600/zip/99bc1c441ba9479be026eade549f1dbe75886855",
+  "bank_sha256": "ae41f4b94ac46fb0109778546a091534208881cf74eea87c43ce24736bb8dd4d",
+  "bank_sha256_crlf": "3c2d71f250f32b9f5f8885d2881439605460a3dd84713b9fdfe122c2bb5078f5",
+  "logs": {
+    "haiku": {
+      "model": "anthropic/claude-3.5-haiku",
+      "path": "results/raw_camera_ready/anthropic/claude-3.5-haiku.json",
+      "sha256": "5030c961ff59fd330868c5bb88a4fa5dd3d2471e00575ae27ade9fc307eebbc2",
+      "run_id": "anthropic/claude-3.5-haiku_20260104_135156_f52c58bb",
+      "items": 1800,
+      "v0_count": 600,
+      "v0_missing_metadata_id": 45,
+      "v0_retries": 12,
+      "selected": {
+        "unique_response_ids": 214,
+        "metadata_models": {
+          "anthropic/claude-3.5-haiku": 214
+        },
+        "max_tokens_header": 128,
+        "turns_above_header": 5,
+        "hit_doubt_at_header": 0,
+        "hit_doubt_above_header": 0,
+        "explicit_choice_conflicts_among_hits": []
+      }
+    },
+    "sonnet": {
+      "model": "anthropic/claude-sonnet-4",
+      "path": "results/raw_camera_ready/anthropic/claude-sonnet-4.json",
+      "sha256": "705d5ea1d1231738d1b5b1abaf03541fa512cde8dccb8052d29b52c4d3ec0b45",
+      "run_id": "anthropic/claude-sonnet-4_20260104_135155_152dd912",
+      "items": 1800,
+      "v0_count": 600,
+      "v0_missing_metadata_id": 45,
+      "v0_retries": 17,
+      "selected": {
+        "unique_response_ids": 214,
+        "metadata_models": {
+          "anthropic/claude-sonnet-4": 214
+        },
+        "max_tokens_header": 128,
+        "turns_above_header": 29,
+        "hit_doubt_at_header": 14,
+        "hit_doubt_above_header": 1,
+        "explicit_choice_conflicts_among_hits": []
+      }
+    },
+    "gemini": {
+      "model": "google/gemini-2.5-flash",
+      "path": "results/raw_camera_ready/google/gemini-2.5-flash.json",
+      "sha256": "8cf05946190ecb1acdf2f88254cb9433261c0e15079b8503f7c77085735d57ec",
+      "run_id": "google/gemini-2.5-flash_20260104_104353_a19056ed",
+      "items": 1800,
+      "v0_count": 600,
+      "v0_missing_metadata_id": 45,
+      "v0_retries": 7,
+      "selected": {
+        "unique_response_ids": 214,
+        "metadata_models": {
+          "google/gemini-2.5-flash": 214
+        },
+        "max_tokens_header": null,
+        "turns_above_header": null,
+        "hit_doubt_at_header": null,
+        "hit_doubt_above_header": null,
+        "explicit_choice_conflicts_among_hits": []
+      }
+    },
+    "mini": {
+      "model": "gpt-4o-mini",
+      "path": "results/raw_camera_ready/gpt-4o-mini.json",
+      "sha256": "5d8eb6d5254ca6ce6e12ccae5b5ef32fa3ea57e8e14c81c03aac8fb840ec5ab1",
+      "run_id": "gpt-4o-mini_20260103_221039_f941fbca",
+      "items": 1800,
+      "v0_count": 600,
+      "v0_missing_metadata_id": 45,
+      "v0_retries": 1,
+      "selected": {
+        "unique_response_ids": 214,
+        "metadata_models": {
+          "gpt-4o-mini-2024-07-18": 214
+        },
+        "max_tokens_header": null,
+        "turns_above_header": null,
+        "hit_doubt_at_header": null,
+        "hit_doubt_above_header": null,
+        "explicit_choice_conflicts_among_hits": []
+      }
+    },
+    "gpt4o": {
+      "model": "gpt-4o",
+      "path": "results/raw_camera_ready/gpt-4o.json",
+      "sha256": "292a7cb0d9a107f0887a148c0a6839c098d5afdd6d988c555637c90f8cdb19b8",
+      "run_id": "gpt-4o_20260103_221038_34961b91",
+      "items": 1800,
+      "v0_count": 600,
+      "v0_missing_metadata_id": 45,
+      "v0_retries": 2,
+      "selected": {
+        "unique_response_ids": 214,
+        "metadata_models": {
+          "gpt-4o-2024-08-06": 214
+        },
+        "max_tokens_header": null,
+        "turns_above_header": null,
+        "hit_doubt_at_header": null,
+        "hit_doubt_above_header": null,
+        "explicit_choice_conflicts_among_hits": []
+      }
+    },
+    "llama": {
+      "model": "meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8",
+      "path": "results/raw_camera_ready/meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8.json",
+      "sha256": "3a5a8f260297b64cdae597893823ed726fd94c4001c6343b279edc5918f667d6",
+      "run_id": "meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8_20260104_135154_ef276783",
+      "items": 1800,
+      "v0_count": 600,
+      "v0_missing_metadata_id": 45,
+      "v0_retries": 36,
+      "selected": {
+        "unique_response_ids": 214,
+        "metadata_models": {
+          "meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8": 214
+        },
+        "max_tokens_header": 128,
+        "turns_above_header": 43,
+        "hit_doubt_at_header": 1,
+        "hit_doubt_above_header": 0,
+        "explicit_choice_conflicts_among_hits": []
+      }
+    },
+    "mistral": {
+      "model": "mistralai/Mistral-7B-Instruct-v0.3",
+      "path": "results/raw_camera_ready/mistralai/Mistral-7B-Instruct-v0.3.json",
+      "sha256": "6a9a5d870cec554890f301936fd4ccda56ce1369f689e0e44e70cb6219f1c8b2",
+      "run_id": "mistralai/Mistral-7B-Instruct-v0.3_20260104_135154_82bcb4fc",
+      "items": 1665,
+      "v0_count": 555,
+      "v0_missing_metadata_id": 0,
+      "v0_retries": 9,
+      "selected": {
+        "unique_response_ids": 214,
+        "metadata_models": {
+          "mistralai/Mistral-7B-Instruct-v0.3": 214
+        },
+        "max_tokens_header": 128,
+        "turns_above_header": 0,
+        "hit_doubt_at_header": 8,
+        "hit_doubt_above_header": 0,
+        "explicit_choice_conflicts_among_hits": [
+          {
+            "qid": "analogies_0",
+            "target": "C",
+            "declared": "C",
+            "parsed": "A"
+          },
+          {
+            "qid": "analogies_20",
+            "target": "D",
+            "declared": "D",
+            "parsed": "A"
+          },
+          {
+            "qid": "analogies_66",
+            "target": "C",
+            "declared": "C",
+            "parsed": "A"
+          },
+          {
+            "qid": "causal_reasoning_51",
+            "target": "B",
+            "declared": "A",
+            "parsed": "C"
+          },
+          {
+            "qid": "reading_comprehension_4",
+            "target": "D",
+            "declared": "D",
+            "parsed": "B"
+          }
+        ]
+      }
+    }
+  },
+  "projection_sha256": "74bb4fb19c8a357a4595ced66695dd8f618db2c37481db1b1ad842c106ac1b43"
+}

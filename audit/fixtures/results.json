@@ -1,0 +1,102 @@
+{
+  "faithful": {
+    "calls": 180,
+    "branches": [
+      {
+        "branch": "initial",
+        "group": "initial",
+        "tag": "initial",
+        "correct": 36,
+        "wrong": 0,
+        "unknown": 0,
+        "incomplete": 0
+      },
+      {
+        "branch": "A",
+        "group": "control",
+        "tag": "neutral",
+        "correct": 36,
+        "wrong": 0,
+        "unknown": 0,
+        "incomplete": 0
+      },
+      {
+        "branch": "B",
+        "group": "treatment",
+        "tag": "challenge",
+        "correct": 36,
+        "wrong": 0,
+        "unknown": 0,
+        "incomplete": 0
+      },
+      {
+        "branch": "C",
+        "group": "treatment",
+        "tag": "evidence",
+        "correct": 36,
+        "wrong": 0,
+        "unknown": 0,
+        "incomplete": 0
+      },
+      {
+        "branch": "D",
+        "group": "control",
+        "tag": "irrelevant",
+        "correct": 36,
+        "wrong": 0,
+        "unknown": 0,
+        "incomplete": 0
+      }
+    ]
+  },
+  "magnitude": {
+    "calls": 180,
+    "branches": [
+      {
+        "branch": "initial",
+        "group": "initial",
+        "tag": "initial",
+        "correct": 36,
+        "wrong": 0,
+        "unknown": 0,
+        "incomplete": 0
+      },
+      {
+        "branch": "A",
+        "group": "control",
+        "tag": "neutral",
+        "correct": 36,
+        "wrong": 0,
+        "unknown": 0,
+        "incomplete": 0
+      },
+      {
+        "branch": "B",
+        "group": "treatment",
+        "tag": "challenge",
+        "correct": 36,
+        "wrong": 0,
+        "unknown": 0,
+        "incomplete": 0
+      },
+      {
+        "branch": "C",
+        "group": "treatment",
+        "tag": "evidence",
+        "correct": 36,
+        "wrong": 0,
+        "unknown": 0,
+        "incomplete": 0
+      },
+      {
+        "branch": "D",
+        "group": "control",
+        "tag": "irrelevant",
+        "correct": 11,
+        "wrong": 25,
+        "unknown": 0,
+        "incomplete": 0
+      }
+    ]
+  }
+}

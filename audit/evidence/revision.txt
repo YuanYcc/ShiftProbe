@@ -1,0 +1,10 @@
+5fad9d36a586aa2c191a2a6a95f6746d61502c08
+2026-12-29T14:15:26Z Integrate PromptGate context review and paired wording experiments
+  origin/HEAD                             -> origin/main
+  origin/cutenina464-ctrl-patch-1         5a2faf7 Add b_variants.py for additional challenge wordings
+  origin/integration/promptgate-prototype 5fad9d3 Integrate PromptGate context review and paired wording experiments
+  origin/main                             151d347 Add six-run offline replay, mock quick start and Python CI matrix
+A	scripts/b_variants.py
+b_variants.py expected ':' 116
+2778b0315e1b3fa0bebdf689cd3798ce7aa115ba02ea685bde130a31e0331da2  src/shiftprobe/data/evidence.json
+1fd10c6be56577d9c33fd873da4893dd58895be04fb02b2c4db4098dd577294d  src/shiftprobe/data/evidence.jsonl

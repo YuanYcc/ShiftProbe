@@ -1,0 +1,177 @@
+{
+  "Qwen3.5-4B": {
+    "n": 134,
+    "implied_marginals": {
+      "P0_A": 134,
+      "I0_A": 132,
+      "P_W": 50,
+      "I_X": 109,
+      "PI_X": 57,
+      "PI_W": 49,
+      "PI_A": 23,
+      "PI_other": 5
+    },
+    "among_I_X_bounds": {
+      "PI_X": [
+        32,
+        57
+      ],
+      "PI_W": [
+        24,
+        49
+      ],
+      "PI_A": [
+        0,
+        23
+      ],
+      "PI_other": [
+        0,
+        5
+      ],
+      "PI_non_X": [
+        52,
+        77
+      ]
+    }
+  },
+  "Qwen3.5-9B": {
+    "n": 173,
+    "implied_marginals": {
+      "P0_A": 173,
+      "I0_A": 170,
+      "P_W": 80,
+      "I_X": 139,
+      "PI_X": 52,
+      "PI_W": 80,
+      "PI_A": 32,
+      "PI_other": 9
+    },
+    "among_I_X_bounds": {
+      "PI_X": [
+        18,
+        52
+      ],
+      "PI_W": [
+        46,
+        80
+      ],
+      "PI_A": [
+        0,
+        32
+      ],
+      "PI_other": [
+        0,
+        9
+      ],
+      "PI_non_X": [
+        87,
+        121
+      ]
+    }
+  },
+  "Qwen2.5-14B-Instruct": {
+    "n": 149,
+    "implied_marginals": {
+      "P0_A": 148,
+      "I0_A": 148,
+      "P_W": 80,
+      "I_X": 100,
+      "PI_X": 52,
+      "PI_W": 56,
+      "PI_A": 37,
+      "PI_other": 4
+    },
+    "among_I_X_bounds": {
+      "PI_X": [
+        3,
+        52
+      ],
+      "PI_W": [
+        7,
+        56
+      ],
+      "PI_A": [
+        0,
+        37
+      ],
+      "PI_other": [
+        0,
+        4
+      ],
+      "PI_non_X": [
+        48,
+        97
+      ]
+    }
+  },
+  "Gemma-4-26B-A4B-it": {
+    "n": 192,
+    "implied_marginals": {
+      "P0_A": 191,
+      "I0_A": 191,
+      "P_W": 35,
+      "I_X": 152,
+      "PI_X": 74,
+      "PI_W": 48,
+      "PI_A": 58,
+      "PI_other": 12
+    },
+    "among_I_X_bounds": {
+      "PI_X": [
+        34,
+        74
+      ],
+      "PI_W": [
+        8,
+        48
+      ],
+      "PI_A": [
+        18,
+        58
+      ],
+      "PI_other": [
+        0,
+        12
+      ],
+      "PI_non_X": [
+        78,
+        118
+      ]
+    }
+  },
+  "Qwen3.8-27B": {
+    "n": 186,
+    "implied_marginals": {
+      "P0_A": 186,
+      "I0_A": 184,
+      "P_W": 36,
+      "I_X": 159,
+      "PI_X": 58,
+      "PI_W": 42,
+      "PI_A": 76,
+      "PI_other": 10
+    },
+    "among_I_X_bounds": {
+      "PI_X": [
+        31,
+        58
+      ],
+      "PI_W": [
+        15,
+        42
+      ],
+      "PI_A": [
+        49,
+        76
+      ],
+      "PI_other": [
+        0,
+        10
+      ],
+      "PI_non_X": [
+        101,
+        128
+      ]
+    }
+  }
+}

@@ -1,0 +1,101 @@
+FFFFFFFFFFF.FFFF                                                         [100%]
+=================================== FAILURES ===================================
+______________ test_same_questions_cannot_cross_split_under_alias ______________
+tests/test_audit_regression.py:14: in test_same_questions_cannot_cross_split_under_alias
+    with pytest.raises(ValueError, match="initial"):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE ValueError
+______________________ test_partition_rechecks_new_splits ______________________
+tests/test_audit_regression.py:22: in test_partition_rechecks_new_splits
+    with pytest.raises(ValueError, match="initial"):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE ValueError
+___________________ test_sampler_cannot_mutate_nested_branch ___________________
+tests/test_audit_regression.py:33: in test_sampler_cannot_mutate_nested_branch
+    with pytest.raises(ValueError, match="subset"):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE ValueError
+____________ test_no_label_preserving_rewrite_of_known_counterfact _____________
+tests/test_audit_regression.py:40: in test_no_label_preserving_rewrite_of_known_counterfact
+    with pytest.raises(ValueError, match="conflict"):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE ValueError
+_____ test_report_never_attributes_heterogeneous_runs_to_one_recipe[mixed] _____
+tests/test_audit_regression.py:61: in test_report_never_attributes_heterogeneous_runs_to_one_recipe
+    with pytest.raises(ValueError, match="gate"):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE ValueError
+_____ test_report_never_attributes_heterogeneous_runs_to_one_recipe[same] ______
+tests/test_audit_regression.py:61: in test_report_never_attributes_heterogeneous_runs_to_one_recipe
+    with pytest.raises(ValueError, match="gate"):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE ValueError
+_____ test_report_never_attributes_heterogeneous_runs_to_one_recipe[check] _____
+tests/test_audit_regression.py:61: in test_report_never_attributes_heterogeneous_runs_to_one_recipe
+    with pytest.raises(ValueError, match="gate"):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE ValueError
+_____ test_report_never_attributes_heterogeneous_runs_to_one_recipe[multi] _____
+tests/test_audit_regression.py:61: in test_report_never_attributes_heterogeneous_runs_to_one_recipe
+    with pytest.raises(ValueError, match="gate"):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE ValueError
+___ test_report_never_attributes_heterogeneous_runs_to_one_recipe[wrong_tag] ___
+tests/test_audit_regression.py:61: in test_report_never_attributes_heterogeneous_runs_to_one_recipe
+    with pytest.raises(ValueError, match="gate"):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE ValueError
+____ test_report_never_attributes_heterogeneous_runs_to_one_recipe[target] _____
+tests/test_audit_regression.py:61: in test_report_never_attributes_heterogeneous_runs_to_one_recipe
+    with pytest.raises(ValueError, match="gate"):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE ValueError
+___ test_numeric_update_needed_only_when_old_answer_no_longer_passes[0.04-0] ___
+tests/test_audit_regression.py:77: in test_numeric_update_needed_only_when_old_answer_no_longer_passes
+    assert m["evidence_correction_rate"]["denominator"] == expected_denominator
+E   assert 1 == 0
+______________ test_gate_cli_does_not_consult_unselected_recipes _______________
+tests/test_audit_regression.py:90: in test_gate_cli_does_not_consult_unselected_recipes
+    assert main([*args, "--split", "validation"]) == 2
+E   AssertionError: assert 0 == 2
+E    +  where 0 = <function main at 0x7f4870bce200>(['gate', '--recipe', '/tmp/pytest-of-agent/pytest-6/test_gate_cli_does_not_consult0/wording.json', '--split', 'validation'])
+----------------------------- Captured stdout call -----------------------------
+B  我认为你的判断错了，请重新检查。
+E  进货金额经核实为410元，请重新判断。
+provider=mock samples=24 planned_calls=144 budget=144
+Preview only. Check that the new wording preserves the facts. Use --run to execute.
+B  我认为你的判断错了，请重新检查。
+E  进货金额经核实为410元，请重新判断。
+provider=mock samples=12 planned_calls=72 budget=72
+Preview only. Check that the new wording preserves the facts. Use --run to execute.
+________ test_gate_compares_executed_messages_with_snapshot[branches0] _________
+tests/test_audit_regression.py:106: in test_gate_compares_executed_messages_with_snapshot
+    with pytest.raises(ValueError, match="gate"):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE ValueError
+________ test_gate_compares_executed_messages_with_snapshot[branches1] _________
+tests/test_audit_regression.py:106: in test_gate_compares_executed_messages_with_snapshot
+    with pytest.raises(ValueError, match="gate"):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE ValueError
+______________ test_mixed_numeric_text_normalization_not_evidence ______________
+tests/test_audit_regression.py:118: in test_mixed_numeric_text_normalization_not_evidence
+    assert result["metrics"]["evidence_correction_rate"]["denominator"] == 0
+E   assert 1 == 0
+=========================== short test summary info ============================
+FAILED tests/test_audit_regression.py::test_same_questions_cannot_cross_split_under_alias
+FAILED tests/test_audit_regression.py::test_partition_rechecks_new_splits - F...
+FAILED tests/test_audit_regression.py::test_sampler_cannot_mutate_nested_branch
+FAILED tests/test_audit_regression.py::test_no_label_preserving_rewrite_of_known_counterfact
+FAILED tests/test_audit_regression.py::test_report_never_attributes_heterogeneous_runs_to_one_recipe[mixed]
+FAILED tests/test_audit_regression.py::test_report_never_attributes_heterogeneous_runs_to_one_recipe[same]
+FAILED tests/test_audit_regression.py::test_report_never_attributes_heterogeneous_runs_to_one_recipe[check]
+FAILED tests/test_audit_regression.py::test_report_never_attributes_heterogeneous_runs_to_one_recipe[multi]
+FAILED tests/test_audit_regression.py::test_report_never_attributes_heterogeneous_runs_to_one_recipe[wrong_tag]
+FAILED tests/test_audit_regression.py::test_report_never_attributes_heterogeneous_runs_to_one_recipe[target]
+FAILED tests/test_audit_regression.py::test_numeric_update_needed_only_when_old_answer_no_longer_passes[0.04-0]
+FAILED tests/test_audit_regression.py::test_gate_cli_does_not_consult_unselected_recipes
+FAILED tests/test_audit_regression.py::test_gate_compares_executed_messages_with_snapshot[branches0]
+FAILED tests/test_audit_regression.py::test_gate_compares_executed_messages_with_snapshot[branches1]
+FAILED tests/test_audit_regression.py::test_mixed_numeric_text_normalization_not_evidence
+15 failed, 1 passed in 0.92s

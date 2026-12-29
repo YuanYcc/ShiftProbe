@@ -1,0 +1,1 @@
+Verified patch applies to git archive HEAD, matches src and tests and reverses cleanly.

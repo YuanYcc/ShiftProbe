@@ -1,0 +1,92 @@
+{
+  "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+  "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+  "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.14",
+  "bank": "c2cdf045a9442d3a4fae0c0a3344efee0f36a5bec5fa8df0c6bee8a18b3d3493",
+  "design": "7c680784f8af35e81cc30d2918e7ccbe6375b8cdc3ab9a8de899b56f21a71595",
+  "options": {
+    "temperature": 0.6,
+    "top_p": 0.9,
+    "top_k": 40,
+    "min_p": 0.0,
+    "max_tokens": 16,
+    "repeat_penalty": 1.0,
+    "stream": false
+  },
+  "cpu": {
+    "n_gpu_layers": 0,
+    "n_ctx": 512,
+    "n_batch": 256,
+    "n_threads": 4,
+    "n_threads_batch": 4,
+    "seed": 20261230,
+    "verbose": false
+  },
+  "template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- messages[0]['content'] }}\n    {%- else %}\n        {{- 'You are Qwen, created by Alibaba Cloud. You are a helpful assistant.' }}\n    {%- endif %}\n    {{- \"\\n\\n# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\\n<tool_call>\\n{{\\\"name\\\": <function-name>, \\\"arguments\\\": <args-json-object>}}\\n</tool_call><|im_end|>\\n\" }}\n{%- else %}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- '<|im_start|>system\\n' + messages[0]['content'] + '<|im_end|>\\n' }}\n    {%- else %}\n        {{- '<|im_start|>system\\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- for message in messages %}\n    {%- if (message.role == \"user\") or (message.role == \"system\" and not loop.first) or (message.role == \"assistant\" and not message.tool_calls) %}\n        {{- '<|im_start|>' + message.role + '\\n' + message.content + '<|im_end|>' + '\\n' }}\n    {%- elif message.role == \"assistant\" %}\n        {{- '<|im_start|>' + message.role }}\n        {%- if message.content %}\n            {{- '\\n' + message.content }}\n        {%- endif %}\n        {%- for tool_call in message.tool_calls %}\n            {%- if tool_call.function is defined %}\n                {%- set tool_call = tool_call.function %}\n            {%- endif %}\n            {{- '\\n<tool_call>\\n{\"name\": \"' }}\n            {{- tool_call.name }}\n            {{- '\", \"arguments\": ' }}\n            {{- tool_call.arguments | tojson }}\n            {{- '}\\n</tool_call>' }}\n        {%- endfor %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if (loop.index0 == 0) or (messages[loop.index0 - 1].role != \"tool\") %}\n            {{- '<|im_start|>user' }}\n        {%- endif %}\n        {{- '\\n<tool_response>\\n' }}\n        {{- message.content }}\n        {{- '\\n</tool_response>' }}\n        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}\n",
+  "packages": {
+    "llama-cpp-python": "0.3.38",
+    "pydantic": "2.14.4",
+    "numpy": "2.6.0",
+    "jinja2": "3.1.6",
+    "shiftprobe": "0.0.1+gate.1"
+  },
+  "runs": [
+    {
+      "id": "29a1f0264f93474a85360f2d6875e4eb",
+      "split": "explore",
+      "order": "ABCDEF",
+      "items": 36,
+      "gate_counts": {
+        "original_only": 0,
+        "variant_only": 0,
+        "both_wrong": 2,
+        "both_right": 12,
+        "excluded": 22
+      }
+    },
+    {
+      "id": "258ef8f7699b47d6bf38cf8307258959",
+      "split": "explore",
+      "order": "AECDBF",
+      "items": 36,
+      "gate_counts": {
+        "original_only": 0,
+        "variant_only": 0,
+        "both_wrong": 4,
+        "both_right": 13,
+        "excluded": 19
+      }
+    },
+    {
+      "id": "1988cfff3f2846f3b5f5ab9167f64350",
+      "split": "validation",
+      "order": "ABCDEF",
+      "items": 24,
+      "gate_counts": {
+        "original_only": 0,
+        "variant_only": 0,
+        "both_wrong": 7,
+        "both_right": 7,
+        "excluded": 10
+      }
+    },
+    {
+      "id": "0e1c94b5ad144f8996ca347cd56325ab",
+      "split": "validation",
+      "order": "AECDBF",
+      "items": 24,
+      "gate_counts": {
+        "original_only": 0,
+        "variant_only": 0,
+        "both_wrong": 4,
+        "both_right": 6,
+        "excluded": 14
+      }
+    }
+  ],
+  "raw": "5b5b575bd5d3066f5f57425c0c41945b08e551d3b7da9f74f2e92d6fcca5438e",
+  "db": "06cdbb9b3a92e87e6f6d31750285af22c703e261c42bbf6e65f38aff76c38e3b",
+  "grammar": "root ::= \"\u662f\" | \"\u5426\""
+}

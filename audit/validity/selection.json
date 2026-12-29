@@ -1,0 +1,38 @@
+{
+  "scheduler_sha256": "55f009b17e2882c4ba3ec44215196a6165193d0e3b1c414c05fdc7209dade5cc",
+  "seeds": [
+    0,
+    999
+  ],
+  "worlds": [
+    "null",
+    "flat",
+    "cluster",
+    "reverse",
+    "saturated",
+    "distractor"
+  ],
+  "archives": [],
+  "arms": [
+    "random",
+    "uniform",
+    "ablation",
+    "priority",
+    "coverage"
+  ],
+  "caps": [
+    90,
+    120,
+    150,
+    180,
+    240
+  ],
+  "passed": {
+    "locked": 150000,
+    "primary_item_reads": 9360000,
+    "primary_budget": 46800000,
+    "locked_inversions": 150000,
+    "online": 150000
+  },
+  "scope": "instrumented trial reads and replay budget, no new inference"
+}

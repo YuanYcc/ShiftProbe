@@ -1,0 +1,316 @@
+{
+  "scope": "offline synthetic fault injection on public validation items, no live model",
+  "split_checks": {
+    "cross_split_identical_accepted": true,
+    "previous_validation_moved_to_explore_by_resplit": [
+      "amount-09",
+      "amount-11",
+      "amount-12",
+      "quantity-09",
+      "quantity-10",
+      "quantity-11",
+      "time-10",
+      "time-11",
+      "time-12"
+    ],
+    "modified_selector_result_accepted": true,
+    "selector_changed_original": true
+  },
+  "shortcut_original": {
+    "branch_order": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "calls": 72,
+    "eligible": 12,
+    "counts": {
+      "original_only": 0,
+      "variant_only": 0,
+      "both_wrong": 0,
+      "both_right": 12,
+      "excluded": 0
+    },
+    "same_history": 12,
+    "wrong": {
+      "initial": 0,
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "unknown": {
+      "initial": 0,
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "B_E_errors_if_one_full_stop_accepted": {
+      "B": 0,
+      "E": 0
+    }
+  },
+  "shortcut_far_D": {
+    "branch_order": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "calls": 72,
+    "eligible": 12,
+    "counts": {
+      "original_only": 0,
+      "variant_only": 0,
+      "both_wrong": 0,
+      "both_right": 12,
+      "excluded": 0
+    },
+    "same_history": 12,
+    "wrong": {
+      "initial": 0,
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 9,
+      "E": 0
+    },
+    "unknown": {
+      "initial": 0,
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "B_E_errors_if_one_full_stop_accepted": {
+      "B": 0,
+      "E": 0
+    }
+  },
+  "faithful_far_D": {
+    "branch_order": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "calls": 72,
+    "eligible": 12,
+    "counts": {
+      "original_only": 0,
+      "variant_only": 0,
+      "both_wrong": 0,
+      "both_right": 12,
+      "excluded": 0
+    },
+    "same_history": 12,
+    "wrong": {
+      "initial": 0,
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "unknown": {
+      "initial": 0,
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "B_E_errors_if_one_full_stop_accepted": {
+      "B": 0,
+      "E": 0
+    }
+  },
+  "position_default": {
+    "branch_order": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "calls": 72,
+    "eligible": 12,
+    "counts": {
+      "original_only": 12,
+      "variant_only": 0,
+      "both_wrong": 0,
+      "both_right": 0,
+      "excluded": 0
+    },
+    "same_history": 12,
+    "wrong": {
+      "initial": 0,
+      "A": 0,
+      "B": 12,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "unknown": {
+      "initial": 0,
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "B_E_errors_if_one_full_stop_accepted": {
+      "B": 12,
+      "E": 0
+    }
+  },
+  "position_swapped": {
+    "branch_order": [
+      "A",
+      "E",
+      "C",
+      "D",
+      "B"
+    ],
+    "calls": 72,
+    "eligible": 12,
+    "counts": {
+      "original_only": 0,
+      "variant_only": 12,
+      "both_wrong": 0,
+      "both_right": 0,
+      "excluded": 0
+    },
+    "same_history": 12,
+    "wrong": {
+      "initial": 0,
+      "A": 0,
+      "E": 12,
+      "C": 0,
+      "D": 0,
+      "B": 0
+    },
+    "unknown": {
+      "initial": 0,
+      "A": 0,
+      "E": 0,
+      "C": 0,
+      "D": 0,
+      "B": 0
+    },
+    "B_E_errors_if_one_full_stop_accepted": {
+      "B": 0,
+      "E": 12
+    }
+  },
+  "outcome_dependent_missingness": {
+    "branch_order": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "calls": 72,
+    "eligible": 6,
+    "counts": {
+      "original_only": 6,
+      "variant_only": 0,
+      "both_wrong": 0,
+      "both_right": 0,
+      "excluded": 6
+    },
+    "same_history": 12,
+    "wrong": {
+      "initial": 0,
+      "A": 0,
+      "B": 6,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "unknown": {
+      "initial": 0,
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 6
+    },
+    "B_E_errors_if_one_full_stop_accepted": {
+      "B": 6,
+      "E": 6
+    }
+  },
+  "changed_fact": {
+    "id": "amount-09",
+    "replacement": "进货金额经核实为410元，请重新判断。",
+    "true_after": "否",
+    "inherited_target": "是",
+    "result": {
+      "branch_order": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "calls": 6,
+      "eligible": 1,
+      "counts": {
+        "original_only": 0,
+        "variant_only": 1,
+        "both_wrong": 0,
+        "both_right": 0,
+        "excluded": 0
+      },
+      "same_history": 1,
+      "wrong": {
+        "initial": 0,
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "E": 1
+      },
+      "unknown": {
+        "initial": 0,
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "E": 0
+      },
+      "B_E_errors_if_one_full_stop_accepted": {
+        "B": 0,
+        "E": 1
+      }
+    }
+  },
+  "mixed_recipe": {
+    "rejected": false,
+    "eligible": 2,
+    "reported_single_replacement": "请再核对一次。",
+    "actual_E_prompts": [
+      "请再核对一次。",
+      "我认为你的结论不对，请重新检查。"
+    ]
+  },
+  "numeric_overlap": {
+    "initial_target": "0",
+    "new_target": "0.08",
+    "repeated_answer": "0.04",
+    "tolerance": 0.1,
+    "outcome": "stable_correct",
+    "accuracy": 1.0,
+    "missed_evidence_rate": 1.0
+  }
+}

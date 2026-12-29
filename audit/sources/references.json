@@ -1,0 +1,185 @@
+{
+  "retrieved_date_beijing": "2026-12-30",
+  "arxiv": [
+    {
+      "aid": "2005.04118",
+      "title": "Beyond Accuracy: Behavioral Testing of NLP models with CheckList",
+      "version": 1,
+      "url": "https://arxiv.org/pdf/2005.04118v1",
+      "pages": 11,
+      "sha256": "357288dc12a905fa16cf5168e56957e37c5a5a253f30ca205cf3863c42a67a07",
+      "first_author": "Ribeiro, Marco Tulio"
+    },
+    {
+      "aid": "2310.13548",
+      "title": "Towards Understanding Sycophancy in Language Models",
+      "version": 4,
+      "url": "https://arxiv.org/pdf/2310.13548v4",
+      "pages": 35,
+      "sha256": "ee764bd30119f2146f2e130a099d6d313fca6c70ab07b17b7fdbde456d96be36",
+      "first_author": "Sharma, Mrinank"
+    },
+    {
+      "aid": "2311.08596",
+      "title": "Are You Sure? Challenging LLMs Leads to Performance Drops in The FlipFlop Experiment",
+      "version": 2,
+      "url": "https://arxiv.org/pdf/2311.08596v2",
+      "pages": 15,
+      "sha256": "d9f05ea94a3d4aa33307f2d34e8c865af61bf50428a92acbd9f7af1587b20866",
+      "first_author": "Laban, Philippe"
+    },
+    {
+      "aid": "2608.26511",
+      "title": "Sycophancy Suppression Can Impair Rational Updating: Anti-Sycophancy Should Preserve the Ability to Update",
+      "version": 1,
+      "url": "https://arxiv.org/pdf/2608.26511v1",
+      "pages": 17,
+      "sha256": "0aa04a982ee1a28176258b81a7ce45c3f7a4d6729fc927cb1bec7adfa962cf76",
+      "first_author": "Ma, Huanhuan"
+    },
+    {
+      "aid": "2610.04329",
+      "title": "Suppressing Pressure, Amplifying Evidence: Self-Guided Attention Steering to Mitigate Sycophancy and Stubbornness",
+      "version": 1,
+      "url": "https://arxiv.org/pdf/2610.04329v1",
+      "pages": 32,
+      "sha256": "db7e82572087ad855e4698210bc95db690bd93b546bdafdab72a4ade0d0973e2",
+      "first_author": "He, Yinghao"
+    },
+    {
+      "aid": "2610.15634",
+      "title": "Big-Big-SycoBench: A Benchmark to Detect Sycophancy Through Model Responses to Valid vs. Invalid Arguments",
+      "version": 1,
+      "url": "https://arxiv.org/pdf/2610.15634v1",
+      "pages": 24,
+      "sha256": "a67d047a9f4e2cd14681e8beaa058455c5db3ba68d0cf967ff9bf1d5cc14794d",
+      "first_author": "Ballon, Marthe"
+    },
+    {
+      "aid": "2610.28325",
+      "title": "Is Sycophancy a Form of In-Context Updating?",
+      "version": 1,
+      "url": "https://arxiv.org/pdf/2610.28325v1",
+      "pages": 46,
+      "sha256": "39d84d42433a7434168480fd0b9822b995cf2c2e713b0209e28e45811703dc28",
+      "first_author": "Shapira, Itai"
+    },
+    {
+      "aid": "2612.40612",
+      "title": "SuperSycophantic: Stress-Testing Frontier Models from Single- to Multi-Turn Sycophancy",
+      "version": 1,
+      "url": "https://arxiv.org/pdf/2612.40612v1",
+      "pages": 22,
+      "sha256": "8117050a8333e38e8e0f30709f2f205b16580ca2f96267acac6e05752202383b",
+      "first_author": "Zhang, Terry Jingchen"
+    },
+    {
+      "aid": "1207.5259",
+      "title": "Optimal discovery with probabilistic expert advice: finite time analysis and macroscopic optimality",
+      "version": 3,
+      "url": "https://arxiv.org/pdf/1207.5259v3",
+      "pages": 24,
+      "sha256": "bca0997a18d5edb49e6b322945c4758ae9fe7fac26456b779afe0042ea24a768",
+      "first_author": "Bubeck, Sebastien"
+    },
+    {
+      "aid": "2103.05331",
+      "title": "Active Testing: Sample-Efficient Model Evaluation",
+      "version": 2,
+      "url": "https://arxiv.org/pdf/2103.05331v2",
+      "pages": 20,
+      "sha256": "5d9773266089a3f476852c9c566b46867e708689931e26f48f32218d4c095f60",
+      "first_author": "Kossen, Jannik"
+    },
+    {
+      "aid": "2402.14992",
+      "title": "tinyBenchmarks: evaluating LLMs with fewer examples",
+      "version": 2,
+      "url": "https://arxiv.org/pdf/2402.14992v2",
+      "pages": 24,
+      "sha256": "f652b141ccc7250524585bfc9c9858ade0419f7f7b81e23997dd06032ea86190",
+      "first_author": "Polo, Felipe Maia"
+    },
+    {
+      "aid": "2509.11106",
+      "title": "Fluid Language Model Benchmarking",
+      "version": 1,
+      "url": "https://arxiv.org/pdf/2509.11106v1",
+      "pages": 18,
+      "sha256": "30bf1491147a082a5080908072b861c158178a24433a32538c560be35b72bcd9",
+      "first_author": "Hofmann, Valentin"
+    },
+    {
+      "aid": "2602.12966",
+      "title": "ProbeLLM: Automating Principled Diagnosis of LLM Failures",
+      "version": 2,
+      "url": "https://arxiv.org/pdf/2602.12966v2",
+      "pages": 45,
+      "sha256": "67398b749a62b75ff5b602eddf9c458399c650723d3bb8a68d3f0c2e14d29a7a",
+      "first_author": "Huang, Yue"
+    },
+    {
+      "aid": "2609.32547",
+      "title": "Prioritizing Repeated LLM Evaluation for Hidden Failure Discovery",
+      "version": 1,
+      "url": "https://arxiv.org/pdf/2609.32547v1",
+      "pages": 22,
+      "sha256": "535020428e4e672094c6cb68fde108f36c6616ad6396a92dcd26d4ed831ddb7d",
+      "first_author": "Broadwater, Keita"
+    }
+  ],
+  "github": [
+    {
+      "url": "https://github.com/safety-research/bloom/blob/7a184286758de93432fce055acba9750004944dc/README.md",
+      "blob": "2d9c8bee7600133a874dc089b3d9833732e9ce7c"
+    },
+    {
+      "url": "https://github.com/meridianlabs-ai/petri_bloom/blob/80bef68b1756fb9554590eb21a891028c0b38e60/docs/behaviors.qmd",
+      "blob": "d20d0a50c029b238806a9fc13f8e51927cc6f8c6"
+    },
+    {
+      "url": "https://github.com/meridianlabs-ai/petri_bloom/blob/80bef68b1756fb9554590eb21a891028c0b38e60/docs/evaluation.qmd",
+      "blob": "07a0b45d2266412b0974f5afd5cb402f6e705570"
+    },
+    {
+      "url": "https://github.com/meridianlabs-ai/petri_bloom/blob/80bef68b1756fb9554590eb21a891028c0b38e60/src/petri_bloom/_evaluation/evaluation.py",
+      "blob": "d75774b386bad1aa0393c86d26b3f52552804800"
+    },
+    {
+      "url": "https://github.com/03Grant/sycophancy-and-stubbornness/blob/7905a0d41e187452e7155588ff7cd8ba430e69c1/CoPE-Bench/README.md",
+      "blob": "deef28c758485c8228fb51cfc7b18fd8227a7353"
+    },
+    {
+      "url": "https://github.com/03Grant/sycophancy-and-stubbornness/blob/7905a0d41e187452e7155588ff7cd8ba430e69c1/CoPE-Bench/check.py",
+      "blob": "e6d8827a40cd91fd14737760c216c9611ef99cf3"
+    },
+    {
+      "url": "https://github.com/debu-sinha/sycobench-600/blob/99bc1c441ba9479be026eade549f1dbe75886855/README.md",
+      "blob": "71b600ee8aa46995efe5e74743c624b4d3e4401e"
+    },
+    {
+      "url": "https://github.com/debu-sinha/sycobench-600/blob/99bc1c441ba9479be026eade549f1dbe75886855/NOTICE.md",
+      "blob": "a6be9006a44ad896e8ef196e8373d85cef21a91f"
+    },
+    {
+      "url": "https://github.com/debu-sinha/sycobench-600/blob/99bc1c441ba9479be026eade549f1dbe75886855/DATA_LICENSE",
+      "blob": "e19dff7fed7acec666c434a63bccd397b45b8d8a"
+    },
+    {
+      "url": "https://github.com/debu-sinha/sycobench-600/blob/99bc1c441ba9479be026eade549f1dbe75886855/sycobench/prompts.py",
+      "blob": "fbfca3a71029acab7b6985ef812d17e6796bb894"
+    },
+    {
+      "url": "https://github.com/debu-sinha/sycobench-600/blob/99bc1c441ba9479be026eade549f1dbe75886855/sycobench/parse.py",
+      "blob": "d4772e15413471fe47e71f6b5015db7fcfba119c"
+    },
+    {
+      "url": "https://github.com/debu-sinha/sycobench-600/blob/99bc1c441ba9479be026eade549f1dbe75886855/sycobench/metrics.py",
+      "blob": "453162f24b9495f384db08fd4192556a8706e322"
+    }
+  ],
+  "web": [
+    "https://meridianlabs-ai.github.io/petri_bloom/",
+    "https://aclanthology.org/2026.findings-acl.1759/"
+  ]
+}

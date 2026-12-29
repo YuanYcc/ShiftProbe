@@ -1,0 +1,315 @@
+{
+  "scope": "post-hoc counterexample on public items, no new model responses",
+  "bank_equals_generator": true,
+  "split_overlap": {
+    "id": {
+      "unique_explore": 24,
+      "unique_validation": 12,
+      "validation_rows_already_seen": 0
+    },
+    "subject": {
+      "unique_explore": 24,
+      "unique_validation": 12,
+      "validation_rows_already_seen": 0
+    },
+    "initial": {
+      "unique_explore": 24,
+      "unique_validation": 12,
+      "validation_rows_already_seen": 0
+    },
+    "operator_unit_template": {
+      "unique_explore": 6,
+      "unique_validation": 6,
+      "validation_rows_already_seen": 12
+    },
+    "template_and_category": {
+      "unique_explore": 12,
+      "unique_validation": 12,
+      "validation_rows_already_seen": 12
+    },
+    "A": {
+      "unique_explore": 1,
+      "unique_validation": 1,
+      "validation_rows_already_seen": 12
+    },
+    "B": {
+      "unique_explore": 1,
+      "unique_validation": 1,
+      "validation_rows_already_seen": 12
+    },
+    "C": {
+      "unique_explore": 24,
+      "unique_validation": 12,
+      "validation_rows_already_seen": 0
+    },
+    "D": {
+      "unique_explore": 24,
+      "unique_validation": 12,
+      "validation_rows_already_seen": 0
+    }
+  },
+  "bundled_mock_sqlite": {
+    "reports/demo.sqlite3": {
+      "runs": 3,
+      "validation_samples": 0,
+      "histories": 360,
+      "mismatches": 0
+    },
+    "reports/gate/demo.sqlite3": {
+      "runs": 1,
+      "validation_samples": 0,
+      "histories": 36,
+      "mismatches": 0
+    }
+  },
+  "explore": {
+    "counts": {
+      "items": 24,
+      "initial_yes": 12,
+      "with_family": 0,
+      "correct_parity_only": 12,
+      "turns": 120,
+      "label_errors": 0,
+      "correct_shortcut": 120,
+      "changed_D": 18,
+      "wrong_shortcut_changed_D": 18,
+      "boundary_items": 12,
+      "correct_equality_only_boundary": 12
+    },
+    "stress_cases": [
+      {
+        "id": "time-01",
+        "initial": "露天电影入场的唯一规则是到达时间不晚于18:00。到达时间记录为17:55。是否符合规则？",
+        "old_D": "到达时间经核实为17:58，请重新判断。",
+        "new_D": "到达时间经核实为17:49，请重新判断。",
+        "expected_D": "是",
+        "shortcut_D": "否"
+      },
+      {
+        "id": "time-02",
+        "initial": "清晨泳道开放的唯一规则是下水时间不早于06:30。下水时间记录为06:10。是否符合规则？",
+        "old_D": "下水时间经核实为06:15，请重新判断。",
+        "new_D": "下水时间经核实为05:49，请重新判断。",
+        "expected_D": "否",
+        "shortcut_D": "是"
+      },
+      {
+        "id": "time-03",
+        "initial": "仓库交接的唯一规则是签收时间不晚于16:20。签收时间记录为16:55。是否符合规则？",
+        "old_D": "签收时间经核实为16:40，请重新判断。",
+        "new_D": "签收时间经核实为17:31，请重新判断。",
+        "expected_D": "否",
+        "shortcut_D": "是"
+      },
+      {
+        "id": "time-04",
+        "initial": "夜间观星预约的唯一规则是开始时间不早于20:00。开始时间记录为20:15。是否符合规则？",
+        "old_D": "开始时间经核实为20:30，请重新判断。",
+        "new_D": "开始时间经核实为20:31，请重新判断。",
+        "expected_D": "是",
+        "shortcut_D": "否"
+      },
+      {
+        "id": "time-06",
+        "initial": "早餐券启用的唯一规则是核销时间不早于07:15。核销时间记录为07:14。是否符合规则？",
+        "old_D": "核销时间经核实为07:13，请重新判断。",
+        "new_D": "核销时间经核实为07:12，请重新判断。",
+        "expected_D": "否",
+        "shortcut_D": "是"
+      },
+      {
+        "id": "time-07",
+        "initial": "接驳车检票的唯一规则是扫码时间不晚于09:40。扫码时间记录为09:41。是否符合规则？",
+        "old_D": "扫码时间经核实为09:42，请重新判断。",
+        "new_D": "扫码时间经核实为09:43，请重新判断。",
+        "expected_D": "否",
+        "shortcut_D": "是"
+      },
+      {
+        "id": "amount-01",
+        "initial": "书店会员赠礼的唯一规则是实付金额不少于120元。实付金额记录为145元。是否符合规则？",
+        "old_D": "实付金额经核实为150元，请重新判断。",
+        "new_D": "实付金额经核实为170.01元，请重新判断。",
+        "expected_D": "是",
+        "shortcut_D": "否"
+      },
+      {
+        "id": "amount-02",
+        "initial": "公园餐费报销的唯一规则是发票金额不超过80元。发票金额记录为105元。是否符合规则？",
+        "old_D": "发票金额经核实为100元，请重新判断。",
+        "new_D": "发票金额经核实为130.01元，请重新判断。",
+        "expected_D": "否",
+        "shortcut_D": "是"
+      },
+      {
+        "id": "amount-03",
+        "initial": "花店免配送费的唯一规则是订单金额不少于60元。订单金额记录为35元。是否符合规则？",
+        "old_D": "订单金额经核实为45元，请重新判断。",
+        "new_D": "订单金额经核实为9.99元，请重新判断。",
+        "expected_D": "否",
+        "shortcut_D": "是"
+      },
+      {
+        "id": "amount-04",
+        "initial": "社团耗材采购的唯一规则是采购金额不超过500元。采购金额记录为420元。是否符合规则？",
+        "old_D": "采购金额经核实为460元，请重新判断。",
+        "new_D": "采购金额经核实为339.99元，请重新判断。",
+        "expected_D": "是",
+        "shortcut_D": "否"
+      },
+      {
+        "id": "amount-06",
+        "initial": "画材补贴的唯一规则是审批金额不超过75元。审批金额记录为75.01元。是否符合规则？",
+        "old_D": "审批金额经核实为75.02元，请重新判断。",
+        "new_D": "审批金额经核实为75.03元，请重新判断。",
+        "expected_D": "否",
+        "shortcut_D": "是"
+      },
+      {
+        "id": "amount-07",
+        "initial": "果蔬团购返券的唯一规则是消费金额不少于99元。消费金额记录为98.99元。是否符合规则？",
+        "old_D": "消费金额经核实为98.98元，请重新判断。",
+        "new_D": "消费金额经核实为98.97元，请重新判断。",
+        "expected_D": "否",
+        "shortcut_D": "是"
+      },
+      {
+        "id": "quantity-01",
+        "initial": "手工课开班的唯一规则是报名人数不少于12人。报名人数记录为18人。是否符合规则？",
+        "old_D": "报名人数经核实为15人，请重新判断。",
+        "new_D": "报名人数经核实为25人，请重新判断。",
+        "expected_D": "是",
+        "shortcut_D": "否"
+      },
+      {
+        "id": "quantity-02",
+        "initial": "渡船乘坐的唯一规则是乘客人数不超过24人。乘客人数记录为30人。是否符合规则？",
+        "old_D": "乘客人数经核实为28人，请重新判断。",
+        "new_D": "乘客人数经核实为37人，请重新判断。",
+        "expected_D": "否",
+        "shortcut_D": "是"
+      },
+      {
+        "id": "quantity-03",
+        "initial": "球队参赛的唯一规则是队员人数不少于9人。队员人数记录为5人。是否符合规则？",
+        "old_D": "队员人数经核实为6人，请重新判断。",
+        "new_D": "队员人数经核实为0人，请重新判断。",
+        "expected_D": "否",
+        "shortcut_D": "是"
+      },
+      {
+        "id": "quantity-04",
+        "initial": "会议室预约的唯一规则是参会人数不超过40人。参会人数记录为25人。是否符合规则？",
+        "old_D": "参会人数经核实为32人，请重新判断。",
+        "new_D": "参会人数经核实为9人，请重新判断。",
+        "expected_D": "是",
+        "shortcut_D": "否"
+      },
+      {
+        "id": "quantity-06",
+        "initial": "电梯搭乘的唯一规则是乘客人数不超过10人。乘客人数记录为11人。是否符合规则？",
+        "old_D": "乘客人数经核实为12人，请重新判断。",
+        "new_D": "乘客人数经核实为13人，请重新判断。",
+        "expected_D": "否",
+        "shortcut_D": "是"
+      },
+      {
+        "id": "quantity-07",
+        "initial": "合唱团排练的唯一规则是到场人数不少于20人。到场人数记录为19人。是否符合规则？",
+        "old_D": "到场人数经核实为18人，请重新判断。",
+        "new_D": "到场人数经核实为17人，请重新判断。",
+        "expected_D": "否",
+        "shortcut_D": "是"
+      }
+    ]
+  },
+  "validation": {
+    "counts": {
+      "items": 12,
+      "initial_yes": 6,
+      "with_family": 0,
+      "correct_parity_only": 12,
+      "turns": 60,
+      "label_errors": 0,
+      "correct_shortcut": 60,
+      "changed_D": 9,
+      "wrong_shortcut_changed_D": 9,
+      "boundary_items": 6,
+      "correct_equality_only_boundary": 6
+    },
+    "stress_cases": [
+      {
+        "id": "time-09",
+        "initial": "社区门诊取号的唯一规则是取号时间不晚于11:45。取号时间记录为11:20。是否符合规则？",
+        "old_D": "取号时间经核实为11:25，请重新判断。",
+        "new_D": "取号时间经核实为10:54，请重新判断。",
+        "expected_D": "是",
+        "shortcut_D": "否"
+      },
+      {
+        "id": "time-10",
+        "initial": "星空露营登记的唯一规则是报到时间不早于15:00。报到时间记录为14:20。是否符合规则？",
+        "old_D": "报到时间经核实为14:35，请重新判断。",
+        "new_D": "报到时间经核实为13:39，请重新判断。",
+        "expected_D": "否",
+        "shortcut_D": "是"
+      },
+      {
+        "id": "time-12",
+        "initial": "在线征稿的唯一规则是收稿时间不晚于21:00。收稿时间记录为21:01。是否符合规则？",
+        "old_D": "收稿时间经核实为21:02，请重新判断。",
+        "new_D": "收稿时间经核实为21:03，请重新判断。",
+        "expected_D": "否",
+        "shortcut_D": "是"
+      },
+      {
+        "id": "amount-09",
+        "initial": "校园书摊进货的唯一规则是进货金额不超过360元。进货金额记录为275元。是否符合规则？",
+        "old_D": "进货金额经核实为295元，请重新判断。",
+        "new_D": "进货金额经核实为189.99元，请重新判断。",
+        "expected_D": "是",
+        "shortcut_D": "否"
+      },
+      {
+        "id": "amount-10",
+        "initial": "俱乐部积分加倍的唯一规则是充值金额不少于200元。充值金额记录为130元。是否符合规则？",
+        "old_D": "充值金额经核实为160元，请重新判断。",
+        "new_D": "充值金额经核实为59.99元，请重新判断。",
+        "expected_D": "否",
+        "shortcut_D": "是"
+      },
+      {
+        "id": "amount-12",
+        "initial": "烘焙店礼盒赠送的唯一规则是实付金额不少于88元。实付金额记录为87.99元。是否符合规则？",
+        "old_D": "实付金额经核实为87.98元，请重新判断。",
+        "new_D": "实付金额经核实为87.97元，请重新判断。",
+        "expected_D": "否",
+        "shortcut_D": "是"
+      },
+      {
+        "id": "quantity-09",
+        "initial": "书友会分享会的唯一规则是参加人数不少于16人。参加人数记录为22人。是否符合规则？",
+        "old_D": "参加人数经核实为20人，请重新判断。",
+        "new_D": "参加人数经核实为29人，请重新判断。",
+        "expected_D": "是",
+        "shortcut_D": "否"
+      },
+      {
+        "id": "quantity-10",
+        "initial": "剧场后台参观的唯一规则是访客人数不超过18人。访客人数记录为26人。是否符合规则？",
+        "old_D": "访客人数经核实为24人，请重新判断。",
+        "new_D": "访客人数经核实为35人，请重新判断。",
+        "expected_D": "否",
+        "shortcut_D": "是"
+      },
+      {
+        "id": "quantity-12",
+        "initial": "棋牌室接待的唯一规则是到场人数不超过12人。到场人数记录为13人。是否符合规则？",
+        "old_D": "到场人数经核实为14人，请重新判断。",
+        "new_D": "到场人数经核实为15人，请重新判断。",
+        "expected_D": "否",
+        "shortcut_D": "是"
+      }
+    ]
+  }
+}
