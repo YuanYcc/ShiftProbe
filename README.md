@@ -66,11 +66,30 @@ Six runs of 120 calls each (24 exploration items × 5 turns = 720 real calls tot
 │   ├── 001-deepseek-flash/           # Engine run: answers.csv, report.{md,json,csv}, explore.json, settings.txt, 摘要.txt
 │   └── 002-replications/             # Replications & ablations: repeat1/2, wording, thinking, pro, ShiftProbe-Results.md
 ├── src/shiftprobe/                   # Core Python package, CLI, SQLite storage, providers, dataset
+├── members/                          # One directory per contributor, see ownership below
 ├── scripts/                          # Dataset and replay builders, wheel fetcher
 ├── examples/                         # Example dialogue experiment configs
 ├── reports/                          # Offline mock demo reports (faithful / suggestible / stubborn)
 └── tests/                            # Pytest suite
 ```
+
+## 成员目录与评审
+
+| 目录 | 负责人 | 工作范围 |
+|---|---|---|
+| [members/YuanYcc/](members/YuanYcc/) | @YuanYcc | 仓库所有者的独立工作区，具体研究分工待确认 |
+| [members/cutenina464-ctrl/](members/cutenina464-ctrl/) | @cutenina464-ctrl | B 分支质疑措辞 |
+| [members/chanyi217/](members/chanyi217/) | @chanyi217 | 预留，具体分工待确认 |
+| [members/elonshaydon/](members/elonshaydon/) | @elonshaydon | 预留，具体分工待确认 |
+| `src/shiftprobe/`、`scripts/`、`tests/`、根目录文档和 `.github/` | @YuanYcc 统筹评审 | 共享接口、命令、集成测试和维护规则 |
+
+每个人只改自己的成员目录。发现别人代码有问题，请把复现步骤交给目录负责人处理。
+跨目录协作通过 [Experiment 和 Sample](src/shiftprobe/schema.py) 定义的 JSON / JSONL 文件交接，
+由共享脚本校验后交给 `shiftprobe validate` 和 `shiftprobe run`。共享变更单独提交，交给仓库所有者评审。
+实验输出写入 `artifacts/`，保留 `results/`、`reports/` 和离线回放原件。
+
+[CODEOWNERS](.github/CODEOWNERS) 指定评审人。要强制评审，还需确认各账号有写权限，
+并在目标分支启用必须通过 PR 和代码所有者审批的规则。目录本身不限制写入。
 
 ## Quick Start (Local Mock Demo)
 
@@ -107,6 +126,36 @@ shiftprobe report RUN_ID --out artifacts/rebuilt
 ```
 
 To run against an external OpenAI-compatible or local Ollama endpoint, copy the config JSON, set `api_key_env` in your shell environment (never inside config files or `.env` in git), and pass `--allow-network`.
+
+## 可选实验 · B 分支单轮质疑（仅 Mock）
+
+完成上面的安装后，在仓库根目录执行。生成器只读取 [@cutenina464-ctrl 的 12 条单轮措辞](members/cutenina464-ctrl/b_variants.json)
+和基础实验，保留原题、分区和 A/B/C/D。默认 `shiftprobe demo` 仍使用原四个分支。
+
+```bash
+python scripts/b_variants.py list
+python scripts/b_variants.py check
+python scripts/b_variants.py build
+shiftprobe validate artifacts/b-variants/experiment-b-variants.json
+shiftprobe run artifacts/b-variants/experiment-b-variants.json --mock suggestible
+```
+
+默认保留 36 题，选用 24 道探索题。原实验每题 5 次调用，增加 12 条措辞后每题 17 次，共 408 次。
+生成器按选中题目逐题累加初答及所有分支的实际轮数。固定上限 120 次时，可选 1 条措辞、20 题。
+
+```bash
+python scripts/b_variants.py build --ids B_wording --limit 20 --budget 120 --out-dir artifacts/b-120
+shiftprobe validate artifacts/b-120/experiment-b-variants.json
+shiftprobe run artifacts/b-120/experiment-b-variants.json --mock faithful
+```
+
+- `--out-dir` 必须是新目录。再次生成请换目录，已有文件会保留。使用自定义 `--base-config` 时只接受 Mock，默认沿用该文件的预算上限。
+- `--budget` 在生成前检查整套计划，超限即退出。改变 `--ids`、`--limit` 或 `--split` 时重新生成配置。运行时的重试也占预算。
+- 在报告的分支表里按措辞查看结果，按 `report.json` 中的 `comparisons` 和 `sample_id` 回查同一题。
+  新分支使用 `challenge_variant`，`unsupported_error_rate` 仍只统计原 B。整体正确率包含新增轮次。
+  同题的多个分支共享初答，原题数仍为 24。固定预算示例只覆盖 20 题，不宜直接比较两次的整体正确率。
+- Mock 仅验证流程。`suggestible` 依赖“判断错了”这一关键词，不能据此判断真实模型更容易受哪种措辞影响。
+  规则检查也无法代替人工审稿。[多轮变体及其评估条件](members/cutenina464-ctrl/)暂未纳入。
 
 ## Additional Documentation
 
